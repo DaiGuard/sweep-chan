@@ -1,9 +1,9 @@
 ## プロジェクト概要
 
-[RoboSweep](https://ntf.or.jp/robosweep/)競技に参加するロボット（sweep-chan）を作成するプロジェクト
+[RoboSweep](https://ntf.or.jp/robosweep/)競技に参加するロボット（sweep-chan）を作成するプロジェクト。
+本競技では、コース上を自律走行するロボットを「**エージェント（sweep_agent）**」、上空からフィールド全体を撮影・認識するシステムを「**ビジョン俯瞰システム（sweep_eye）**」と呼びます。
 
-
-このロボットはボディー部、走行部、アーム部、バッテリ部に分かれている。
+エージェント（sweep-chan）はボディー部、走行部、アーム部、バッテリ部に分かれている。
 
 ボディー部には **`M5Stack CoreS3 Lite`** を搭載しており、内蔵カメラとIMUと、走行部に搭載した **`Roller485 Lite`**のエンコーダを使用して自己位置推定を行う。
 さらに、ボディー部の内蔵カメラで黄色ボールの検出を行い、アーム部でボールを把持する。
@@ -21,32 +21,34 @@
 
 3. ボール運搬
 
-    アーム部でボールを把持したままロボットで走行し、敵陣手前まで運搬する。
+    アーム部でボールを把持したままエージェントで走行し、敵陣手前まで運搬する。
 
 4. ボールアンクランプ
 
     敵陣手前に移動後、敵陣の方向を向いてボールをアンクランプする。それにより、ボールを敵陣に投げ込みます。
 
-ロボットはESP32-S3を搭載しており、開発中はLinux Targetとしてビルドしたプログラムをロボットシミュレータ(NVIDIA Isaac Sim)と連携させてデバック作業を行う
+エージェントはESP32-S3を搭載しており、開発中はLinux Targetとしてビルドしたプログラムをシミュレータ(NVIDIA Isaac Sim)と連携させてデバック作業を行う。
 
 ## 技術スタック
 
-- ロボット制御： ESP-IDF
-- シミュレーション環境： NVIDIA Isaac Sim
-- モデリングツール： Blender + Blender MCP Server
+- エージェント制御（sweep_agent）： ESP-IDF (C++17/20, M5Stack CoreS3 Lite)
+- ビジョン俯瞰システム（sweep_eye）： Python 3.10+ (Raspberry Pi 4, OpenCV)
+- 通信プロトコル（sweep_common）： WiFi (UDP + MessagePack + CRC-16-CCITT)
+- シミュレーション環境（sweep_sim）： NVIDIA Isaac Sim + Blender 5.2.1 LTS
+- モデリングツール： Blender 5.2.1 LTS + Blender MCP Server
 - 機械設計： Fusion360 + Fusion MCP Server
-- 電子回路設計： KiCAD + KiCAD MCP Server
+- 電子回路設計： KiCad + KiCad MCP Server
 - 電子部品検索： JLCPCB Parts + JLCPCB Parts MCP
 - 電子部品情報収集： DigiKey + DigiKey MCP
-- テストツール関係： Python
+- テストツール関係： Python / pytest
 
 ## MCPサーバの利用方針
 
-- **Blender MCP**: シミュレーションで使用するコースや環境、ロボットのモデルをUSDで作成する。
-- **Fusion360 MCP**: ロボットの構造を確認したい、かんたんな編集を行う
-- **KiCAD MCP**: 電子回路の確認、変更を行う
-- **JLCPCB Parts MCP**: 電子回路設計を行う際に使用する部品を検索する
-- **DigiKey MCP**: 電子パーツのスペックを調べる
+- **Blender MCP**: シミュレーションで使用するコースや環境、エージェント（sweep_agent）およびビジョン俯瞰システム（sweep_eye）のモデルをUSDで作成する。
+- **Fusion360 MCP (`fusion-mcp`)**: エージェント等の機構構造を確認したい、かんたんな編集を行う
+- **KiCad MCP (`kicad`)**: 電子回路設計を行う（回路図作成・編集、PCBレイアウト、DRC/ERC検証、製造データ出力）
+- **JLCPCB Parts MCP (`jlcpcb-parts`)**: 実装できるパーツリストを入手する（JLCPCB SMTパーツ検索、在庫・型番・Basic/Extended区分確認）
+- **DigiKey MCP (`digikey`)**: パーツのスペックシートを入手する（データシート取得、ピンアサイン・電気的定格の検証）
 
 ## コーディング規約 & スタイル
 
@@ -56,16 +58,24 @@
     ```tree
     sweep-chan
     ├── GEMINI.md
-    ├── sweep_hardware/    
-    │   ├── electronic/     // 電子回路図面（KiCAD）
-    │   └── mechanical/     // 機械図面(Fusion360)
-    ├── sweep_sim/
-    │   ├── pyproject.toml  // sweep_sim内で使用するパッケージ依存
-    │   ├── .python-version // sweep_sim内で使用するPythonバージョン
-    │   └── models/
-    │       ├── course.blend    // ロボット走行用テストコース
-    │       └── course.usd      // course.blendから変換したIsaacSim用USDファイル
-    └── sweep_robot/    // ロボット制御ソフトウェア
+    ├── .agents/                    // AIエージェント設定・ルール
+    │   ├── mcp_config.json         // MCPサーバー設定
+    │   └── rules/                  // サブエージェント用ドメインルール
+    ├── sweep_common/               // 共通仕様・通信プロトコル
+    │   ├── protocol/               // C++ / Python パケット定義・CRC-16
+    │   └── docs/                   // コース規格・競技仕様
+    ├── sweep_agent/                // エージェントロボット一式
+    │   ├── firmware/               // ESP-IDF 制御ファームウェア (C++)
+    │   ├── circuit/                // KiCad 電子回路・基板設計
+    │   └── hardware/               // Fusion360 機構・シャーシ設計 (STEP, STL)
+    ├── sweep_eye/                  // ビジョン俯瞰システム一式
+    │   ├── software/               // Raspberry Pi 4 俯瞰画像認識 (Python)
+    │   └── hardware/               // Fusion360 カメラ支持スタンド・治具設計
+    └── sweep_sim/                  // シミュレーション環境 (Isaac Sim / Blender)
+        ├── pyproject.toml
+        ├── .python-version
+        ├── models/
+        └── src/sweep_sim/
     ```
 
 ## 開発・実行コマンド

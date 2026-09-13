@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.pytest_cache/
+
+# ESP-IDF / CMake
+build/
+sdkconfig.old
+
+# KiCad
+*-bak
+_autosave-*
+*.kicad_prl
+
+# OS / Editor
+.DS_Store
+Thumbs.db

@@ -1,0 +1,17 @@
+[project]
+name = "sweep-eye"
+version = "0.1.0"
+description = "RoboSweep overhead vision tracking system for Raspberry Pi 4"
+readme = "README.md"
+authors = [
+    { name = "Daiguard", email = "zenith.or.w@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+sweep-eye = "sweep_eye.main:main"
+
+[build-system]
+requires = ["uv_build>=0.12.7,<0.13.0"]
+build-backend = "uv_build"

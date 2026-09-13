@@ -1,9 +1,10 @@
 {
     "mcpServers": {
-        "fusion-mcp": {
+        "fusion360": {
             "command": "uvx",
             "args": [
-                "fusion360-mcp-server"
+                "fusion360-mcp-server",
+                "--host", "192.168.50.10"
             ]
         },
         "blender": {
@@ -11,6 +12,18 @@
             "args": [
                 "blender-mcp"
             ]
+        },
+        "kicad": {
+            "command": "kicad-mcp",
+            "args": []
+        },
+        "jlcpcb-parts": {
+            "command": "jlcpcb-parts-mcp",
+            "args": []
+        },
+        "digikey": {
+            "command": "digikey-mcp",
+            "args": []
         }
     }
 }
