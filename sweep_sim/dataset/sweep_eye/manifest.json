@@ -1,0 +1,985 @@
+{
+  "dataset_name": "sweep_eye_30_mazes_max_res",
+  "description": "30 constrained RoboSweep mazes with 3 randomly placed yellow balls",
+  "created_at": "2026-09-13T21:12:15+0900",
+  "resolution": {
+    "width": 3280,
+    "height": 2464
+  },
+  "camera_setup": {
+    "pos": [
+      0.09,
+      0.09,
+      0.95
+    ],
+    "lookat": [
+      1.05,
+      0.53,
+      0.0
+    ],
+    "fov": 93.4,
+    "sensor": "Sony IMX219 (Arducam 8MP 175 deg)"
+  },
+  "patterns": [
+    {
+      "pattern_id": "maze_001",
+      "image_path": "maze_001.png",
+      "gt_path": "maze_001_gt.json",
+      "balls_count": 3,
+      "balls": [
+        {
+          "id": 1,
+          "col": 14,
+          "row": 6,
+          "x_mm": 2610.0,
+          "y_mm": 1170.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 2,
+          "col": 9,
+          "row": 1,
+          "x_mm": 1710.0,
+          "y_mm": 270.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 3,
+          "col": 9,
+          "row": 0,
+          "x_mm": 1710.0,
+          "y_mm": 90.0,
+          "radius_mm": 20.0
+        }
+      ]
+    },
+    {
+      "pattern_id": "maze_002",
+      "image_path": "maze_002.png",
+      "gt_path": "maze_002_gt.json",
+      "balls_count": 3,
+      "balls": [
+        {
+          "id": 1,
+          "col": 15,
+          "row": 3,
+          "x_mm": 2790.0,
+          "y_mm": 630.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 2,
+          "col": 1,
+          "row": 0,
+          "x_mm": 270.0,
+          "y_mm": 90.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 3,
+          "col": 11,
+          "row": 7,
+          "x_mm": 2070.0,
+          "y_mm": 1350.0,
+          "radius_mm": 20.0
+        }
+      ]
+    },
+    {
+      "pattern_id": "maze_003",
+      "image_path": "maze_003.png",
+      "gt_path": "maze_003_gt.json",
+      "balls_count": 3,
+      "balls": [
+        {
+          "id": 1,
+          "col": 11,
+          "row": 7,
+          "x_mm": 2070.0,
+          "y_mm": 1350.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 2,
+          "col": 4,
+          "row": 2,
+          "x_mm": 810.0,
+          "y_mm": 450.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 3,
+          "col": 2,
+          "row": 4,
+          "x_mm": 450.0,
+          "y_mm": 810.0,
+          "radius_mm": 20.0
+        }
+      ]
+    },
+    {
+      "pattern_id": "maze_004",
+      "image_path": "maze_004.png",
+      "gt_path": "maze_004_gt.json",
+      "balls_count": 3,
+      "balls": [
+        {
+          "id": 1,
+          "col": 12,
+          "row": 5,
+          "x_mm": 2250.0,
+          "y_mm": 990.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 2,
+          "col": 3,
+          "row": 5,
+          "x_mm": 630.0,
+          "y_mm": 990.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 3,
+          "col": 7,
+          "row": 3,
+          "x_mm": 1350.0,
+          "y_mm": 630.0,
+          "radius_mm": 20.0
+        }
+      ]
+    },
+    {
+      "pattern_id": "maze_005",
+      "image_path": "maze_005.png",
+      "gt_path": "maze_005_gt.json",
+      "balls_count": 3,
+      "balls": [
+        {
+          "id": 1,
+          "col": 6,
+          "row": 0,
+          "x_mm": 1170.0,
+          "y_mm": 90.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 2,
+          "col": 3,
+          "row": 5,
+          "x_mm": 630.0,
+          "y_mm": 990.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 3,
+          "col": 3,
+          "row": 3,
+          "x_mm": 630.0,
+          "y_mm": 630.0,
+          "radius_mm": 20.0
+        }
+      ]
+    },
+    {
+      "pattern_id": "maze_006",
+      "image_path": "maze_006.png",
+      "gt_path": "maze_006_gt.json",
+      "balls_count": 3,
+      "balls": [
+        {
+          "id": 1,
+          "col": 3,
+          "row": 6,
+          "x_mm": 630.0,
+          "y_mm": 1170.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 2,
+          "col": 1,
+          "row": 2,
+          "x_mm": 270.0,
+          "y_mm": 450.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 3,
+          "col": 9,
+          "row": 5,
+          "x_mm": 1710.0,
+          "y_mm": 990.0,
+          "radius_mm": 20.0
+        }
+      ]
+    },
+    {
+      "pattern_id": "maze_007",
+      "image_path": "maze_007.png",
+      "gt_path": "maze_007_gt.json",
+      "balls_count": 3,
+      "balls": [
+        {
+          "id": 1,
+          "col": 8,
+          "row": 6,
+          "x_mm": 1530.0,
+          "y_mm": 1170.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 2,
+          "col": 5,
+          "row": 3,
+          "x_mm": 990.0,
+          "y_mm": 630.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 3,
+          "col": 2,
+          "row": 5,
+          "x_mm": 450.0,
+          "y_mm": 990.0,
+          "radius_mm": 20.0
+        }
+      ]
+    },
+    {
+      "pattern_id": "maze_008",
+      "image_path": "maze_008.png",
+      "gt_path": "maze_008_gt.json",
+      "balls_count": 3,
+      "balls": [
+        {
+          "id": 1,
+          "col": 11,
+          "row": 1,
+          "x_mm": 2070.0,
+          "y_mm": 270.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 2,
+          "col": 6,
+          "row": 7,
+          "x_mm": 1170.0,
+          "y_mm": 1350.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 3,
+          "col": 4,
+          "row": 5,
+          "x_mm": 810.0,
+          "y_mm": 990.0,
+          "radius_mm": 20.0
+        }
+      ]
+    },
+    {
+      "pattern_id": "maze_009",
+      "image_path": "maze_009.png",
+      "gt_path": "maze_009_gt.json",
+      "balls_count": 3,
+      "balls": [
+        {
+          "id": 1,
+          "col": 2,
+          "row": 4,
+          "x_mm": 450.0,
+          "y_mm": 810.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 2,
+          "col": 11,
+          "row": 4,
+          "x_mm": 2070.0,
+          "y_mm": 810.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 3,
+          "col": 6,
+          "row": 7,
+          "x_mm": 1170.0,
+          "y_mm": 1350.0,
+          "radius_mm": 20.0
+        }
+      ]
+    },
+    {
+      "pattern_id": "maze_010",
+      "image_path": "maze_010.png",
+      "gt_path": "maze_010_gt.json",
+      "balls_count": 3,
+      "balls": [
+        {
+          "id": 1,
+          "col": 14,
+          "row": 7,
+          "x_mm": 2610.0,
+          "y_mm": 1350.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 2,
+          "col": 15,
+          "row": 3,
+          "x_mm": 2790.0,
+          "y_mm": 630.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 3,
+          "col": 3,
+          "row": 3,
+          "x_mm": 630.0,
+          "y_mm": 630.0,
+          "radius_mm": 20.0
+        }
+      ]
+    },
+    {
+      "pattern_id": "maze_011",
+      "image_path": "maze_011.png",
+      "gt_path": "maze_011_gt.json",
+      "balls_count": 3,
+      "balls": [
+        {
+          "id": 1,
+          "col": 6,
+          "row": 5,
+          "x_mm": 1170.0,
+          "y_mm": 990.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 2,
+          "col": 13,
+          "row": 4,
+          "x_mm": 2430.0,
+          "y_mm": 810.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 3,
+          "col": 13,
+          "row": 7,
+          "x_mm": 2430.0,
+          "y_mm": 1350.0,
+          "radius_mm": 20.0
+        }
+      ]
+    },
+    {
+      "pattern_id": "maze_012",
+      "image_path": "maze_012.png",
+      "gt_path": "maze_012_gt.json",
+      "balls_count": 3,
+      "balls": [
+        {
+          "id": 1,
+          "col": 6,
+          "row": 1,
+          "x_mm": 1170.0,
+          "y_mm": 270.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 2,
+          "col": 9,
+          "row": 1,
+          "x_mm": 1710.0,
+          "y_mm": 270.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 3,
+          "col": 14,
+          "row": 1,
+          "x_mm": 2610.0,
+          "y_mm": 270.0,
+          "radius_mm": 20.0
+        }
+      ]
+    },
+    {
+      "pattern_id": "maze_013",
+      "image_path": "maze_013.png",
+      "gt_path": "maze_013_gt.json",
+      "balls_count": 3,
+      "balls": [
+        {
+          "id": 1,
+          "col": 9,
+          "row": 5,
+          "x_mm": 1710.0,
+          "y_mm": 990.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 2,
+          "col": 4,
+          "row": 3,
+          "x_mm": 810.0,
+          "y_mm": 630.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 3,
+          "col": 2,
+          "row": 6,
+          "x_mm": 450.0,
+          "y_mm": 1170.0,
+          "radius_mm": 20.0
+        }
+      ]
+    },
+    {
+      "pattern_id": "maze_014",
+      "image_path": "maze_014.png",
+      "gt_path": "maze_014_gt.json",
+      "balls_count": 3,
+      "balls": [
+        {
+          "id": 1,
+          "col": 7,
+          "row": 3,
+          "x_mm": 1350.0,
+          "y_mm": 630.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 2,
+          "col": 2,
+          "row": 5,
+          "x_mm": 450.0,
+          "y_mm": 990.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 3,
+          "col": 0,
+          "row": 5,
+          "x_mm": 90.0,
+          "y_mm": 990.0,
+          "radius_mm": 20.0
+        }
+      ]
+    },
+    {
+      "pattern_id": "maze_015",
+      "image_path": "maze_015.png",
+      "gt_path": "maze_015_gt.json",
+      "balls_count": 3,
+      "balls": [
+        {
+          "id": 1,
+          "col": 6,
+          "row": 5,
+          "x_mm": 1170.0,
+          "y_mm": 990.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 2,
+          "col": 14,
+          "row": 7,
+          "x_mm": 2610.0,
+          "y_mm": 1350.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 3,
+          "col": 6,
+          "row": 4,
+          "x_mm": 1170.0,
+          "y_mm": 810.0,
+          "radius_mm": 20.0
+        }
+      ]
+    },
+    {
+      "pattern_id": "maze_016",
+      "image_path": "maze_016.png",
+      "gt_path": "maze_016_gt.json",
+      "balls_count": 3,
+      "balls": [
+        {
+          "id": 1,
+          "col": 6,
+          "row": 5,
+          "x_mm": 1170.0,
+          "y_mm": 990.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 2,
+          "col": 15,
+          "row": 6,
+          "x_mm": 2790.0,
+          "y_mm": 1170.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 3,
+          "col": 7,
+          "row": 7,
+          "x_mm": 1350.0,
+          "y_mm": 1350.0,
+          "radius_mm": 20.0
+        }
+      ]
+    },
+    {
+      "pattern_id": "maze_017",
+      "image_path": "maze_017.png",
+      "gt_path": "maze_017_gt.json",
+      "balls_count": 3,
+      "balls": [
+        {
+          "id": 1,
+          "col": 4,
+          "row": 6,
+          "x_mm": 810.0,
+          "y_mm": 1170.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 2,
+          "col": 8,
+          "row": 2,
+          "x_mm": 1530.0,
+          "y_mm": 450.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 3,
+          "col": 11,
+          "row": 2,
+          "x_mm": 2070.0,
+          "y_mm": 450.0,
+          "radius_mm": 20.0
+        }
+      ]
+    },
+    {
+      "pattern_id": "maze_018",
+      "image_path": "maze_018.png",
+      "gt_path": "maze_018_gt.json",
+      "balls_count": 3,
+      "balls": [
+        {
+          "id": 1,
+          "col": 9,
+          "row": 0,
+          "x_mm": 1710.0,
+          "y_mm": 90.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 2,
+          "col": 13,
+          "row": 2,
+          "x_mm": 2430.0,
+          "y_mm": 450.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 3,
+          "col": 12,
+          "row": 1,
+          "x_mm": 2250.0,
+          "y_mm": 270.0,
+          "radius_mm": 20.0
+        }
+      ]
+    },
+    {
+      "pattern_id": "maze_019",
+      "image_path": "maze_019.png",
+      "gt_path": "maze_019_gt.json",
+      "balls_count": 3,
+      "balls": [
+        {
+          "id": 1,
+          "col": 2,
+          "row": 2,
+          "x_mm": 450.0,
+          "y_mm": 450.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 2,
+          "col": 10,
+          "row": 1,
+          "x_mm": 1890.0,
+          "y_mm": 270.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 3,
+          "col": 5,
+          "row": 0,
+          "x_mm": 990.0,
+          "y_mm": 90.0,
+          "radius_mm": 20.0
+        }
+      ]
+    },
+    {
+      "pattern_id": "maze_020",
+      "image_path": "maze_020.png",
+      "gt_path": "maze_020_gt.json",
+      "balls_count": 3,
+      "balls": [
+        {
+          "id": 1,
+          "col": 15,
+          "row": 1,
+          "x_mm": 2790.0,
+          "y_mm": 270.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 2,
+          "col": 13,
+          "row": 0,
+          "x_mm": 2430.0,
+          "y_mm": 90.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 3,
+          "col": 0,
+          "row": 2,
+          "x_mm": 90.0,
+          "y_mm": 450.0,
+          "radius_mm": 20.0
+        }
+      ]
+    },
+    {
+      "pattern_id": "maze_021",
+      "image_path": "maze_021.png",
+      "gt_path": "maze_021_gt.json",
+      "balls_count": 3,
+      "balls": [
+        {
+          "id": 1,
+          "col": 3,
+          "row": 0,
+          "x_mm": 630.0,
+          "y_mm": 90.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 2,
+          "col": 11,
+          "row": 0,
+          "x_mm": 2070.0,
+          "y_mm": 90.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 3,
+          "col": 6,
+          "row": 4,
+          "x_mm": 1170.0,
+          "y_mm": 810.0,
+          "radius_mm": 20.0
+        }
+      ]
+    },
+    {
+      "pattern_id": "maze_022",
+      "image_path": "maze_022.png",
+      "gt_path": "maze_022_gt.json",
+      "balls_count": 3,
+      "balls": [
+        {
+          "id": 1,
+          "col": 8,
+          "row": 5,
+          "x_mm": 1530.0,
+          "y_mm": 990.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 2,
+          "col": 0,
+          "row": 4,
+          "x_mm": 90.0,
+          "y_mm": 810.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 3,
+          "col": 14,
+          "row": 0,
+          "x_mm": 2610.0,
+          "y_mm": 90.0,
+          "radius_mm": 20.0
+        }
+      ]
+    },
+    {
+      "pattern_id": "maze_023",
+      "image_path": "maze_023.png",
+      "gt_path": "maze_023_gt.json",
+      "balls_count": 3,
+      "balls": [
+        {
+          "id": 1,
+          "col": 4,
+          "row": 4,
+          "x_mm": 810.0,
+          "y_mm": 810.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 2,
+          "col": 7,
+          "row": 5,
+          "x_mm": 1350.0,
+          "y_mm": 990.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 3,
+          "col": 12,
+          "row": 6,
+          "x_mm": 2250.0,
+          "y_mm": 1170.0,
+          "radius_mm": 20.0
+        }
+      ]
+    },
+    {
+      "pattern_id": "maze_024",
+      "image_path": "maze_024.png",
+      "gt_path": "maze_024_gt.json",
+      "balls_count": 3,
+      "balls": [
+        {
+          "id": 1,
+          "col": 5,
+          "row": 4,
+          "x_mm": 990.0,
+          "y_mm": 810.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 2,
+          "col": 4,
+          "row": 6,
+          "x_mm": 810.0,
+          "y_mm": 1170.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 3,
+          "col": 11,
+          "row": 4,
+          "x_mm": 2070.0,
+          "y_mm": 810.0,
+          "radius_mm": 20.0
+        }
+      ]
+    },
+    {
+      "pattern_id": "maze_025",
+      "image_path": "maze_025.png",
+      "gt_path": "maze_025_gt.json",
+      "balls_count": 3,
+      "balls": [
+        {
+          "id": 1,
+          "col": 0,
+          "row": 4,
+          "x_mm": 90.0,
+          "y_mm": 810.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 2,
+          "col": 3,
+          "row": 2,
+          "x_mm": 630.0,
+          "y_mm": 450.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 3,
+          "col": 13,
+          "row": 2,
+          "x_mm": 2430.0,
+          "y_mm": 450.0,
+          "radius_mm": 20.0
+        }
+      ]
+    },
+    {
+      "pattern_id": "maze_026",
+      "image_path": "maze_026.png",
+      "gt_path": "maze_026_gt.json",
+      "balls_count": 3,
+      "balls": [
+        {
+          "id": 1,
+          "col": 4,
+          "row": 5,
+          "x_mm": 810.0,
+          "y_mm": 990.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 2,
+          "col": 9,
+          "row": 4,
+          "x_mm": 1710.0,
+          "y_mm": 810.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 3,
+          "col": 11,
+          "row": 0,
+          "x_mm": 2070.0,
+          "y_mm": 90.0,
+          "radius_mm": 20.0
+        }
+      ]
+    },
+    {
+      "pattern_id": "maze_027",
+      "image_path": "maze_027.png",
+      "gt_path": "maze_027_gt.json",
+      "balls_count": 3,
+      "balls": [
+        {
+          "id": 1,
+          "col": 12,
+          "row": 4,
+          "x_mm": 2250.0,
+          "y_mm": 810.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 2,
+          "col": 1,
+          "row": 1,
+          "x_mm": 270.0,
+          "y_mm": 270.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 3,
+          "col": 11,
+          "row": 0,
+          "x_mm": 2070.0,
+          "y_mm": 90.0,
+          "radius_mm": 20.0
+        }
+      ]
+    },
+    {
+      "pattern_id": "maze_028",
+      "image_path": "maze_028.png",
+      "gt_path": "maze_028_gt.json",
+      "balls_count": 3,
+      "balls": [
+        {
+          "id": 1,
+          "col": 15,
+          "row": 6,
+          "x_mm": 2790.0,
+          "y_mm": 1170.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 2,
+          "col": 2,
+          "row": 6,
+          "x_mm": 450.0,
+          "y_mm": 1170.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 3,
+          "col": 13,
+          "row": 5,
+          "x_mm": 2430.0,
+          "y_mm": 990.0,
+          "radius_mm": 20.0
+        }
+      ]
+    },
+    {
+      "pattern_id": "maze_029",
+      "image_path": "maze_029.png",
+      "gt_path": "maze_029_gt.json",
+      "balls_count": 3,
+      "balls": [
+        {
+          "id": 1,
+          "col": 11,
+          "row": 2,
+          "x_mm": 2070.0,
+          "y_mm": 450.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 2,
+          "col": 8,
+          "row": 1,
+          "x_mm": 1530.0,
+          "y_mm": 270.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 3,
+          "col": 2,
+          "row": 0,
+          "x_mm": 450.0,
+          "y_mm": 90.0,
+          "radius_mm": 20.0
+        }
+      ]
+    },
+    {
+      "pattern_id": "maze_030",
+      "image_path": "maze_030.png",
+      "gt_path": "maze_030_gt.json",
+      "balls_count": 3,
+      "balls": [
+        {
+          "id": 1,
+          "col": 2,
+          "row": 0,
+          "x_mm": 450.0,
+          "y_mm": 90.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 2,
+          "col": 8,
+          "row": 0,
+          "x_mm": 1530.0,
+          "y_mm": 90.0,
+          "radius_mm": 20.0
+        },
+        {
+          "id": 3,
+          "col": 4,
+          "row": 2,
+          "x_mm": 810.0,
+          "y_mm": 450.0,
+          "radius_mm": 20.0
+        }
+      ]
+    }
+  ]
+}

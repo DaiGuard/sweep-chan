@@ -16,6 +16,7 @@ dependencies = [
 sweep-sim = "sweep_sim:main"
 view_course_isaac = "sweep_sim.view_course_isaac:main"
 view_course_genesis = "sweep_sim.view_course_genesis:main"
+batch_generate_dataset = "sweep_sim.batch_generate_dataset:main"
 
 [build-system]
 requires = ["uv_build>=0.12.7,<0.13.0"]

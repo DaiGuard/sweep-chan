@@ -4,6 +4,7 @@ __pycache__/
 *$py.class
 .venv/
 .pytest_cache/
+test_output/
 
 # ESP-IDF / CMake
 build/
