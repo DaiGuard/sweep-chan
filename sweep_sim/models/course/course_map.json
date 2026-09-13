@@ -47,8 +47,8 @@
   },
   "bitmask_grid": [
     [
-      14,
       12,
+      4,
       6,
       13,
       5,
@@ -198,11 +198,11 @@
         "y": 0,
         "walls": {
           "north": false,
-          "east": true,
+          "east": false,
           "south": true,
           "west": true
         },
-        "bitmask": 14
+        "bitmask": 12
       },
       {
         "x": 1,
@@ -211,9 +211,9 @@
           "north": false,
           "east": false,
           "south": true,
-          "west": true
+          "west": false
         },
-        "bitmask": 12
+        "bitmask": 4
       },
       {
         "x": 2,

@@ -1,0 +1,72 @@
+{
+  "name": "sweep_agent",
+  "description": "RoboSweep autonomous mobile robot specification",
+  "chassis": {
+    "length_mm": 120.0,
+    "width_mm": 105.0,
+    "height_mm": 40.0,
+    "mass_kg": 0.28
+  },
+  "drivetrain": {
+    "type": "differential_drive",
+    "wheel_radius_mm": 20.0,
+    "wheel_width_mm": 10.0,
+    "track_width_mm": 90.0,
+    "max_wheel_speed_rad_s": 25.0,
+    "gear_ratio": 1.0
+  },
+  "casters": {
+    "count": 2,
+    "front_offset_x_mm": 50.0,
+    "rear_offset_x_mm": -50.0,
+    "ball_radius_mm": 6.0
+  },
+  "sensors": {
+    "wall_sensors": [
+      {
+        "id": 0,
+        "name": "front",
+        "origin_offset_mm": [60.0, 0.0, 15.0],
+        "direction_deg": 0.0,
+        "max_range_mm": 250.0
+      },
+      {
+        "id": 1,
+        "name": "left",
+        "origin_offset_mm": [20.0, 52.5, 15.0],
+        "direction_deg": 90.0,
+        "max_range_mm": 250.0
+      },
+      {
+        "id": 2,
+        "name": "right",
+        "origin_offset_mm": [20.0, -52.5, 15.0],
+        "direction_deg": -90.0,
+        "max_range_mm": 250.0
+      },
+      {
+        "id": 3,
+        "name": "front_left",
+        "origin_offset_mm": [50.0, 40.0, 15.0],
+        "direction_deg": 45.0,
+        "max_range_mm": 250.0
+      }
+    ],
+    "imu": {
+      "rate_hz": 100,
+      "gyro_noise_std": 0.005,
+      "accel_noise_std": 0.02
+    },
+    "ball_camera": {
+      "fov_deg": 60.0,
+      "max_distance_mm": 350.0,
+      "height_mm": 35.0
+    }
+  },
+  "arm": {
+    "type": "clamp_servo",
+    "open_angle_deg": 0.0,
+    "clamped_angle_deg": 90.0,
+    "clamp_reach_mm": 45.0
+  }
+}
