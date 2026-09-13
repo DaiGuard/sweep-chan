@@ -114,8 +114,9 @@ def main() -> None:
         # Fallback to standard path
         models_dir = Path('/home/dai_guard/Workspaces/sweep-chan/sweep_sim/models')
 
-    blend_file = models_dir / 'course.blend'
-    json_file = models_dir / 'course_map.json'
+    course_dir = models_dir / 'course'
+    blend_file = course_dir / 'course.blend' if (course_dir / 'course.blend').exists() else models_dir / 'course.blend'
+    json_file = course_dir / 'course_map.json' if course_dir.exists() else models_dir / 'course_map.json'
 
     # Check if running inside Blender
     try:

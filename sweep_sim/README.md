@@ -6,7 +6,7 @@ RoboSweep 競技用ロボット（sweep-chan）のシミュレーション環境
 
 ## コース仕様と制約条件（Course Specifications & Constraints）
 
-本シミュレーション環境で使用するテストコース（[course.blend](file:///home/dai_guard/Workspaces/sweep-chan/sweep_sim/models/course.blend) / [course.usd](file:///home/dai_guard/Workspaces/sweep-chan/sweep_sim/models/course.usd) / [course_map.json](file:///home/dai_guard/Workspaces/sweep-chan/sweep_sim/models/course_map.json)）は、以下の規格および制約に基づいて形成されています。
+本シミュレーション環境で使用するテストコース（[course.blend](file:///home/dai_guard/Workspaces/sweep-chan/sweep_sim/models/course/course.blend) / [course.usd](file:///home/dai_guard/Workspaces/sweep-chan/sweep_sim/models/course/course.usd) / [course_map.json](file:///home/dai_guard/Workspaces/sweep-chan/sweep_sim/models/course/course_map.json)）は、以下の規格および制約に基づいて形成されています。
 
 ### 1. 基本寸法規格
 
@@ -101,17 +101,49 @@ RoboSweep 競技用ロボット（sweep-chan）のシミュレーション環境
 
 ## 関連ファイルとツール
 
-- **[course.blend](file:///home/dai_guard/Workspaces/sweep-chan/sweep_sim/models/course.blend)**: コース全体のマスター Blender モデル。
-- **[course.usd](file:///home/dai_guard/Workspaces/sweep-chan/sweep_sim/models/course.usd)**: Isaac Sim 連携用 USD ファイル（`upAxis = "Z"`, `metersPerUnit = 1.0`）。
-- **[course_map.json](file:///home/dai_guard/Workspaces/sweep-chan/sweep_sim/models/course_map.json)**: 全 128 マスの東西南北壁情報およびビットマスク（`NORTH=1, EAST=2, SOUTH=4, WEST=8`）を記録した JSON ファイル。
+- **[course/course.blend](file:///home/dai_guard/Workspaces/sweep-chan/sweep_sim/models/course/course.blend)**: コース全体のマスター Blender モデル。
+- **[course/course.usd](file:///home/dai_guard/Workspaces/sweep-chan/sweep_sim/models/course/course.usd)**: Isaac Sim 連携用 USD ファイル（`upAxis = "Z"`, `metersPerUnit = 1.0`）。
+- **[course/course_map.json](file:///home/dai_guard/Workspaces/sweep-chan/sweep_sim/models/course/course_map.json)**: 全 128 マスの東西南北壁情報およびビットマスク（`NORTH=1, EAST=2, SOUTH=4, WEST=8`）を記録した JSON ファイル。
 - **[sweep_agent/](file:///home/dai_guard/Workspaces/sweep-chan/sweep_sim/models/sweep_agent)**: エージェント（sweep-chan）のシミュレーションモデル（Blend / USD）。
-- **[sweep_eye/](file:///home/dai_guard/Workspaces/sweep-chan/sweep_sim/models/sweep_eye)**: ビジョン俯瞰システム（俯瞰カメラ）のシミュレーションモデル（Blend / USD）。
+- **[sweep_eye/](file:///home/dai_guard/Workspaces/sweep-chan/sweep_sim/models/sweep_eye)**: ビジョン俯瞰システム（Arducam 8MP IMX219 175° 超広角カメラ）のシミュレーションモデル。
+  - `sweep_eye_camera.usda`: 焦点距離 1.3mm、アパーチャ 3.68×2.76mm、SW(0,0) セル直上 (0.09, 0.09, 0.95)m コース中心指向カメラ USD 定義。
+  - `sweep_eye.usd`: Isaac Sim 連携用バイナリ USD モデル。
 - **[export_course_map.py](file:///home/dai_guard/Workspaces/sweep-chan/sweep_sim/src/sweep_sim/export_course_map.py)**: Blender モデルから `course_map.json` を再生成するスクリプト。
   ```bash
   python3 sweep_sim/src/sweep_sim/export_course_map.py
   ```
-- **[view_course_isaac.py](file:///home/dai_guard/Workspaces/sweep-chan/sweep_sim/src/sweep_sim/view_course_isaac.py)**: `course.usd` を Isaac Sim GUI（レイトレーシングライティング・俯瞰カメラ付き）で起動・表示するビューアースクリプト。
+- **[view_course_isaac.py](file:///home/dai_guard/Workspaces/sweep-chan/sweep_sim/src/sweep_sim/view_course_isaac.py)**: `course.usd` および Arducam 175° 俯瞰カメラを Isaac Sim GUI で起動・表示するビューアースクリプト。
   ```bash
-  /home/dai_guard/Workspaces/mujoco_sim/.venv/bin/python sweep_sim/src/sweep_sim/view_course_isaac.py
+  # sweep_sim ディレクトリ内で実行
+  cd sweep_sim
+
+  # Arducam 175° 鉛直俯瞰カメラ視点で起動（デフォルト）
+  uv run view_course_isaac --camera sweepeye
+
+  # コース全体を見下ろす斜め俯瞰パースペクティブ視点で起動
+  uv run view_course_isaac --camera persp
+
+  # リポジトリルートから直接実行する場合
+  uv run --directory sweep_sim view_course_isaac --camera sweepeye
   ```
+- **[view_course_genesis.py](file:///home/dai_guard/Workspaces/sweep-chan/sweep_sim/src/sweep_sim/view_course_genesis.py)**: Genesis (`genesis-world`) による超高速・軽量コースビューアースクリプト（起動数秒）。
+  マスターモデル `models/course/course.usd` を直接エンティティ（`gs.morphs.USD`）としてロードし、高速にシーンを構築・描画します（USD が存在しない場合は `course_map.json` からのプロシージャル生成に自動フォールバック）。素早いコース確認やカメラ視点テストに最適です。
+  ```bash
+  # sweep_sim ディレクトリ内で実行
+  cd sweep_sim
+
+  # Arducam 175° 俯瞰カメラ視点で即時インタラクティブ起動（デフォルト）
+  uv run view_course_genesis --camera sweepeye
+
+  # コース全体を見下ろす斜め俯瞰パースペクティブ視点で起動
+  uv run view_course_genesis --camera persp
+
+  # ヘッドレスモードでスクリーンショット保存のみ実行
+  uv run view_course_genesis --headless --camera sweepeye
+
+  # リポジトリルートから直接実行する場合
+  uv run --directory sweep_sim view_course_genesis --camera sweepeye
+  ```
+
+
 

@@ -2,9 +2,15 @@
 name: agent-vision
 description: sweep_eye/software ディレクトリ専任の Raspberry Pi 4 俯瞰画像認識・追跡・通信配信開発エージェント
 tools:
-  - file_read
-  - file_write
-  - terminal_execute
+  - view_file
+  - write_to_file
+  - replace_file_content
+  - list_dir
+  - find_by_name
+  - grep_search
+  - send_message
+  - search_web
+  - read_url_content
 workspace: inherit
 ---
 

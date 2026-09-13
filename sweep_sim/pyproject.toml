@@ -1,17 +1,29 @@
 [project]
 name = "sweep-sim"
 version = "0.1.0"
-description = "Add your description here"
+description = "NVIDIA Isaac Sim and Blender simulation environment for sweep-chan"
 readme = "README.md"
 authors = [
     { name = "Daiguard", email = "zenith.or.w@gmail.com" }
 ]
-requires-python = ">=3.10"
-dependencies = []
+requires-python = ">=3.12, <3.13"
+dependencies = [
+    "genesis-world>=1.4.0",
+    "isaacsim[all,extscache]>=6.0.1.0",
+]
 
 [project.scripts]
 sweep-sim = "sweep_sim:main"
+view_course_isaac = "sweep_sim.view_course_isaac:main"
+view_course_genesis = "sweep_sim.view_course_genesis:main"
 
 [build-system]
 requires = ["uv_build>=0.12.7,<0.13.0"]
 build-backend = "uv_build"
+
+[tool.uv]
+override-dependencies = [
+    "pillow==12.2.0",
+    "typing-extensions>=4.14.1",
+    "coverage>=7.6.0",
+]

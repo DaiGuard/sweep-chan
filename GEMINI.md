@@ -32,7 +32,7 @@
 ## 技術スタック
 
 - エージェント制御（sweep_agent）： ESP-IDF (C++17/20, M5Stack CoreS3 Lite)
-- ビジョン俯瞰システム（sweep_eye）： Python 3.10+ (Raspberry Pi 4, OpenCV)
+- ビジョン俯瞰システム（sweep_eye）： Python 3.10+ (Raspberry Pi 4, OpenCV, Arducam 8MP IMX219 175° Ultra Wide Angle)
 - 通信プロトコル（sweep_common）： WiFi (UDP + MessagePack + CRC-16-CCITT)
 - シミュレーション環境（sweep_sim）： NVIDIA Isaac Sim + Blender 5.2.1 LTS
 - モデリングツール： Blender 5.2.1 LTS + Blender MCP Server

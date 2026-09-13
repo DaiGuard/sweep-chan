@@ -2,9 +2,22 @@
 name: orchestrator
 description: sweep-chan プロジェクト全体の統括および各サブエージェントのオーケストレーション、全体まとめ作成を担当
 tools:
+  - view_file
+  - write_to_file
+  - replace_file_content
+  - list_dir
+  - find_by_name
+  - grep_search
+  - manage_task
+  - schedule
   - invoke_subagent
-  - file_read
-  - file_write
+  - define_subagent
+  - manage_subagents
+  - send_message
+  - ask_question
+  - search_web
+  - read_url_content
+  - generate_image
 workspace: inherit
 ---
 

@@ -2,9 +2,18 @@
 name: agent-simulation
 description: sweep_sim ディレクトリ専任の NVIDIA Isaac Sim / Blender 5.2.1 LTS シミュレーション環境・モデル構築エージェント
 tools:
-  - file_read
-  - file_write
-  - terminal_execute
+    - view_file
+    - write_to_file
+    - replace_file_content
+    - list_dir
+    - find_by_name
+    - grep_search
+    - run_command
+    - send_message
+    - ask_question
+    - search_web
+    - read_url_content
+
 workspace: inherit
 ---
 

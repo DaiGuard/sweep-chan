@@ -13,6 +13,11 @@ sdkconfig.old
 *-bak
 _autosave-*
 *.kicad_prl
+*.lck
+~*
+
+# Blender
+*.blend1
 
 # OS / Editor
 .DS_Store
