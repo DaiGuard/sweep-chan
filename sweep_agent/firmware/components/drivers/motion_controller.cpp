@@ -11,6 +11,7 @@ static float s_start_x = 0.0f;
 static float s_start_y = 0.0f;
 static float s_target_dist_mm = 0.0f;
 static float s_target_speed_mps = 0.15f;
+static float s_traveled_dist_mm = 0.0f;
 
 static float s_start_yaw_deg = 0.0f;
 static float s_target_turn_deg = 0.0f;
@@ -34,6 +35,8 @@ void motion_move_forward(float dist_mm, float speed_mps) {
 
   s_start_x = pose.x_mm;
   s_start_y = pose.y_mm;
+  s_start_yaw_deg = pose.yaw_deg;
+  s_traveled_dist_mm = 0.0f;
   s_target_dist_mm = dist_mm;
   s_target_speed_mps = speed_mps;
 
@@ -67,6 +70,10 @@ bool motion_is_completed(void) {
   return s_completed;
 }
 
+float motion_get_traveled_distance(void) {
+  return s_traveled_dist_mm;
+}
+
 static float normalize_angle_deg(float a) {
   while (a > 180.0f) a -= 360.0f;
   while (a < -180.0f) a += 360.0f;
@@ -85,6 +92,7 @@ void motion_update(const RobotPose *current_pose, const float wall_dist_mm[4], f
       float dx = current_pose->x_mm - s_start_x;
       float dy = current_pose->y_mm - s_start_y;
       float traveled_mm = std::hypot(dx, dy);
+      s_traveled_dist_mm = traveled_mm;
 
       // Check for obstacle collision prevention (Front wall < 40mm)
       if (wall_dist_mm && wall_dist_mm[0] < 40.0f && traveled_mm > 20.0f) {
@@ -103,8 +111,10 @@ void motion_update(const RobotPose *current_pose, const float wall_dist_mm[4], f
         break;
       }
 
-      // 3. Wall centering differential steering
+      // 3. Differential steering: Dual-wall centering + Heading hold
       float steer_correction = 0.0f;
+      bool centered = false;
+
       if (wall_dist_mm) {
         float left_dist = wall_dist_mm[1];
         float right_dist = wall_dist_mm[2];
@@ -116,13 +126,15 @@ void motion_update(const RobotPose *current_pose, const float wall_dist_mm[4], f
           // Centering between two walls: error = left - right
           float error = left_dist - right_dist;
           steer_correction = -error * WALL_KP;
-        } else if (has_left) {
-          float error = left_dist - WALL_NOMINAL_DIST_MM;
-          steer_correction = -error * WALL_KP;
-        } else if (has_right) {
-          float error = right_dist - WALL_NOMINAL_DIST_MM;
-          steer_correction = error * WALL_KP;
+          centered = true;
         }
+      }
+
+      if (!centered) {
+        // Heading hold: keep robot strictly aligned with initial corridor direction
+        float yaw_error = normalize_angle_deg(current_pose->yaw_deg - s_start_yaw_deg);
+        const float HEADING_KP = 0.05f;
+        steer_correction = yaw_error * HEADING_KP;
       }
 
       // Linear speed [m/s] to wheel angular speed [rad/s]
@@ -166,3 +178,22 @@ void motion_update(const RobotPose *current_pose, const float wall_dist_mm[4], f
       break;
   }
 }
+
+void motion_align_to_grid(int col, int row, int heading_dir, const float wall_dist_mm[4]) {
+  float nominal_x = col * 180.0f + 90.0f;
+  float nominal_y = row * 180.0f + 90.0f;
+  float nominal_yaw = 0.0f;
+
+  switch (heading_dir) {
+    case 0: nominal_yaw = 90.0f; break;   // NORTH (+Y)
+    case 1: nominal_yaw = 0.0f; break;    // EAST (+X)
+    case 2: nominal_yaw = -90.0f; break;  // SOUTH (-Y)
+    case 3: nominal_yaw = 180.0f; break;  // WEST (-X)
+    default: break;
+  }
+
+  // Snap odometry to exact cell center and cardinal yaw
+  odometry_set_position(nominal_x, nominal_y);
+  odometry_set_heading(nominal_yaw);
+}
+

@@ -2,18 +2,14 @@
 #define SWEEP_AGENT_FIRMWARE_COMPONENTS_ODOMETRY_INCLUDE_ODOMETRY_H_
 
 #include <stdint.h>
+#include <stdbool.h>
+#include "pose_estimator.h"
 
 #ifdef __cplusplus
 extern "C" {
 #endif
 
-typedef struct {
-  float x_mm;          // Robot center X in course mm
-  float y_mm;          // Robot center Y in course mm
-  float yaw_deg;       // Heading angle in degrees (0 = East, 90 = North)
-  float linear_vel_mps;// Linear forward velocity in m/s
-  float angular_vel_deg;// Angular velocity in deg/s
-} RobotPose;
+typedef PoseEstimate RobotPose;
 
 /**
  * @brief Initialize odometry with starting position and heading.
@@ -22,14 +18,14 @@ typedef struct {
 void odometry_init(float start_x_mm, float start_y_mm, float start_yaw_deg);
 
 /**
- * @brief Update odometry using latest encoder values and IMU heading.
- * 
- * @param left_rad Total accumulated left wheel rotation [rad]
- * @param right_rad Total accumulated right wheel rotation [rad]
- * @param imu_yaw_deg Current IMU heading in degrees
- * @param dt_sec Time interval since last update in seconds
+ * @brief Legacy update odometry using latest encoder values and direct IMU heading.
  */
 void odometry_update(float left_rad, float right_rad, float imu_yaw_deg, float dt_sec);
+
+/**
+ * @brief Full sensor-fusion update using encoders, 3-axis gyro, and 3-axis accelerometer.
+ */
+void odometry_update_imu(float left_rad, float right_rad, const float gyro_rad_s[3], const float accel_m_s2[3], float dt_sec);
 
 /**
  * @brief Get current estimated robot pose.
@@ -40,6 +36,11 @@ void odometry_get_pose(RobotPose *pose);
  * @brief Reset position to exact cell center (useful after wall alignment).
  */
 void odometry_set_position(float x_mm, float y_mm);
+
+/**
+ * @brief Reset heading to known angle in degrees.
+ */
+void odometry_set_heading(float yaw_deg);
 
 #ifdef __cplusplus
 }

@@ -50,6 +50,11 @@ void motion_stop(void);
 bool motion_is_completed(void);
 
 /**
+ * @brief Get distance in mm traveled during the last/current forward motion.
+ */
+float motion_get_traveled_distance(void);
+
+/**
  * @brief Update motion control loop (call periodically at 50Hz).
  * Computes wheel velocity commands and applies to HAL with wall-centering feedback.
  * 
@@ -58,6 +63,16 @@ bool motion_is_completed(void);
  * @param dt_sec Time elapsed since last update in seconds
  */
 void motion_update(const RobotPose *current_pose, const float wall_dist_mm[4], float dt_sec);
+
+/**
+ * @brief Align robot odometry to expected grid cell center and cardinal yaw.
+ * 
+ * @param col Target cell column (0..15)
+ * @param row Target cell row (0..7)
+ * @param heading_dir Expected cardinal direction (0=NORTH, 1=EAST, 2=SOUTH, 3=WEST)
+ * @param wall_dist_mm Current wall distance readings [mm]
+ */
+void motion_align_to_grid(int col, int row, int heading_dir, const float wall_dist_mm[4]);
 
 #ifdef __cplusplus
 }

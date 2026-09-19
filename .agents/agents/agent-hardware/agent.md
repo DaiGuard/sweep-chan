@@ -8,12 +8,10 @@ tools:
   - list_dir
   - find_by_name
   - grep_search
-  - run_command
   - send_message
   - ask_question
   - search_web
   - read_url_content
-  - mcp:fusion360/*
 workspace: inherit
 ---
 
