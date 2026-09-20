@@ -23,3 +23,6 @@ _autosave-*
 # OS / Editor
 .DS_Store
 Thumbs.db
+
+# Test output
+test_output/

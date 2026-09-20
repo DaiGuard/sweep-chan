@@ -240,7 +240,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "v1.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -488,7 +488,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "sweep_agent_board.kicad_pro",
+    "filename": "main_board.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -656,18 +656,18 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "sweep_agent_board.kicad_sch",
-        "name": "sweep_agent_board",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "filename": "main_board.kicad_sch",
+        "name": "main_board",
+        "uuid": "e2c7a401-9876-4d2b-b8fa-531a7c093a11"
       }
     ],
-    "used_designators": "",
+    "used_designators": "U2,R3,R15,D5,C7-10",
     "variants": []
   },
   "sheets": [
     [
-      "c249d6c9-b1e4-49d4-aace-730c7d0e99a3",
-      "Root"
+      "e2c7a401-9876-4d2b-b8fa-531a7c093a11",
+      "main_board"
     ]
   ],
   "text_variables": {},
