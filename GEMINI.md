@@ -49,6 +49,26 @@
 - **KiCad MCP (`kicad`)**: 電子回路設計を行う（回路図作成・編集、PCBレイアウト、DRC/ERC検証、製造データ出力）
 - **JLCPCB Parts MCP (`jlcpcb-parts`)**: 実装できるパーツリストを入手する（JLCPCB SMTパーツ検索、在庫・型番・Basic/Extended区分確認）
 - **DigiKey MCP (`digikey`)**: パーツのスペックシートを入手する（データシート取得、ピンアサイン・電気的定格の検証）
+- **Ollama MCP (`ollama`)**: Docker 常駐コンテナ上のローカル LLM（Qwen2.5 / Qwen2.5-Coder）を利用する（`.agents/mcp/ollama_mcp_server.py` によるコード生成・ファイル直接要約・スペック抽出）
+
+## AIエージェント開発運用体制（ハーネスエンジニアリング）
+
+本プロジェクトでは、制約・ルール駆動AI開発（ハーネスエンジニアリング）とトークン最適化のため、**Tier 1 (Google AI Pro)** と **Tier 2 (ローカルLLM: Ollama MCP)** の2層エージェント体制で自律分担開発を行います。
+
+### 【Tier 1: クラウド (Google AI Pro) — 高度なシステム設計・空間推論・全体統括】
+- **`orchestrator`**: 全体統括、要求分解、エージェント間オーケストレーション
+- **`agent-circuit`**: KiCad 電子回路トポロジー・PCBアートワーク設計（純化）
+- **`agent-firmware`**: M5Stack CoreS3 Lite (ESP-IDF) リアルタイム制御ロジック・タスク同期設計（純化）
+- **`agent-hardware`**: Fusion 360 シャーシ・アーム機構・カメラ治具 3D CAD 設計
+- **`agent-simulation`**: Isaac Sim 物理シミュレーション環境構築・Blender USD アセット作成
+
+### 【Tier 2: ローカルLLM (Ollama MCP) — 高速データ処理・プロトコル・ドキュメント・制約監査】
+常駐 Docker コンテナ（`ollama/ollama:latest`, ポート 11434）上の Qwen2.5 モデル群を `ollama` MCP ツール（`ollama_generate`, `ollama_summarize_file`）経由で実行します。
+- **`agent-protocol`** ★新設: `sweep_common/protocol/` 専任（モデル: `qwen2.5-coder:7b`, MCP: `ollama`）。C++/Python 共通パケット定義・MessagePack/CRC-16 コード一元生成・整合性テスト
+- **`agent-doc-spec`** ★新設: データシートスペック要約・定格抽出（モデル: `qwen2.5:7b`, MCP: `digikey`, `jlcpcb-parts`, `ollama`）、`BOM_REPORT.md` 生成、ハーネス製造手順書、技術ドキュメント作成
+- **`agent-vision`**: `sweep_eye/software/` 専任（モデル: `qwen2.5-coder:7b`, MCP: `ollama`）。Raspberry Pi 4 向け Python 画像認識・追跡・通信配信・pytest TDD 開発（完全ローカル運用）
+- **`agent-guardrail`** ★新設: ハーネス制約（`.agents/rules/`）静的監査（モデル: `qwen2.5:7b`, MCP: `ollama`）、禁止コマンド・境界違反チェック、生ログ要約（コンテキスト圧縮）
+
 
 ## コーディング規約 & スタイル
 

@@ -20,6 +20,12 @@
         "digikey": {
             "command": "digikey-mcp",
             "args": []
+        },
+        "ollama": {
+            "command": "python3",
+            "args": [
+                ".agents/mcp/ollama_mcp_server.py"
+            ]
         }
     }
 }

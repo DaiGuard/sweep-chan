@@ -1,12 +1,13 @@
 # Firmware Development Rules (ESP-IDF / C++)
 
-適用対象: `sweep_agent/firmware/`, `sweep_common/protocol/`
+適用対象: `sweep_agent/firmware/`
 
 ## 技術スタック & 環境
 - フレームワーク: ESP-IDF v5.x
 - ターゲットMCU: ESP32-S3 (M5Stack CoreS3 Lite)
 - 言語: C++17 / C++20 (Google C++ Style Guide 準拠)
 - OS: FreeRTOS
+- プロトコル連携: `sweep_common/protocol/` は `agent-protocol` が一元管理し、本コンポーネントは生成されたヘッダーを参照のみとする。
 
 ## 設計原則
 1. **コア分離**:

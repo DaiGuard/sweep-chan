@@ -1,12 +1,13 @@
 # Vision & Software Development Rules (Raspberry Pi 4 / Python)
 
-適用対象: `sweep_eye/software/`, `sweep_common/protocol/`
+適用対象: `sweep_eye/software/`
 
 ## 技術スタック & 環境
 - プラットフォーム: Raspberry Pi 4 (Raspberry Pi OS 64-bit)
 - 言語: Python 3.10+ (Google Python Style Guide 準拠)
 - パッケージ管理: `uv`
 - ライブラリ: OpenCV (`cv2`), `msgpack`, `numpy`
+- プロトコル連携: `sweep_common/protocol/` は `agent-protocol` が一元管理し、本コンポーネントは生成されたモジュールを参照のみとする。
 
 ## 設計原則
 1. **歪み補正 & 正規化**:
