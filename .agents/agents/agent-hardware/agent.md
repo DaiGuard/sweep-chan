@@ -13,7 +13,8 @@ tools:
   - ask_question
   - search_web
   - read_url_content
-  - mcp:fusion360/*
+mcp_servers:
+   - fusion360
 workspace: inherit
 ---
 

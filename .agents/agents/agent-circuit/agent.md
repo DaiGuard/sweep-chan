@@ -13,9 +13,10 @@ tools:
    - ask_question
    - search_web
    - read_url_content
-   - mcp:kicad/*
-   - mcp:jlcpcb-parts/*
-   - mcp:digikey/*
+mcp_servers:
+   - kicad
+   - jlcpcb-parts
+   - digikey
 workspace: inherit
 ---
 
