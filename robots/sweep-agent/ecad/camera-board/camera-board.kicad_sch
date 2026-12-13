@@ -6505,6 +6505,18 @@
 		)
 		(uuid "0a049fc8-f451-4bf1-99d6-f0b1afe8abb1")
 	)
+	(junction
+		(at 96.52 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d3de9d69-5fdc-4514-90eb-3dc679099981")
+	)
+	(junction
+		(at 210.82 127.0)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "65dcea78-7663-4d5c-80c6-fe7815af22d3")
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")
