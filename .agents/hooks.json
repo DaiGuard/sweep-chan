@@ -1,0 +1,37 @@
+{
+  "safety-guard": {
+    "enabled": true,
+    "PreToolUse": [
+      {
+        "matcher": "run_command|write_file|edit_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ./hooks/safety_guard.py",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  },
+  "session-context": {
+    "enabled": true,
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python3 ./hooks/session_context.py",
+        "timeout": 5
+      }
+    ]
+  },
+  "verify-gate": {
+    "enabled": true,
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python3 ./hooks/verify_gate.py",
+        "timeout": 10
+      }
+    ]
+  }
+}

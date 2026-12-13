@@ -1,0 +1,172 @@
+version: 1
+target_event: "第47回 全日本マイクロマウス大会 (2027-02-20..21)"
+
+milestones:
+  - id: M0
+    title: 開発基盤・エージェントハーネス・通信契約確定
+  - id: M1
+    title: 単体実装・ホストテスト・SIL/モック疎通
+  - id: M2
+    title: MuJoCo 統合閉ループ（Middle Loop）確立
+  - id: M3
+    title: 実機ハードウェア統合・HIL・競技リハーサル
+
+tasks:
+  # --- M0: Foundation & Contract ---
+  - id: T001
+    milestone: M0
+    title: エージェントハーネス（Rules / Hooks / Skills）整備
+    owner: "@Dai_Guard"
+    domain: .agents
+    status: done
+    depends_on: []
+    verify_scope: cad
+    done_criteria:
+      - ルートおよびドメイン別 AGENTS.md が 24KB 上限内で整備されている
+      - .agents/hooks.json (PreToolUse/SessionStart/Stop) が模擬 JSON テストを通過している
+      - .agents/skills/ の基本5スキルと verify.py が実行可能である
+
+  - id: T002
+    milestone: M0
+    title: 依存グラフ・タスクDAG・ワークフローグラフ整備
+    owner: "@Dai_Guard"
+    domain: docs
+    status: done
+    depends_on: [T001]
+    verify_scope: graph
+    done_criteria:
+      - docs/graph/{dependencies,tasks,workflows}.yaml が妥当性検証（DAG/参照整合）を通過する
+      - graph_cli.py で ready タスク抽出・影響範囲算出・Mermaid 生成ができる
+      - SessionStart フックと verify.py がグラフと連動している
+
+  - id: T003
+    milestone: M0
+    title: common/protocol/ 通信契約実装（79B VisionFieldPacket + CRC16 + UART定義）
+    owner: shared
+    domain: common/protocol
+    status: done
+    depends_on: [T002]
+    verify_scope: protocol
+    done_criteria:
+      - C/C++ ヘッダで static_assert(sizeof(VisionFieldPacket) == 79) が通る
+      - Python 実装と C/C++ 実装が共通テストベクタでバイト列・CRC16 完全一致する
+      - アーム UART コマンド/応答のパーサ・シリアライザが単体テスト通過する
+
+  - id: T004
+    milestone: M0
+    title: Python 開発環境（pyproject.toml / uv + pytest + ruff）初期化
+    owner: shared
+    domain: simulation
+    status: todo
+    depends_on: [T002]
+    verify_scope: all
+    done_criteria:
+      - uv run pytest がワークスペース全体で実行可能である（依存追加はユーザー承認後に実施）
+      - verify.py --scope all が Python テストを実行できる
+
+  # --- M1: Unit & SIL / Mock ---
+  - id: T101
+    milestone: M1
+    title: sweep-agent FW 骨格構築（PlatformIO + robot_hal / robot_core / robot_factory + ホストテスト）
+    owner: "@Dai_Guard"
+    domain: robots/sweep-agent
+    status: todo
+    depends_on: [T003]
+    verify_scope: sweep-agent
+    done_criteria:
+      - robot_core に #ifdef が一切含まれない
+      - PlatformIO で native 単体テストと実機ターゲットビルドが通る
+      - VisionFieldPacket 受信と IShooter ステートマシンが単体テスト通過する
+
+  - id: T102
+    milestone: M1
+    title: sweep-eye ビジョン認識骨格（ArUco Board 姿勢推定 + ボール検出 + 79B パケット配信）
+    owner: "@Dai_Guard"
+    domain: robots/sweep-eye
+    status: todo
+    depends_on: [T003, T004]
+    verify_scope: sweep-eye
+    done_criteria:
+      - 合成画像入力でロボット位置・Yaw角・ボール位置を検出し 79B パケットを生成できる
+      - 一部 ArUco マーカー遮蔽ケースの単体テストが通る
+
+  - id: T103
+    milestone: M1
+    title: ロボアーム UART モックおよび把持・射出シーケンス結合テスト
+    owner: "@Dai_Guard"
+    domain: robots/sweep-agent
+    status: todo
+    depends_on: [T003, T101]
+    verify_scope: sweep-agent
+    done_criteria:
+      - $GRAB / $THROW / $HOME / $STATUS? 応答および異常タイムアウト時の ERROR 遷移が自動テスト通過する
+
+  # --- M2: MuJoCo Closed-Loop (Middle Loop) ---
+  - id: T201
+    milestone: M2
+    title: MuJoCo モデル構築（field_scene.xml / sweep-agent.xml / sweep-eye.xml）
+    owner: shared
+    domain: simulation
+    status: todo
+    depends_on: [T004]
+    verify_scope: simulation
+    done_criteria:
+      - CAD 相対シンボリックリンク経由で 16x8 迷路・φ70mm ボール・ロボットがエラーなくロードできる
+      - ヘッドレスで 1 ステップ以上の物理更新と俯瞰カメラレンダリングが成功する
+
+  - id: T202
+    milestone: M2
+    title: MuJoCo ブリッジ実装（sim_camera_server.py / sim_mcu_bridge.py）
+    owner: shared
+    domain: simulation
+    status: todo
+    depends_on: [T003, T201]
+    verify_scope: simulation
+    done_criteria:
+      - 俯瞰カメラ画像配信と物理状態⇔制御ロジックの中継が 10〜20Hz 相当で疎通する
+
+  - id: T203
+    milestone: M2
+    title: ヘッドレス競技シナリオ & KPI 評価ループ（単一ボール発見→回収→射出）
+    owner: shared
+    domain: simulation
+    status: todo
+    depends_on: [T101, T102, T202]
+    verify_scope: simulation
+    done_criteria:
+      - 再現可能なヘッドレスシナリオで成功率・所要時間・壁衝突回数を JSON 出力し合否判定できる
+
+  # --- M3: Hardware & HIL ---
+  - id: T301
+    milestone: M3
+    title: sweep-agent ECAD 回路・PCB 設計および KiCad ERC/DRC 検証
+    owner: "@Dai_Guard"
+    domain: robots/sweep-agent
+    status: todo
+    depends_on: [T001]
+    verify_scope: ecad
+    done_criteria:
+      - docs/specs/hardware-pinout.md の禁止ピン・I2Cアドレス競合を回避している
+      - kicad-cli ERC / DRC が違反ゼロで通過する
+
+  - id: T302
+    milestone: M3
+    title: 実機具象ドライバ実装（自機A CoreS3 Lite / 他機B DevKitC-32E）& ベンチテスト
+    owner: "@Dai_Guard"
+    domain: robots/sweep-agent
+    status: todo
+    depends_on: [T101, T301]
+    verify_scope: sweep-agent
+    done_criteria:
+      - 実機ドライバが robot_hal 契約を満たし、承認済みベンチテストで基本走行・射出を確認済み
+
+  - id: T303
+    milestone: M3
+    title: 実カメラ sweep-eye ⇔ 実機 sweep-agent 統合競技リハーサル
+    owner: shared
+    domain: simulation
+    status: todo
+    depends_on: [T102, T103, T203, T302]
+    verify_scope: all
+    done_criteria:
+      - 実フィールドで俯瞰認識→自律走行→把持→相手陣地射出のエンドツーエンド動作を確認済み

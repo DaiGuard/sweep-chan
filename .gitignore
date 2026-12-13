@@ -1,0 +1,28 @@
+# SolidCraft lock / recovery files
+.~*.sc.lock
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# PlatformIO / ESP-IDF
+.pio/
+build/
+sdkconfig.old
+
+# KiCad lock / backup / auto-generated files
+*-backups/
+*.lck
+~*.lck
+fp-info-cache
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+
+# Agent verification runtime state & scratch builds
+.agents/state/
+*.out
+*.o

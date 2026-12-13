@@ -1,0 +1,116 @@
+version: 1
+description: >-
+  Agent execution workflow graphs (orchestration blueprints) connecting skills,
+  verification gates, and review checkpoints for sweep-chan.
+
+workflows:
+  - id: feature_dev_flow
+    title: 標準機能開発フロー（Inner Loop）
+    trigger: タスクDAGから単一ドメインのタスクを実行するとき
+    steps:
+      - id: pick_task
+        actor: coordinator
+        skill: graph-ops
+        action: "graph_cli.py ready でブロッカーのないタスクを選定しブランチ作成"
+        next: [implement]
+      - id: implement
+        actor: implementer
+        skill: dev-loop
+        action: "対象ドメインの AGENTS.md と docs/specs/ に従い最小単位で実装"
+        next: [verify]
+      - id: verify
+        actor: verifier
+        skill: verify-workspace
+        action: "graph_cli.py impact で算出した scope に対し verify.py を実行"
+        on_fail: implement
+        next: [prepare_commit]
+      - id: prepare_commit
+        actor: coordinator
+        skill: dev-loop
+        action: "作業ブランチにコミットし tasks.yaml の状態更新・ユーザーレビュー依頼"
+        next: [retro]
+      - id: retro
+        actor: coordinator
+        skill: harness-retro
+        action: "学びや再発防止策があれば Rules / Hooks / Skills に還流（任意）"
+        next: []
+
+  - id: contract_update_flow
+    title: 通信契約変更フロー（Contract-First）
+    trigger: common/protocol/ または docs/specs/protocol.md を変更するとき
+    steps:
+      - id: impact_analysis
+        actor: coordinator
+        skill: graph-ops
+        action: "graph_cli.py impact contract_protocol で全影響先を列挙"
+        next: [sync_contract]
+      - id: sync_contract
+        actor: implementer
+        skill: protocol-change
+        action: "C/C++ ヘッダ・Python モジュール・docs/specs/protocol.md を同時更新"
+        next: [cross_verify]
+      - id: cross_verify
+        actor: verifier
+        skill: verify-workspace
+        action: "verify.py --scope protocol および影響ドメインのテストを実行"
+        on_fail: sync_contract
+        next: [team_review]
+      - id: team_review
+        actor: human_gate
+        skill: protocol-change
+        action: "影響サマリを提示し @Dai_Guard / @blink_led33 / @gde_tualet レビュー承認を得る"
+        next: []
+
+  - id: cad_sync_flow
+    title: CAD → シミュレーション反映フロー
+    trigger: robots/*/cad/ または simulation/assets/field/ を更新するとき
+    steps:
+      - id: export_cad
+        actor: cad_author
+        skill: cad-to-sim
+        action: "SSOT ディレクトリで .sc 更新および .step/.stl エクスポート"
+        next: [check_links]
+      - id: check_links
+        actor: verifier
+        skill: cad-to-sim
+        action: "check_cad_links.py で相対シンボリックリンクと実体存在を検証"
+        on_fail: export_cad
+        next: [sim_smoke]
+      - id: sim_smoke
+        actor: verifier
+        skill: verify-workspace
+        action: "verify.py --scope simulation で MJCF ロード・物理スモークテスト確認"
+        on_fail: export_cad
+        next: []
+
+  - id: sim_optimization_loop
+    title: MuJoCo 定量改善ループ（Middle Loop / Step 3 接続用）
+    trigger: 走行制御・経路探索・認識アルゴリズムのKPIを反復改善するとき
+    steps:
+      - id: baseline_eval
+        actor: evaluator
+        skill: verify-workspace
+        action: "simulation/scenarios/ をヘッドレス実行しベースラインKPIを記録"
+        next: [propose_change]
+      - id: propose_change
+        actor: implementer
+        skill: dev-loop
+        action: "ボトルネック分析に基づき制御・パラメータ・ロジックの仮説変更を実装"
+        next: [inner_verify]
+      - id: inner_verify
+        actor: verifier
+        skill: verify-workspace
+        action: "単体テスト・ビルドを通過させる"
+        on_fail: propose_change
+        next: [kpi_eval]
+      - id: kpi_eval
+        actor: evaluator
+        skill: verify-workspace
+        action: "同一シナリオでKPIを再測定し改善なら採用・悪化なら棄却して反復"
+        on_fail: propose_change
+        next: [retro]
+      - id: retro
+        actor: coordinator
+        skill: harness-retro
+        action: "有効だった知見・失敗パターンをハーネスへ還流"
+        next: []
