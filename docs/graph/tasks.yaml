@@ -9,7 +9,7 @@ milestones:
   - id: M2
     title: MuJoCo 統合閉ループ（Middle Loop）確立
   - id: M3
-    title: 実機ハードウェア統合・HIL・競技リハーサル
+    title: 実機ハードウェア設計・統合・HIL・競技リハーサル
 
 tasks:
   # --- M0: Foundation & Contract ---
@@ -155,7 +155,7 @@ tasks:
     owner: "@Dai_Guard"
     domain: robots/sweep-agent
     status: todo
-    depends_on: [T101, T301]
+    depends_on: [T101, T301, T304]
     verify_scope: sweep-agent
     done_criteria:
       - 実機ドライバが robot_hal 契約を満たし、承認済みベンチテストで基本走行・射出を確認済み
@@ -166,7 +166,44 @@ tasks:
     owner: shared
     domain: simulation
     status: todo
-    depends_on: [T102, T103, T203, T302]
+    depends_on: [T102, T103, T203, T302, T305]
     verify_scope: all
     done_criteria:
       - 実フィールドで俯瞰認識→自律走行→把持→相手陣地射出のエンドツーエンド動作を確認済み
+
+  - id: T304
+    milestone: M3
+    title: "sweep-agent MCAD 機構・筐体設計（SolidCraft: 車体・アーム/センサ搭載・ArUco天面・STEP/STL出力）"
+    owner: "@Dai_Guard"
+    domain: robots/sweep-agent
+    status: todo
+    depends_on: [T001]
+    verify_scope: cad
+    done_criteria:
+      - robots/sweep-agent/cad/sweep-agent.sc が SolidCraft でパラメトリック設計され、寸法・干渉ゼロ・最小肉厚チェックを通過している
+      - 搭載電装品（CoreS3 Lite / DevKitC-32E・駆動系・4方向距離センサ・射出/回収機構・バッテリ）と天面 ArUco Board（20〜30mm角複数マーカー）配置領域および ECAD 基板外形が整合している
+      - robots/sweep-agent/cad/export/sweep-agent.{step,stl} が最新化され、check_cad_links.py がエラー・警告ゼロで通過する
+
+  - id: T305
+    milestone: M3
+    title: "sweep-eye MCAD カメラマウント・筐体設計（SolidCraft: 天井固定・画角確保・STEP/STL出力）"
+    owner: "@blink_led33"
+    domain: robots/sweep-eye
+    status: todo
+    depends_on: [T001]
+    verify_scope: cad
+    done_criteria:
+      - robots/sweep-eye/cad/sweep-eye.sc が SolidCraft でパラメトリック設計され、16x8 マス迷路全体を収める画角・固定剛性・干渉チェックを通過している
+      - robots/sweep-eye/cad/export/sweep-eye.{step,stl} が最新化され、check_cad_links.py がエラー・警告ゼロで通過する
+
+  - id: T306
+    milestone: M3
+    title: "競技フィールド・φ70mm ボール CAD 整備（SolidCraft: field.sc 検証・STEP/STL出力）"
+    owner: shared
+    domain: simulation
+    status: todo
+    depends_on: [T001]
+    verify_scope: cad
+    done_criteria:
+      - simulation/assets/field/field.sc が 16x8 マス迷路・壁・φ70mm 黄色ボール仕様に整合し、寸法・干渉チェックを通過している
+      - simulation/assets/field/export/field.{step,stl} が最新化され、check_cad_links.py がエラー・警告ゼロで通過する

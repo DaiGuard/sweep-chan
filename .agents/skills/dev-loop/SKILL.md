@@ -23,7 +23,7 @@ description: >-
 
 2. **最小単位での設計・実装**
    - 契約（`common/protocol/`）を跨ぐ変更がある場合は、先に `protocol-change` スキルに従う。
-   - CAD アセットの更新を伴う場合は、`cad-to-sim` スキルに従い SSOT と相対シンボリックリンクを維持する。
+   - ハードウェア機構・筐体 CAD（`robots/*/cad/`, `simulation/assets/field/`）を設計・編集する場合は、`solidcraft-cad` スキルで SolidCraft 設計・数値検証・SSOT エクスポートを行い、続けて `cad-to-sim` スキルで相対シンボリックリンクと MuJoCo 整合を確認する。
    - 不変条件（`robot_core` への `#ifdef` 禁止、GPIO 禁止ピン、`uv` 環境、79B パケット固定長など）を守って実装する。
 
 3. **Inner Loop（自動検証・修正サイクル）**

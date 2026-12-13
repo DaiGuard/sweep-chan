@@ -19,5 +19,6 @@
 ## CAD (`cad/`) / ECAD (`ecad/`) の不変条件
 
 - `robots/sweep-eye/cad/` がカメラマウント・筐体の SolidCraft 実体（`.sc`）および `export/`（`.step`, `.stl`）の **単一ソース（SSOT）**。
+- SolidCraft MCP による設計・編集・数値検証（画角/干渉/固定剛性）・エクスポートは `.agents/skills/solidcraft-cad/SKILL.md` に従う（デスクトップ起動中は `solidcraft-live` を使用し、`.~*.sc.lock` はコミットしない）。
 - `simulation/assets/sweep-eye/` から相対シンボリックリンクで参照されるため、ファイル名・配置変更時はシミュレーション側との整合を確認する。
 - ECAD を追加・更新した場合は `kicad-cli` で ERC / DRC を検証する。

@@ -34,5 +34,6 @@
 ## CAD (`cad/`) の不変条件
 
 - `robots/sweep-agent/cad/` が SolidCraft ネイティブ（`.sc`）および `export/`（`.step`, `.stl`）の **単一ソース（SSOT）**。
+- SolidCraft MCP による設計・編集・数値検証（寸法/干渉/肉厚/穴径）・エクスポートは `.agents/skills/solidcraft-cad/SKILL.md` に従う（デスクトップ起動中は `solidcraft-live` を使用し、`.~*.sc.lock` はコミットしない）。
 - `simulation/assets/sweep-agent/` から相対シンボリックリンクで参照されるため、エクスポートファイル名を変更する場合はシミュレーション側の参照も必ず同時に確認する。
 - 車体天面には ArUco Board（20〜30mm 角複数マーカー）の配置スペースを確保すること。

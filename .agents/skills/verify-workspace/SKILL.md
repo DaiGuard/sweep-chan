@@ -17,7 +17,7 @@ description: >-
    ```bash
    python3 .agents/skills/verify-workspace/scripts/verify.py --doctor
    ```
-   `pio`, `uv`, `python3`, `cmake`, `ninja`, `kicad-cli`, `idf.py`, `qemu-system-xtensa` の検出状況を確認する。
+   `pio`, `uv`, `python3`, `cmake`, `ninja`, `kicad-cli`, `solidcraft`, `solidcraft-cli`, `idf.py`, `qemu-system-xtensa` の検出状況を確認する。
 
 2. **全体検証**
    ```bash
@@ -27,7 +27,7 @@ description: >-
 3. **スコープ別検証**
    変更箇所に応じて高速に絞って実行できる：
    - `--scope graph`: `docs/graph/{dependencies,tasks,workflows}.yaml` の循環依存・参照整合チェック
-   - `--scope cad`: `simulation/assets/{sweep-agent,sweep-eye}/` の相対シンボリックリンク整合チェック
+   - `--scope cad`: `robots/*/cad/` および `simulation/assets/` の SolidCraft SSOT（`.sc` / `export/*.{step,stl}`）存在・鮮度と相対シンボリックリンク整合チェック
    - `--scope protocol`: `common/protocol/` の C/Python 同期チェックおよびテスト実行
    - `--scope sweep-agent`: `robots/sweep-agent/firmware/` の PlatformIO ビルド/テスト（`platformio.ini` が存在する場合）
    - `--scope sweep-eye`: `robots/sweep-eye/firmware/` の `uv run pytest`（テストが存在する場合）

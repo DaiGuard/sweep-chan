@@ -61,9 +61,47 @@ workflows:
         action: "影響サマリを提示し @Dai_Guard / @blink_led33 / @gde_tualet レビュー承認を得る"
         next: []
 
+  - id: solidcraft_cad_design_flow
+    title: SolidCraft ハードウェア MCAD 設計・検証・同期フロー
+    trigger: robots/sweep-agent/cad/, robots/sweep-eye/cad/, または simulation/assets/field/ を SolidCraft で新規設計・修正するとき
+    steps:
+      - id: inspect_and_plan
+        actor: cad_author
+        skill: solidcraft-cad
+        action: "docs/specs/・ドメイン AGENTS.md と既存 .sc (inspect_design) を確認し、寸法・干渉・肉厚の数値チェック基準とチェックポイントを定義"
+        next: [model_parametric]
+      - id: model_parametric
+        actor: cad_author
+        skill: solidcraft-cad
+        action: "SolidCraft MCP（起動中は solidcraft-live、非起動時は solidcraft）でパラメトリックにモデリング・編集（batch / timeline.edit / parameters.change 活用）"
+        next: [cad_verify]
+      - id: cad_verify
+        actor: verifier
+        skill: solidcraft-cad
+        action: "measure / inspect.interference / inspect.thickness / body_topology で数値検証し、screenshot または gemcad_viewer_open で外観・差分確認"
+        on_fail: model_parametric
+        next: [export_and_sync]
+      - id: export_and_sync
+        actor: cad_author
+        skill: cad-to-sim
+        action: "SSOT export/ へ .step/.stl を書き出し、check_cad_links.py で相対シンボリックリンクと鮮度を検証"
+        on_fail: model_parametric
+        next: [impact_verify]
+      - id: impact_verify
+        actor: verifier
+        skill: verify-workspace
+        action: "graph_cli.py impact で算出した下流スコープ（cad / simulation / ecad 等）に対し verify.py を実行"
+        on_fail: export_and_sync
+        next: [retro]
+      - id: retro
+        actor: coordinator
+        skill: harness-retro
+        action: "設計上の制約や再発防止策があれば Rules / Hooks / Skills に還流（任意）"
+        next: []
+
   - id: cad_sync_flow
-    title: CAD → シミュレーション反映フロー
-    trigger: robots/*/cad/ または simulation/assets/field/ を更新するとき
+    title: CAD → シミュレーション反映フロー（エクスポート済み同期用）
+    trigger: 手動編集・エクスポート済みの robots/*/cad/ または simulation/assets/field/ をシミュレーションへ同期確認するとき
     steps:
       - id: export_cad
         actor: cad_author

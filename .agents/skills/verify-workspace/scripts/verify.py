@@ -23,6 +23,8 @@ TOOLS = [
     ("ninja", "Ninja build tool"),
     ("make", "Unified Makefile entrypoint"),
     ("kicad-cli", "KiCad ERC/DRC & export CLI"),
+    ("solidcraft", "SolidCraft parametric 3D CAD desktop app (optional / MCAD)"),
+    ("solidcraft-cli", "SolidCraft headless MCP / CLI (optional / MCAD)"),
     ("idf.py", "ESP-IDF CLI (optional / phase-in)"),
     ("qemu-system-xtensa", "QEMU Xtensa emulator (optional / phase-in)"),
     ("clang-format", "C/C++ formatter (optional)"),
@@ -96,6 +98,8 @@ def resolve_changed_scopes(repo_root: Path) -> list[str]:
     for rel in changed:
         if rel.startswith("common/protocol/"):
             scopes.add("protocol")
+        elif rel.startswith("robots/sweep-agent/cad/") or rel.startswith("robots/sweep-eye/cad/") or rel.startswith("simulation/assets/field/"):
+            scopes.add("cad")
         elif rel.startswith("robots/sweep-agent/firmware/"):
             scopes.add("sweep-agent")
         elif rel.startswith("robots/sweep-agent/ecad/") or rel.startswith("robots/sweep-eye/ecad/"):
