@@ -12,11 +12,22 @@ __pycache__/
 build/
 sdkconfig.old
 
-# KiCad lock / backup / auto-generated files
+# KiCad lock / backup / local session / auto-generated files
 *-backups/
+.history/
+*.kicad_prl
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.bak
+*.bck
+*_autosave-*
+_autosave-*
 *.lck
 ~*.lck
 fp-info-cache
+*.dsn
+*.ses
+*.rpt
 
 # OS / Editor
 .DS_Store
