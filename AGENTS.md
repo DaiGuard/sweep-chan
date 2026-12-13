@@ -118,6 +118,16 @@
 5. **ローカル Git 操作（作業ブランチ上）**
    - 作業ブランチの作成・切替（`git switch -c` / `git checkout -b`）、`git add`、`git commit` などのローカル変更記録。
    - **制約**: `main` ブランチへのマージ・直接コミットはローカル・リモートを問わず事前承認対象外（必ずユーザー承認を取得すること）。
+6. **ECAD / MCAD 向け MCP ツールの実行（本プロジェクト限定）**
+   - 対象サーバー: `kicad`, `digikey`, `jlcpcb-parts`, `solidcraft`, `solidcraft-live`
+   - Antigravity は外部 MCP ツールをデフォルト `ask`（毎回確認）として扱うため、特にツール数が多い `kicad`（233 ツール）等で都度確認が発生する。
+   - **推奨クライアント設定**: Antigravity の **Settings > Projects > `sweep-chan` > Permission Grants**（Allow リスト）に以下を登録する（`cad_cad` は都度確認のまま維持）。
+     - `mcp(kicad/*)`
+     - `mcp(digikey/*)`
+     - `mcp(jlcpcb-parts/*)`
+     - `mcp(solidcraft/*)`
+     - `mcp(solidcraft-live/*)`
+   - **制約**: MCP 経由であっても、本リポジトリ（`sweep-chan`）外のファイル書き換えや、`simulation/assets/sweep-agent/`・`simulation/assets/sweep-eye/` への直接書き込み（CAD SSOT 違反）は禁止とする。
 
 ### 4.2 必ずユーザー承認が必要な操作
 
