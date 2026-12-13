@@ -37,7 +37,7 @@ nodes:
     kind: cad_ssot
     owner: "@Dai_Guard"
     verify_scope: cad
-    summary: SolidCraft native (.sc) and exported (.step/.stl) CAD SSOT for sweep-agent
+    summary: SolidCraft MCP native (.sc) and exported (.step/.stl) MCAD SSOT for sweep-agent
 
   - id: ecad_sweep_agent
     path: robots/sweep-agent/ecad/
@@ -58,7 +58,7 @@ nodes:
     kind: cad_ssot
     owner: "@blink_led33"
     verify_scope: cad
-    summary: SolidCraft native (.sc) and exported (.step/.stl) CAD SSOT for sweep-eye
+    summary: SolidCraft MCP native (.sc) and exported (.step/.stl) MCAD SSOT for sweep-eye
 
   - id: ecad_sweep_eye
     path: robots/sweep-eye/ecad/
@@ -79,7 +79,7 @@ nodes:
     kind: cad_ssot
     owner: shared
     verify_scope: cad
-    summary: 16x8 maze field, walls, and phi-70mm yellow balls CAD SSOT
+    summary: SolidCraft MCP 16x8 maze field, walls, and phi-70mm yellow balls CAD SSOT
 
   - id: sim_assets
     path: simulation/assets/
@@ -110,13 +110,25 @@ nodes:
     summary: Headless benchmark scenarios and quantitative KPI scoring (Middle Loop)
 
 edges:
-  # Spec -> Implementation / Contract
+  # Spec -> Implementation / Contract / CAD
   - from: spec_protocol
     to: contract_protocol
     relation: specifies
+  - from: spec_protocol
+    to: cad_sweep_agent
+    relation: aruco_and_ball_constraints
+  - from: spec_protocol
+    to: cad_sweep_eye
+    relation: field_fov_constraints
+  - from: spec_protocol
+    to: sim_field_cad
+    relation: field_and_ball_dimensions
   - from: spec_arch
     to: fw_sweep_agent
     relation: specifies
+  - from: spec_pinout
+    to: cad_sweep_agent
+    relation: constrains_envelope
   - from: spec_pinout
     to: ecad_sweep_agent
     relation: constrains_pins
@@ -150,6 +162,9 @@ edges:
     relation: includes_mesh
   - from: cad_sweep_agent
     to: ecad_sweep_agent
+    relation: mechanical_envelope
+  - from: cad_sweep_eye
+    to: ecad_sweep_eye
     relation: mechanical_envelope
   - from: sim_models
     to: sim_bridge
