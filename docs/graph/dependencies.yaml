@@ -1,0 +1,165 @@
+version: 1
+description: >-
+  Contract, asset, and architectural dependency graph for RoboSweep 2027 (sweep-chan).
+  Used to compute change blast radius and required verification scopes.
+
+nodes:
+  - id: spec_protocol
+    path: docs/specs/protocol.md
+    kind: spec
+    owner: shared
+    verify_scope: protocol
+    summary: VisionFieldPacket (79B + CRC16), ArUco Board, and arm UART 115200bps ASCII spec
+
+  - id: spec_arch
+    path: docs/specs/software-architecture.md
+    kind: spec
+    owner: "@Dai_Guard"
+    verify_scope: sweep-agent
+    summary: Shared FW architecture (robot_core / robot_hal / robot_factory / FreeRTOS 4 tasks)
+
+  - id: spec_pinout
+    path: docs/specs/hardware-pinout.md
+    kind: spec
+    owner: "@Dai_Guard"
+    verify_scope: ecad
+    summary: CoreS3 Lite & DevKitC-32E hardware comparison and GPIO pin constraints
+
+  - id: contract_protocol
+    path: common/protocol/
+    kind: contract
+    owner: shared
+    verify_scope: protocol
+    summary: Single Source of Truth for C/C++ and Python packet & UART command definitions
+
+  - id: cad_sweep_agent
+    path: robots/sweep-agent/cad/
+    kind: cad_ssot
+    owner: "@Dai_Guard"
+    verify_scope: cad
+    summary: SolidCraft native (.sc) and exported (.step/.stl) CAD SSOT for sweep-agent
+
+  - id: ecad_sweep_agent
+    path: robots/sweep-agent/ecad/
+    kind: ecad
+    owner: "@Dai_Guard"
+    verify_scope: ecad
+    summary: KiCad schematics and PCB layout for sweep-agent
+
+  - id: fw_sweep_agent
+    path: robots/sweep-agent/firmware/
+    kind: firmware
+    owner: "@Dai_Guard"
+    verify_scope: sweep-agent
+    summary: PlatformIO / ESP-IDF firmware (robot_core, HAL, drivers, arm control)
+
+  - id: cad_sweep_eye
+    path: robots/sweep-eye/cad/
+    kind: cad_ssot
+    owner: "@blink_led33"
+    verify_scope: cad
+    summary: SolidCraft native (.sc) and exported (.step/.stl) CAD SSOT for sweep-eye
+
+  - id: ecad_sweep_eye
+    path: robots/sweep-eye/ecad/
+    kind: ecad
+    owner: "@blink_led33"
+    verify_scope: ecad
+    summary: KiCad schematics/PCB for sweep-eye lighting/power/sensors
+
+  - id: fw_sweep_eye
+    path: robots/sweep-eye/firmware/
+    kind: vision
+    owner: "@blink_led33"
+    verify_scope: sweep-eye
+    summary: Overhead vision pipeline (maze, balls, ArUco Board pose, 79B packet publisher)
+
+  - id: sim_field_cad
+    path: simulation/assets/field/
+    kind: cad_ssot
+    owner: shared
+    verify_scope: cad
+    summary: 16x8 maze field, walls, and phi-70mm yellow balls CAD SSOT
+
+  - id: sim_assets
+    path: simulation/assets/
+    kind: sim_asset_link
+    owner: shared
+    verify_scope: cad
+    summary: Relative symlinks from simulation/assets/{sweep-agent,sweep-eye}/ to robots/*/cad/
+
+  - id: sim_models
+    path: simulation/models/
+    kind: sim_model
+    owner: shared
+    verify_scope: simulation
+    summary: MuJoCo MJCF models (sweep-agent.xml, sweep-eye.xml, field_scene.xml)
+
+  - id: sim_bridge
+    path: simulation/bridge/
+    kind: sim_bridge
+    owner: shared
+    verify_scope: simulation
+    summary: sim_camera_server.py and sim_mcu_bridge.py connecting MuJoCo to SW/FW
+
+  - id: sim_scenarios
+    path: simulation/scenarios/
+    kind: sim_scenario
+    owner: shared
+    verify_scope: simulation
+    summary: Headless benchmark scenarios and quantitative KPI scoring (Middle Loop)
+
+edges:
+  # Spec -> Implementation / Contract
+  - from: spec_protocol
+    to: contract_protocol
+    relation: specifies
+  - from: spec_arch
+    to: fw_sweep_agent
+    relation: specifies
+  - from: spec_pinout
+    to: ecad_sweep_agent
+    relation: constrains_pins
+  - from: spec_pinout
+    to: fw_sweep_agent
+    relation: constrains_pins
+
+  # Protocol Contract -> Consumers / Producers
+  - from: contract_protocol
+    to: fw_sweep_agent
+    relation: defines_contract
+  - from: contract_protocol
+    to: fw_sweep_eye
+    relation: defines_contract
+  - from: contract_protocol
+    to: sim_bridge
+    relation: defines_contract
+
+  # CAD SSOT -> Symlinks -> MuJoCo Models -> Bridge -> Scenarios
+  - from: cad_sweep_agent
+    to: sim_assets
+    relation: symlinks_to
+  - from: cad_sweep_eye
+    to: sim_assets
+    relation: symlinks_to
+  - from: sim_field_cad
+    to: sim_models
+    relation: includes_mesh
+  - from: sim_assets
+    to: sim_models
+    relation: includes_mesh
+  - from: cad_sweep_agent
+    to: ecad_sweep_agent
+    relation: mechanical_envelope
+  - from: sim_models
+    to: sim_bridge
+    relation: simulates_physics
+  - from: sim_bridge
+    to: sim_scenarios
+    relation: executes_in
+  - from: fw_sweep_agent
+    to: sim_scenarios
+    relation: evaluated_by
+  - from: fw_sweep_eye
+    to: sim_scenarios
+    relation: evaluated_by
