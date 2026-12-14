@@ -4272,7 +4272,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "XT30PW-F_VBAT_OUT"
+		(property "Value" "XT30UPB-M_VBAT_OUT"
 			(at 252.50 78.20 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4283,7 +4283,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_AMASS:AMASS_XT30PW-F_1x02_P2.50mm_Horizontal"
+		(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-M_1x02_P5.0mm_Vertical"
 			(at 246.38 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -4316,7 +4316,7 @@
 				)
 			)
 		)
-		(property "MPN" "XT30PW-F20.G.Y"
+		(property "MPN" "XT30UPB-M"
 			(at 252.50 76.20 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4338,7 +4338,16 @@
 				)
 			)
 		)
-		(property "Notes" "Pin1=GND(-), Pin2=+BATT(+), Female 15A output"
+		(property "LCSC" "C9900258301"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Notes" "Pin1=GND(-), Pin2=+BATT(+), Male 15A vertical output (XT30UPB-M)"
 			(at 246.38 76.2 0)
 			(hide yes)
 			(show_name no)

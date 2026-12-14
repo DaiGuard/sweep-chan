@@ -1,0 +1,158 @@
+<!--
+  RoboSweep 2027 走行ロボット本体 sweep-agent MJCF 定義 (カメラ配置評価用)
+  ============================================================================
+  座標系定義 (ロボット床面接地座標系, 単位: m):
+    +X: 前方 (Forward), +Y: 左方 (Left), +Z: 上方 (Up), Z = 0: 床面
+    SolidCraft ネイティブ座標 (sweep-agent.sc) との変換:
+      X_robot = -Y_cad [mm]
+      Y_robot = +X_cad [mm]
+      Z_robot =  Z_cad + 33.47 [mm]  (タイヤ最下端 Z_cad = -33.47 mm)
+
+  注記 (CAD SSOT / STL ポリゴン数制限について):
+    robots/sweep-agent/cad/export/sweep-agent.stl (simulation/assets/sweep-agent/ 経由で
+    相対リンク済み) は現在 2,172,768 三角形を含み、MuJoCo の STL デコーダ上限 (200,000 面)
+    を超えるため直接ロードできない。本評価モデルでは SolidCraft 実設計の exact BBox 寸法
+    (solidcraft-live inspect_design 計測値) に基づくプリミティブ形状で構成し、かつ一時配置の
+    camera-board を除外して M5Stack 前面ベゼル等との実遮蔽をアーティファクトなく評価する。
+    (T201 統合時には <200k 面の軽量化 STL エクスポートを別途検討すること)
+
+  光学パラメータ (Seeed XIAO ESP32 S3 Sense 標準レンズ OV2640/OV3660 相当):
+    - 対角画角 DFOV = 66.0 deg, アスペクト比 4:3 (評価解像度 320 x 240)
+    - 垂直画角 VFOV = 42.58 deg (fovy="42.58"), 水平画角 HFOV = 54.90 deg
+    - カメラ姿勢式 (前方 +X 向き, 下向き俯角 theta > 0 [rad]):
+      MuJoCo カメラはローカル -Z 視線, +X 右, +Y 上のため
+      xyaxes = [0, -1, 0, sin(theta), 0, cos(theta)]
+      デフォルト: X_cam = 42 mm (0.042 m), Z_cam = 90 mm (0.090 m), theta = 20 deg (sweep-agent.sc 反映済み)
+-->
+<mujoco model="sweep_agent">
+  <compiler angle="radian" coordinate="local" />
+
+  <asset>
+    <material name="mat_m5stack" rgba="0.88 0.89 0.91 1.0" specular="0.3" shininess="0.3" />
+    <material name="mat_pcb_green" rgba="0.10 0.42 0.22 1.0" specular="0.2" shininess="0.2" />
+    <material name="mat_tire" rgba="0.12 0.12 0.13 1.0" specular="0.1" shininess="0.1" />
+    <material name="mat_motor" rgba="0.45 0.47 0.50 1.0" specular="0.3" shininess="0.3" />
+    <material name="mat_battery" rgba="0.16 0.46 0.78 1.0" specular="0.2" shininess="0.2" />
+    <material name="mat_servo" rgba="0.32 0.34 0.38 1.0" specular="0.2" shininess="0.2" />
+    <material name="mat_arm_grasp" rgba="0.95 0.42 0.10 0.85" specular="0.1" shininess="0.1" />
+    <material name="mat_arm_carry" rgba="0.20 0.72 0.90 0.85" specular="0.1" shininess="0.1" />
+  </asset>
+
+  <worldbody>
+    <body name="sweep_agent" pos="0 0 0">
+      <freejoint name="robot_freejoint" />
+      <!-- 暫定総質量 ~0.45 kg (M5Stack + 2S 18350 + Roller485x2 + STS3032x2 + 4基板) -->
+      <inertial pos="0.005 0.0 0.032" mass="0.45" diaginertia="3.0e-4 3.0e-4 4.0e-4" />
+
+      <!-- M5Stack CoreS3 Lite 前面筐体: X=[24.8, 41.4], Y=[-27.2, 27.0], Z=[11.5, 65.5] mm -->
+      <geom
+        name="chassis_m5stack"
+        type="box"
+        pos="0.0331 -0.0001 0.0385"
+        size="0.0083 0.0271 0.0270"
+        material="mat_m5stack"
+        group="0"
+      />
+
+      <!-- sensor-board + カバー (前部 IR センサ基板): X=[14.5, 39.5], Y=[-37.5, 37.5], Z=[2.7, 10.7] mm -->
+      <geom
+        name="chassis_sensor_board"
+        type="box"
+        pos="0.0270 0.0 0.0067"
+        size="0.0125 0.0375 0.0040"
+        material="mat_pcb_green"
+        group="0"
+      />
+
+      <!-- 左右ホイール・タイヤ (Roller485 Lite 外輪): X=5.3mm, Y=±51.1mm, R=25.74mm, 幅10.8mm -->
+      <geom
+        name="chassis_wheel_left"
+        type="cylinder"
+        pos="0.0053 0.0511 0.02574"
+        euler="1.5707963 0 0"
+        size="0.02574 0.0054"
+        material="mat_tire"
+        group="0"
+      />
+      <geom
+        name="chassis_wheel_right"
+        type="cylinder"
+        pos="0.0053 -0.0511 0.02574"
+        euler="1.5707963 0 0"
+        size="0.02574 0.0054"
+        material="mat_tire"
+        group="0"
+      />
+
+      <!-- 左右 Roller485 Lite 本体: X=[-22.5, 25.8], Y=±[26.6, 44.5], Z=[3.9, 46.2] mm -->
+      <geom
+        name="chassis_motor_left"
+        type="box"
+        pos="0.00165 0.03555 0.02505"
+        size="0.02415 0.00895 0.02115"
+        material="mat_motor"
+        group="0"
+      />
+      <geom
+        name="chassis_motor_right"
+        type="box"
+        pos="0.00165 -0.03555 0.02505"
+        size="0.02415 0.00895 0.02115"
+        material="mat_motor"
+        group="0"
+      />
+
+      <!-- 18350 x 2S バッテリ + ホルダ: X=[-38.2, -14.0], Y=[-24.0, 24.0], Z=[15.0, 52.4] mm -->
+      <geom
+        name="chassis_battery"
+        type="box"
+        pos="-0.0261 0.0 0.0337"
+        size="0.0121 0.0240 0.0187"
+        material="mat_battery"
+        group="0"
+      />
+
+      <!-- 肩サーボ (Feetech STS3032): X=[-10.7, 21.8], Y=[-1.2, 30.7], Z=[67.8, 79.8] mm -->
+      <geom
+        name="chassis_servo_sts3032"
+        type="box"
+        pos="0.00555 0.01475 0.0738"
+        size="0.01625 0.01595 0.0060"
+        material="mat_servo"
+        group="0"
+      />
+
+      <!-- アーム包絡ボリューム (把持待機姿勢・下方): X=[55, 105], Y=[-45, 45], Z=[10, 45] mm (group=4) -->
+      <geom
+        name="arm_lowered_grasp"
+        type="box"
+        pos="0.080 0.0 0.0275"
+        size="0.025 0.045 0.0175"
+        material="mat_arm_grasp"
+        contype="0"
+        conaffinity="0"
+        group="4"
+      />
+
+      <!-- アーム包絡ボリューム (運搬・射出退避姿勢・上方): X=[-10, 35], Y=[-30, 30], Z=[105, 145] mm (group=5) -->
+      <geom
+        name="arm_raised_carry"
+        type="box"
+        pos="0.0125 0.0 0.125"
+        size="0.0225 0.030 0.020"
+        material="mat_arm_carry"
+        contype="0"
+        conaffinity="0"
+        group="5"
+      />
+
+      <!-- 搭載外部カメラ (確定仕様: X=42mm, Y=0mm, Z=90mm, 下向き俯角 20deg, VFOV=42.58deg) -->
+      <camera
+        name="front_cam"
+        pos="0.042 0.0 0.090"
+        xyaxes="0 -1 0 0.3420201 0 0.9396926"
+        fovy="42.58"
+      />
+    </body>
+  </worldbody>
+</mujoco>

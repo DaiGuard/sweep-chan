@@ -8100,7 +8100,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SENS_PH7P"
+		(property "Value" "SENS_ZH7P"
 			(at 359.00 204.20 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8111,7 +8111,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_PH_B7B-PH-K_1x07_P2.00mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_ZH_B7B-ZR_1x07_P1.50mm_Vertical"
 			(at 353.06 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -8144,7 +8144,7 @@
 				)
 			)
 		)
-		(property "MPN" "B7B-PH-K-S(LF)(SN)"
+		(property "MPN" "B7B-ZR(LF)(SN)"
 			(at 359.00 206.20 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8153,6 +8153,15 @@
 					(size 1.00 1.00)
 				)
 				(justify left)
+			)
+		)
+		(property "LCSC" "C157978"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "Manufacturer" "JST"
@@ -9065,7 +9074,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
+		(lib_id "power:GND")
 		(at 355.6 119.38 0)
 		(unit 1)
 		(body_style 1)
@@ -9086,7 +9095,7 @@
 				)
 			)
 		)
-		(property "Value" "+5V"
+		(property "Value" "GND"
 			(at 355.6 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10308,7 +10317,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
 			(at 368.3 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -10341,7 +10350,7 @@
 				)
 			)
 		)
-		(property "MPN" "B3B-PH-K-S(LF)(SN)"
+		(property "MPN" "B3B-XH-A(LF)(SN)"
 			(at 374.50 166.20 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10999,7 +11008,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x04")
+		(lib_id "Connector_Generic:Conn_01x03")
 		(at 368.3 111.76 0)
 		(unit 1)
 		(body_style 1)
@@ -11031,7 +11040,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector:NS-Tech_Grove_1x04_P2mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_ZH_B3B-ZR_1x03_P1.50mm_Vertical"
 			(at 368.3 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -11053,7 +11062,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 368.3 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -11064,7 +11073,7 @@
 				)
 			)
 		)
-		(property "MPN" "ZX-HY2.0-4PZZ"
+		(property "MPN" "B3B-ZR(LF)(SN)"
 			(at 374.50 112.70 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11084,7 +11093,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C7429580"
+		(property "LCSC" "C158001"
 			(at 0 0 0)
 			(effects
 				(font
@@ -11101,9 +11110,6 @@
 		)
 		(pin "3"
 			(uuid "7341cdb4-e6bc-465f-8f93-ea0c0d0fe71f")
-		)
-		(pin "4"
-			(uuid "1d5afeb5-449e-4954-82ec-e501102d177e")
 		)
 		(instances
 			(project "main-board"
@@ -12188,7 +12194,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "XT30PW-M_VBAT_IN"
+		(property "Value" "XT30UPB-M_VBAT_IN"
 			(at 201.00 42.20 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12199,7 +12205,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_AMASS:AMASS_XT30PW-M_1x02_P2.50mm_Horizontal"
+		(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-M_1x02_P5.0mm_Vertical"
 			(at 208.28 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -12232,7 +12238,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C431092"
+		(property "LCSC" "C9900258301"
 			(at 208.28 43.18 0)
 			(effects
 				(font
@@ -12241,7 +12247,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "XT30PW-M30.G.Y"
+		(property "MPN" "XT30UPB-M"
 			(at 201.00 44.20 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12812,7 +12818,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
 			(at 368.3 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -12845,7 +12851,7 @@
 				)
 			)
 		)
-		(property "MPN" "B3B-PH-K-S(LF)(SN)"
+		(property "MPN" "B3B-XH-A(LF)(SN)"
 			(at 374.50 153.20 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13646,7 +13652,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x04")
+		(lib_id "Connector_Generic:Conn_01x03")
 		(at 368.3 96.52 0)
 		(unit 1)
 		(body_style 1)
@@ -13678,7 +13684,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector:NS-Tech_Grove_1x04_P2mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_ZH_B3B-ZR_1x03_P1.50mm_Vertical"
 			(at 368.3 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -13700,7 +13706,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 368.3 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -13711,7 +13717,7 @@
 				)
 			)
 		)
-		(property "MPN" "ZX-HY2.0-4PZZ"
+		(property "MPN" "B3B-ZR(LF)(SN)"
 			(at 374.50 97.20 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13731,7 +13737,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C7429580"
+		(property "LCSC" "C158001"
 			(at 0 0 0)
 			(effects
 				(font
@@ -13748,9 +13754,6 @@
 		)
 		(pin "3"
 			(uuid "e2a79af1-f5a8-4584-8008-36b8f8fbb529")
-		)
-		(pin "4"
-			(uuid "ec602e72-29b8-4a36-9342-c92532ce12e0")
 		)
 		(instances
 			(project "main-board"
@@ -14084,8 +14087,8 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "c764dea3-ffb4-4f5a-9e6d-0db5256a8a9e")
 		(property "Reference" "J5"
 			(at 220.98 124.50 0)
@@ -14107,7 +14110,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_2x15_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x15_P2.54mm_Vertical_SMD"
 			(at 220.98 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -14140,7 +14143,7 @@
 				)
 			)
 		)
-		(property "MPN" "B-2200S30P-B120"
+		(property "MPN" "PH-2x15-2.54-SMD-Short"
 			(at 220.98 128.70 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14150,7 +14153,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C169818"
+		(property "LCSC" "C56496"
 			(at 0 0 0)
 			(effects
 				(font
@@ -14813,79 +14816,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 76.2 241.3 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d7d55e6d-8ae6-48ba-8ae0-eeeebe64dd73")
-		(property "Reference" "H4"
-			(at 76.20 247.00 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "M2"
-			(at 76.20 249.20 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
-			(at 76.2 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 76.2 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole without connection"
-			(at 76.2 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "main-board"
-				(path "/34ce56ff-377b-48fa-aca5-97a3c54200fc"
-					(reference "H4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 38.1 167.64 0)
 		(unit 1)
@@ -15489,156 +15419,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 353.06 121.92 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ec716268-9309-4dac-a556-0c7297c91d69")
-		(property "Reference" "#PWR20"
-			(at 353.06 119.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 353.06 124.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 353.06 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 353.06 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 353.06 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e8bb385c-6871-482d-a968-3589f3b6b5eb")
-		)
-		(instances
-			(project "main-board"
-				(path "/34ce56ff-377b-48fa-aca5-97a3c54200fc"
-					(reference "#PWR20")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 63.5 241.3 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ecb61528-8d40-48dc-9357-b29e1ad70836")
-		(property "Reference" "H3"
-			(at 63.50 247.00 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "M2"
-			(at 63.50 249.20 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
-			(at 63.5 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 63.5 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole without connection"
-			(at 63.5 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "main-board"
-				(path "/34ce56ff-377b-48fa-aca5-97a3c54200fc"
-					(reference "H3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:LED")
 		(at 139.7 185.42 90)
 		(unit 1)
@@ -16088,52 +15868,6 @@
 			(type default)
 		)
 		(uuid "ddcd3d76-c0a2-406e-87bf-2106b5da9f9b")
-	)
-	(wire
-		(pts
-			(xy 363.22 101.6) (xy 353.06 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "658f0f06-b1c4-47d6-9147-1b096153aef1")
-	)
-	(wire
-		(pts
-			(xy 353.06 101.6) (xy 353.06 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "27dd4edf-e109-498f-8f36-e88faebe7355")
-	)
-	(wire
-		(pts
-			(xy 353.06 116.84) (xy 353.06 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f8daf6de-6843-43b2-b187-d0aea44deed1")
-	)
-	(wire
-		(pts
-			(xy 363.22 116.84) (xy 353.06 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9bb3692c-c81e-405c-9f7a-3fc3a2b4c8b1")
-	)
-	(junction
-		(at 353.06 116.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cd0d8a01-9dc1-45d8-96ff-6754e59df41c")
 	)
 		(text "1. 5V Buck Converter (TPS62933 -> 5.28V -> SS34 -> +5V)"
 		(exclude_from_sim no)

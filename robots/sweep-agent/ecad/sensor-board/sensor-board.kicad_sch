@@ -6588,7 +6588,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MAIN_SENS_PH7P"
+		(property "Value" "MAIN_SENS_ZH7P"
 			(at 40.50 91.20 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6599,7 +6599,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_PH_B7B-PH-K_1x07_P2.00mm_Vertical"
+		(property "Footprint" "SweepAgent:JST_ZH_S7B-ZR_1x07_P1.50mm_Horizontal"
 			(at 45.72 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -6632,7 +6632,7 @@
 				)
 			)
 		)
-		(property "MPN" "B7B-PH-K-S(LF)(SN)"
+		(property "MPN" "S7B-ZR(LF)(SN)"
 			(at 40.50 93.20 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6641,6 +6641,15 @@
 					(size 1.00 1.00)
 				)
 				(justify left)
+			)
+		)
+		(property "LCSC" "C5306723"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "Manufacturer" "JST"

@@ -10,7 +10,7 @@
 
 | 構成要素 | 自機候補（M5Stack CoreS3 Lite 軸 / T301 確定版） | 他機候補（ESP32-DevKitC-32E 軸 / 2026-12-02追記含む） |
 | :--- | :--- | :--- |
-| **メインMCU** | M5Stack CoreS3 Lite (ESP32-S3 / M-Bus 30P `B-2200S30P-B120` (`C169818`) 接続) | ESP32-DevKitC-32E (ESP32-WROOM-32E) |
+| **メインMCU** | M5Stack CoreS3 Lite (ESP32-S3 / M-Bus 30P 2.54mm 2×15 SMD ショートピンヘッダ `PinHeader_2x15_P2.54mm_Vertical_SMD`・裏面手はんだ DNP) | ESP32-DevKitC-32E (ESP32-WROOM-32E) |
 | **基板構成（4基板）** | メイン(`43.0×38.1mm`, 4層) / バッテリ(`48.0×37.0mm`, 2層) / センサ(`75.0×25.0mm`, 2層) / カメラ(`29.0×33.6mm`, 2層) | — |
 | **足回り駆動** | Roller485 Lite ×2（Port A 独立I2C `GPIO1/2` / Grove `HY2.0-4P` `ZX-HY2.0-4PZZ` (`C7429580`), アドレス `0x64`/`0x65`, VBAT直結） | DCモータ `NFP-D1618` ×2 + モータドライバ `DRV8835` ×2組（秋月 `M-15673`） + エンコーダ `AS5047P` ×2（SPI） |
 | **距離センサ（4方向）** | φ3mm ペア `L-31ROPT1C` + `OSI5FU3A11C` ×4（リードピッチ 2.54mm、右前・左前・右・左） + センサ基板側マルチプレクサ `CD4052BM96` + `AO3400A` ×4 | `ST-1KL3A` + `SFH4550` ×4 + マルチプレクサ `CD4052BPWR` |

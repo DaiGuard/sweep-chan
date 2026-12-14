@@ -1,0 +1,93 @@
+<!--
+  RoboSweep 2027 カメラ配置評価用 統合フィールドシーン MJCF (MuJoCo)
+  ============================================================================
+  公式フィールド寸法 (simulation/assets/field/field.stl 実測 + 競技規程):
+    - 1 マス区間: 180 mm (0.180 m)
+    - 壁厚 / 柱幅: 12 mm (0.012 m, 半幅 0.006 m) -> 通路有効幅 168 mm (Y in [-0.084, +0.084] m)
+    - 壁高さ: 50 mm (0.050 m, 天面 Z = 0.050 m; 上端 3 mm にマイクロマウス準拠赤帯)
+    - 競技ボール: φ70 mm (r = 0.035 m) 黄色スポンジボール (simulation/models/ball.xml 準拠)
+    - 直線通路 6 マス分: X in [-0.090, +0.990] m, 左右壁中心 Y = ±0.090 m
+-->
+<mujoco model="robosweep_field_scene">
+  <compiler angle="radian" coordinate="local" />
+
+  <visual>
+    <global offwidth="640" offheight="480" />
+    <headlight ambient="0.35 0.35 0.35" diffuse="0.55 0.55 0.55" specular="0.1 0.1 0.1" />
+  </visual>
+
+  <asset>
+    <mesh name="ball_mesh" file="../assets/ball/ball.stl" scale="0.001 0.001 0.001" />
+    <material name="ball_yellow_foam" rgba="0.98 0.84 0.08 1.0" specular="0.10" shininess="0.15" />
+    <material name="floor_matte" rgba="0.14 0.14 0.16 1.0" specular="0.05" shininess="0.1" />
+    <material name="wall_white" rgba="0.90 0.90 0.90 1.0" specular="0.1" shininess="0.15" />
+    <material name="wall_red_top" rgba="0.82 0.15 0.15 1.0" specular="0.1" shininess="0.2" />
+    <material name="post_white" rgba="0.84 0.84 0.86 1.0" specular="0.1" shininess="0.15" />
+
+    <material name="mat_m5stack" rgba="0.88 0.89 0.91 1.0" specular="0.3" shininess="0.3" />
+    <material name="mat_pcb_green" rgba="0.10 0.42 0.22 1.0" specular="0.2" shininess="0.2" />
+    <material name="mat_tire" rgba="0.12 0.12 0.13 1.0" specular="0.1" shininess="0.1" />
+    <material name="mat_motor" rgba="0.45 0.47 0.50 1.0" specular="0.3" shininess="0.3" />
+    <material name="mat_battery" rgba="0.16 0.46 0.78 1.0" specular="0.2" shininess="0.2" />
+    <material name="mat_servo" rgba="0.32 0.34 0.38 1.0" specular="0.2" shininess="0.2" />
+  </asset>
+
+  <worldbody>
+    <!-- 競技場天井照明 (均一拡散照明) -->
+    <light name="overhead_1" pos="0.45 0.0 1.5" dir="0 0 -1" diffuse="0.7 0.7 0.7" ambient="0.25 0.25 0.25" />
+    <light name="overhead_2" pos="0.0 0.0 1.2" dir="0.2 0 -1" diffuse="0.35 0.35 0.35" />
+
+    <!-- 床面 Z = 0 -->
+    <geom name="floor" type="plane" pos="0.5 0.0 0.0" size="3.0 2.0 0.05" material="floor_matte" />
+
+    <!-- 直線通路: 左壁 Y=+0.090m (X=[-0.09, +0.99]m, 高さ50mm, うち上端3mm赤帯) -->
+    <geom name="wall_left_body" type="box" pos="0.45 0.090 0.0235" size="0.540 0.006 0.0235" material="wall_white" />
+    <geom name="wall_left_top" type="box" pos="0.45 0.090 0.0485" size="0.540 0.006 0.0015" material="wall_red_top" />
+
+    <!-- 直線通路: 右壁 Y=-0.090m -->
+    <geom name="wall_right_body" type="box" pos="0.45 -0.090 0.0235" size="0.540 0.006 0.0235" material="wall_white" />
+    <geom name="wall_right_top" type="box" pos="0.45 -0.090 0.0485" size="0.540 0.006 0.0015" material="wall_red_top" />
+
+    <!-- 遠端壁 X=+0.990m -->
+    <geom name="wall_end_body" type="box" pos="0.990 0.0 0.0235" size="0.006 0.096 0.0235" material="wall_white" />
+    <geom name="wall_end_top" type="box" pos="0.990 0.0 0.0485" size="0.006 0.096 0.0015" material="wall_red_top" />
+
+    <!-- 180mm グリッド柱 (12x12x50 mm) -->
+    <geom name="post_090_L" type="box" pos="0.090 0.090 0.0235" size="0.0061 0.0061 0.0235" material="post_white" />
+    <geom name="post_090_R" type="box" pos="0.090 -0.090 0.0235" size="0.0061 0.0061 0.0235" material="post_white" />
+    <geom name="post_270_L" type="box" pos="0.270 0.090 0.0235" size="0.0061 0.0061 0.0235" material="post_white" />
+    <geom name="post_270_R" type="box" pos="0.270 -0.090 0.0235" size="0.0061 0.0061 0.0235" material="post_white" />
+    <geom name="post_450_L" type="box" pos="0.450 0.090 0.0235" size="0.0061 0.0061 0.0235" material="post_white" />
+    <geom name="post_450_R" type="box" pos="0.450 -0.090 0.0235" size="0.0061 0.0061 0.0235" material="post_white" />
+    <geom name="post_630_L" type="box" pos="0.630 0.090 0.0235" size="0.0061 0.0061 0.0235" material="post_white" />
+    <geom name="post_630_R" type="box" pos="0.630 -0.090 0.0235" size="0.0061 0.0061 0.0235" material="post_white" />
+    <geom name="post_810_L" type="box" pos="0.810 0.090 0.0235" size="0.0061 0.0061 0.0235" material="post_white" />
+    <geom name="post_810_R" type="box" pos="0.810 -0.090 0.0235" size="0.0061 0.0061 0.0235" material="post_white" />
+
+    <!-- 黄色ボール φ70mm (デフォルト X = 720 mm = 0.720 m) -->
+    <body name="ball" pos="0.720 0.0 0.035">
+      <freejoint name="ball_freejoint" />
+      <inertial pos="0 0 0" mass="0.019" diaginertia="9.31e-6 9.31e-6 9.31e-6" />
+      <geom name="ball_visual" type="mesh" mesh="ball_mesh" material="ball_yellow_foam" contype="0" conaffinity="0" group="1" />
+      <geom name="ball_collision" type="sphere" size="0.035" material="ball_yellow_foam" group="3" />
+    </body>
+
+    <!-- 走行ロボット sweep-agent (基準位置 0, 0, 0) -->
+    <body name="sweep_agent" pos="0 0 0">
+      <freejoint name="robot_freejoint" />
+      <inertial pos="0.005 0.0 0.032" mass="0.45" diaginertia="3.0e-4 3.0e-4 4.0e-4" />
+      <geom name="chassis_m5stack" type="box" pos="0.0331 -0.0001 0.0385" size="0.0083 0.0271 0.0270" material="mat_m5stack" />
+      <geom name="chassis_sensor_board" type="box" pos="0.0270 0.0 0.0067" size="0.0125 0.0375 0.0040" material="mat_pcb_green" />
+      <geom name="chassis_wheel_left" type="cylinder" pos="0.0053 0.0511 0.02574" euler="1.5707963 0 0" size="0.02574 0.0054" material="mat_tire" />
+      <geom name="chassis_wheel_right" type="cylinder" pos="0.0053 -0.0511 0.02574" euler="1.5707963 0 0" size="0.02574 0.0054" material="mat_tire" />
+      <geom name="chassis_motor_left" type="box" pos="0.00165 0.03555 0.02505" size="0.02415 0.00895 0.02115" material="mat_motor" />
+      <geom name="chassis_motor_right" type="box" pos="0.00165 -0.03555 0.02505" size="0.02415 0.00895 0.02115" material="mat_motor" />
+      <geom name="chassis_battery" type="box" pos="-0.0261 0.0 0.0337" size="0.0121 0.0240 0.0187" material="mat_battery" />
+      <geom name="chassis_servo_sts3032" type="box" pos="0.00555 0.01475 0.0738" size="0.01625 0.01595 0.0060" material="mat_servo" />
+      <camera name="front_cam" pos="0.042 0.0 0.090" xyaxes="0 -1 0 0.3420201 0 0.9396926" fovy="42.58" />
+    </body>
+
+    <!-- 確認用俯瞰カメラ -->
+    <camera name="overview_cam" pos="0.35 -0.65 0.55" xyaxes="0.88 0.47 0 -0.25 0.47 0.85" fovy="45" />
+  </worldbody>
+</mujoco>

@@ -1,0 +1,72 @@
+<!--
+  RoboSweep 2027 公式競技ボール MJCF 定義 (MuJoCo)
+  ============================================================================
+  根拠 (公益財団法人ニューテクノロジー振興財団 RoboSweep 競技規程 / ボーネルンド VO070GB-Y):
+    - 直径: 70 mm (許容誤差 ±3 mm) -> 半径 r = 0.035 m
+    - 質量: 19 g  (許容誤差 ±3 g)  -> mass = 0.019 kg
+    - 材質: ポリウレタン系スポンジ (等価密度 ≈ 105.79 kg/m^3)
+    - 慣性モーメント (一様球 I = 2/5 * m * r^2):
+        0.4 * 0.019 * (0.035^2) = 9.31e-6 kg*m^2
+    - 外観色: 黄色 (ボーネルンド しわくちゃボール 70mm 黄: #FAD614 -> RGBA 0.98 0.84 0.08 1.0)
+    - 視覚メッシュ: ../assets/ball/ball.stl (mm 単位エクスポートのため scale="0.001 0.001 0.001")
+    - 衝突形状: 解析球 (sphere, r=0.035 m) を使用し高速・高精度な転がり/衝突接触を実現
+-->
+<mujoco model="robosweep_ball">
+  <compiler angle="radian" coordinate="local" />
+
+  <asset>
+    <!-- STL 実体は mm 単位のため m へ 0.001 スケール変換 -->
+    <mesh name="ball_mesh" file="../assets/ball/ball.stl" scale="0.001 0.001 0.001" />
+    <!-- 実ボール色: ポリウレタンスポンジ黄 (#FAD614, マット質感) -->
+    <material
+      name="ball_yellow_foam"
+      rgba="0.98 0.84 0.08 1.0"
+      specular="0.10"
+      shininess="0.15"
+      reflectance="0.0"
+    />
+  </asset>
+
+  <default>
+    <default class="robosweep_ball">
+      <!-- ポリウレタンスポンジ相当の摩擦 (sliding=0.8, torsional=0.005, rolling=0.002) とソフト接触 -->
+      <geom
+        material="ball_yellow_foam"
+        friction="0.8 0.005 0.002"
+        solref="0.015 0.65"
+        solimp="0.85 0.95 0.002"
+        condim="4"
+      />
+    </default>
+  </default>
+
+  <worldbody>
+    <!-- デフォルト配置高さ z = 0.035 m (床面 z = 0 に接地) -->
+    <body name="ball" pos="0 0 0.035">
+      <freejoint name="ball_freejoint" />
+      <inertial
+        pos="0 0 0"
+        mass="0.019"
+        diaginertia="9.31e-6 9.31e-6 9.31e-6"
+      />
+      <!-- 視覚用メッシュ (Fusion 360 エクスポート STL) -->
+      <geom
+        name="ball_visual"
+        class="robosweep_ball"
+        type="mesh"
+        mesh="ball_mesh"
+        contype="0"
+        conaffinity="0"
+        group="1"
+      />
+      <!-- 物理衝突用解析球 (φ70 mm, r = 0.035 m) -->
+      <geom
+        name="ball_collision"
+        class="robosweep_ball"
+        type="sphere"
+        size="0.035"
+        group="3"
+      />
+    </body>
+  </worldbody>
+</mujoco>

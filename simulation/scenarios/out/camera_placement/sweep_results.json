@@ -1,0 +1,4544 @@
+{
+  "optical_params": {
+    "img_w": 320,
+    "img_h": 240,
+    "dfov_deg": 66.0,
+    "vfov_deg": 42.576,
+    "hfov_deg": 54.906,
+    "x_cam_primary_mm": 40.0
+  },
+  "recommended": {
+    "x_cam_mm": 40.0,
+    "z_cam_mm": 90.0,
+    "pitch_deg": 20.0,
+    "chassis_occl_pct": 0.0,
+    "scene_a_far": {
+      "px": 876,
+      "w_px": 32,
+      "h_px": 34,
+      "occ_pct": 1.14,
+      "vis_ratio": 1.0,
+      "top_clipped": false,
+      "bottom_clipped": false,
+      "bbox": [
+        144,
+        18,
+        175,
+        51
+      ]
+    },
+    "d_min_wall_both_mm": 182.0,
+    "wall_edge_px_a": 538,
+    "wall_edge_len_mm_a": 3816.4,
+    "scene_b": {
+      "b_190": {
+        "px": 15008,
+        "w_px": 138,
+        "h_px": 138,
+        "occ_pct": 19.54,
+        "vis_ratio": 0.999,
+        "top_clipped": false,
+        "bottom_clipped": false,
+        "bbox": [
+          91,
+          52,
+          228,
+          189
+        ]
+      },
+      "b_150": {
+        "px": 26138,
+        "w_px": 184,
+        "h_px": 174,
+        "occ_pct": 34.03,
+        "vis_ratio": 0.995,
+        "top_clipped": false,
+        "bottom_clipped": true,
+        "bbox": [
+          68,
+          66,
+          251,
+          239
+        ]
+      },
+      "b_115": {
+        "px": 31996,
+        "w_px": 262,
+        "h_px": 152,
+        "occ_pct": 41.66,
+        "vis_ratio": 0.651,
+        "top_clipped": false,
+        "bottom_clipped": true,
+        "bbox": [
+          29,
+          88,
+          290,
+          239
+        ]
+      }
+    },
+    "scene_c_t": {
+      "front_wall_edge_px": 608,
+      "front_wall_span_mm": 539.9,
+      "near_posts_ok": false,
+      "far_posts_ok": true,
+      "post_edge_px": {
+        "post_090_L": 0,
+        "post_090_R": 0,
+        "post_270_L": 16,
+        "post_270_R": 16,
+        "post_270_LL": 0,
+        "post_270_RR": 0
+      }
+    },
+    "scene_d_perturb": {
+      "worst_wall_edge_px": 503,
+      "both_walls_all_ok": true
+    },
+    "pass_nom": true,
+    "reasons_nom": [],
+    "pass_tol_minus2": true,
+    "reasons_tol_minus2": [],
+    "pass_tol_plus2": true,
+    "reasons_tol_plus2": [],
+    "pass_all_tol": true,
+    "fov_rays": {
+      "ang_top_deg": -1.29,
+      "ang_bot_deg": 41.29,
+      "x_floor_near_mm": 142.5,
+      "x_floor_center_mm": 287.3,
+      "x_floor_far_mm": "inf",
+      "keepout_at_x_mm": {
+        "50": {
+          "z_fov_bottom_mm": 81.2,
+          "z_fov_top_mm": 90.2
+        },
+        "75": {
+          "z_fov_bottom_mm": 59.3,
+          "z_fov_top_mm": 90.8
+        },
+        "100": {
+          "z_fov_bottom_mm": 37.3,
+          "z_fov_top_mm": 91.3
+        },
+        "120": {
+          "z_fov_bottom_mm": 19.7,
+          "z_fov_top_mm": 91.8
+        },
+        "150": {
+          "z_fov_bottom_mm": -6.6,
+          "z_fov_top_mm": 92.5
+        }
+      }
+    },
+    "score": 106.12
+  },
+  "recommended_arm_occlusion": {
+    "lowered": {
+      "frame_occl_pct": 16.25,
+      "b150_vis_ratio_with_arm": 0.797,
+      "arm_px_b150": 12480
+    },
+    "raised": {
+      "frame_occl_pct": 0.0,
+      "b150_vis_ratio_with_arm": 0.995,
+      "arm_px_b150": 0
+    }
+  },
+  "top3": [
+    {
+      "x_cam_mm": 40.0,
+      "z_cam_mm": 90.0,
+      "pitch_deg": 20.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 876,
+        "w_px": 32,
+        "h_px": 34,
+        "occ_pct": 1.14,
+        "vis_ratio": 1.0,
+        "top_clipped": false,
+        "bottom_clipped": false,
+        "bbox": [
+          144,
+          18,
+          175,
+          51
+        ]
+      },
+      "d_min_wall_both_mm": 182.0,
+      "wall_edge_px_a": 538,
+      "wall_edge_len_mm_a": 3816.4,
+      "scene_b": {
+        "b_190": {
+          "px": 15008,
+          "w_px": 138,
+          "h_px": 138,
+          "occ_pct": 19.54,
+          "vis_ratio": 0.999,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            91,
+            52,
+            228,
+            189
+          ]
+        },
+        "b_150": {
+          "px": 26138,
+          "w_px": 184,
+          "h_px": 174,
+          "occ_pct": 34.03,
+          "vis_ratio": 0.995,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            68,
+            66,
+            251,
+            239
+          ]
+        },
+        "b_115": {
+          "px": 31996,
+          "w_px": 262,
+          "h_px": 152,
+          "occ_pct": 41.66,
+          "vis_ratio": 0.651,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            29,
+            88,
+            290,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 608,
+        "front_wall_span_mm": 539.9,
+        "near_posts_ok": false,
+        "far_posts_ok": true,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 16,
+          "post_270_R": 16,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 503,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": true,
+      "reasons_nom": [],
+      "pass_tol_minus2": true,
+      "reasons_tol_minus2": [],
+      "pass_tol_plus2": true,
+      "reasons_tol_plus2": [],
+      "pass_all_tol": true,
+      "fov_rays": {
+        "ang_top_deg": -1.29,
+        "ang_bot_deg": 41.29,
+        "x_floor_near_mm": 142.5,
+        "x_floor_center_mm": 287.3,
+        "x_floor_far_mm": "inf",
+        "keepout_at_x_mm": {
+          "50": {
+            "z_fov_bottom_mm": 81.2,
+            "z_fov_top_mm": 90.2
+          },
+          "75": {
+            "z_fov_bottom_mm": 59.3,
+            "z_fov_top_mm": 90.8
+          },
+          "100": {
+            "z_fov_bottom_mm": 37.3,
+            "z_fov_top_mm": 91.3
+          },
+          "120": {
+            "z_fov_bottom_mm": 19.7,
+            "z_fov_top_mm": 91.8
+          },
+          "150": {
+            "z_fov_bottom_mm": -6.6,
+            "z_fov_top_mm": 92.5
+          }
+        }
+      },
+      "score": 106.12
+    },
+    {
+      "x_cam_mm": 40.0,
+      "z_cam_mm": 80.0,
+      "pitch_deg": 22.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 920,
+        "w_px": 34,
+        "h_px": 35,
+        "occ_pct": 1.2,
+        "vis_ratio": 1.0,
+        "top_clipped": false,
+        "bottom_clipped": false,
+        "bbox": [
+          143,
+          1,
+          176,
+          35
+        ]
+      },
+      "d_min_wall_both_mm": 183.6,
+      "wall_edge_px_a": 512,
+      "wall_edge_len_mm_a": 4453.2,
+      "scene_b": {
+        "b_190": {
+          "px": 15878,
+          "w_px": 142,
+          "h_px": 142,
+          "occ_pct": 20.67,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            89,
+            19,
+            230,
+            160
+          ]
+        },
+        "b_150": {
+          "px": 28272,
+          "w_px": 190,
+          "h_px": 189,
+          "occ_pct": 36.81,
+          "vis_ratio": 0.999,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            65,
+            27,
+            254,
+            215
+          ]
+        },
+        "b_115": {
+          "px": 45940,
+          "w_px": 272,
+          "h_px": 200,
+          "occ_pct": 59.82,
+          "vis_ratio": 0.809,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            24,
+            40,
+            295,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 608,
+        "front_wall_span_mm": 626.6,
+        "near_posts_ok": false,
+        "far_posts_ok": true,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 16,
+          "post_270_R": 16,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 524,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": true,
+      "reasons_nom": [],
+      "pass_tol_minus2": true,
+      "reasons_tol_minus2": [],
+      "pass_tol_plus2": false,
+      "reasons_tol_plus2": [
+        "far_720_top_clipped",
+        "tjunc_front_or_posts_clipped"
+      ],
+      "pass_all_tol": false,
+      "fov_rays": {
+        "ang_top_deg": 0.71,
+        "ang_bot_deg": 43.29,
+        "x_floor_near_mm": 124.9,
+        "x_floor_center_mm": 238.0,
+        "x_floor_far_mm": 6478.3,
+        "keepout_at_x_mm": {
+          "50": {
+            "z_fov_bottom_mm": 70.6,
+            "z_fov_top_mm": 79.9
+          },
+          "75": {
+            "z_fov_bottom_mm": 47.0,
+            "z_fov_top_mm": 79.6
+          },
+          "100": {
+            "z_fov_bottom_mm": 23.5,
+            "z_fov_top_mm": 79.3
+          },
+          "120": {
+            "z_fov_bottom_mm": 4.6,
+            "z_fov_top_mm": 79.0
+          },
+          "150": {
+            "z_fov_bottom_mm": -23.6,
+            "z_fov_top_mm": 78.6
+          }
+        }
+      },
+      "score": 79.33
+    },
+    {
+      "x_cam_mm": 40.0,
+      "z_cam_mm": 80.0,
+      "pitch_deg": 20.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 884,
+        "w_px": 32,
+        "h_px": 34,
+        "occ_pct": 1.15,
+        "vis_ratio": 1.0,
+        "top_clipped": false,
+        "bottom_clipped": false,
+        "bbox": [
+          144,
+          13,
+          175,
+          46
+        ]
+      },
+      "d_min_wall_both_mm": 189.1,
+      "wall_edge_px_a": 537,
+      "wall_edge_len_mm_a": 4462.7,
+      "scene_b": {
+        "b_190": {
+          "px": 15742,
+          "w_px": 142,
+          "h_px": 142,
+          "occ_pct": 20.5,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            89,
+            30,
+            230,
+            171
+          ]
+        },
+        "b_150": {
+          "px": 28354,
+          "w_px": 190,
+          "h_px": 190,
+          "occ_pct": 36.92,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            65,
+            38,
+            254,
+            227
+          ]
+        },
+        "b_115": {
+          "px": 43342,
+          "w_px": 274,
+          "h_px": 189,
+          "occ_pct": 56.43,
+          "vis_ratio": 0.763,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            23,
+            51,
+            296,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 608,
+        "front_wall_span_mm": 637.6,
+        "near_posts_ok": false,
+        "far_posts_ok": true,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 16,
+          "post_270_R": 16,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 525,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": true,
+      "reasons_nom": [],
+      "pass_tol_minus2": false,
+      "reasons_tol_minus2": [
+        "d_min_both=264.9mm>220.0"
+      ],
+      "pass_tol_plus2": true,
+      "reasons_tol_plus2": [],
+      "pass_all_tol": false,
+      "fov_rays": {
+        "ang_top_deg": -1.29,
+        "ang_bot_deg": 41.29,
+        "x_floor_near_mm": 131.1,
+        "x_floor_center_mm": 259.8,
+        "x_floor_far_mm": "inf",
+        "keepout_at_x_mm": {
+          "50": {
+            "z_fov_bottom_mm": 71.2,
+            "z_fov_top_mm": 80.2
+          },
+          "75": {
+            "z_fov_bottom_mm": 49.3,
+            "z_fov_top_mm": 80.8
+          },
+          "100": {
+            "z_fov_bottom_mm": 27.3,
+            "z_fov_top_mm": 81.3
+          },
+          "120": {
+            "z_fov_bottom_mm": 9.7,
+            "z_fov_top_mm": 81.8
+          },
+          "150": {
+            "z_fov_bottom_mm": -16.6,
+            "z_fov_top_mm": 82.5
+          }
+        }
+      },
+      "score": 77.97
+    }
+  ],
+  "all_grid": [
+    {
+      "x_cam_mm": 40.0,
+      "z_cam_mm": 60.0,
+      "pitch_deg": 15.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 852,
+        "w_px": 32,
+        "h_px": 33,
+        "occ_pct": 1.11,
+        "vis_ratio": 1.0,
+        "top_clipped": false,
+        "bottom_clipped": false,
+        "bbox": [
+          144,
+          33,
+          175,
+          65
+        ]
+      },
+      "d_min_wall_both_mm": 193.2,
+      "wall_edge_px_a": 456,
+      "wall_edge_len_mm_a": 6240.1,
+      "scene_b": {
+        "b_190": {
+          "px": 16898,
+          "w_px": 146,
+          "h_px": 147,
+          "occ_pct": 22.0,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            87,
+            15,
+            232,
+            161
+          ]
+        },
+        "b_150": {
+          "px": 31794,
+          "w_px": 202,
+          "h_px": 202,
+          "occ_pct": 41.4,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            59,
+            6,
+            260,
+            207
+          ]
+        },
+        "b_115": {
+          "px": 63232,
+          "w_px": 304,
+          "h_px": 240,
+          "occ_pct": 82.33,
+          "vis_ratio": 0.87,
+          "top_clipped": true,
+          "bottom_clipped": true,
+          "bbox": [
+            8,
+            0,
+            311,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 606,
+        "front_wall_span_mm": 1413.2,
+        "near_posts_ok": false,
+        "far_posts_ok": true,
+        "post_edge_px": {
+          "post_090_L": 2,
+          "post_090_R": 0,
+          "post_270_L": 16,
+          "post_270_R": 16,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 445,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": false,
+      "reasons_nom": [
+        "Z=60.0mm<M5Stack_top(65.5mm)"
+      ],
+      "pass_tol_minus2": false,
+      "reasons_tol_minus2": [
+        "Z=60.0mm<M5Stack_top(65.5mm)",
+        "tjunc_front_or_posts_clipped"
+      ],
+      "pass_tol_plus2": false,
+      "reasons_tol_plus2": [
+        "Z=60.0mm<M5Stack_top(65.5mm)"
+      ],
+      "pass_all_tol": false,
+      "fov_rays": {
+        "ang_top_deg": -6.29,
+        "ang_bot_deg": 36.29,
+        "x_floor_near_mm": 121.7,
+        "x_floor_center_mm": 263.9,
+        "x_floor_far_mm": "inf",
+        "keepout_at_x_mm": {
+          "50": {
+            "z_fov_bottom_mm": 52.7,
+            "z_fov_top_mm": 61.1
+          },
+          "75": {
+            "z_fov_bottom_mm": 34.3,
+            "z_fov_top_mm": 63.9
+          },
+          "100": {
+            "z_fov_bottom_mm": 15.9,
+            "z_fov_top_mm": 66.6
+          },
+          "120": {
+            "z_fov_bottom_mm": 1.3,
+            "z_fov_top_mm": 68.8
+          },
+          "150": {
+            "z_fov_bottom_mm": -20.8,
+            "z_fov_top_mm": 72.1
+          }
+        }
+      },
+      "score": 0.0
+    },
+    {
+      "x_cam_mm": 40.0,
+      "z_cam_mm": 60.0,
+      "pitch_deg": 18.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 881,
+        "w_px": 32,
+        "h_px": 34,
+        "occ_pct": 1.15,
+        "vis_ratio": 1.0,
+        "top_clipped": false,
+        "bottom_clipped": false,
+        "bbox": [
+          144,
+          15,
+          175,
+          48
+        ]
+      },
+      "d_min_wall_both_mm": 192.8,
+      "wall_edge_px_a": 448,
+      "wall_edge_len_mm_a": 5879.1,
+      "scene_b": {
+        "b_190": {
+          "px": 17147,
+          "w_px": 148,
+          "h_px": 146,
+          "occ_pct": 22.33,
+          "vis_ratio": 1.0,
+          "top_clipped": true,
+          "bottom_clipped": false,
+          "bbox": [
+            86,
+            0,
+            233,
+            145
+          ]
+        },
+        "b_150": {
+          "px": 31339,
+          "w_px": 202,
+          "h_px": 190,
+          "occ_pct": 40.81,
+          "vis_ratio": 0.987,
+          "top_clipped": true,
+          "bottom_clipped": false,
+          "bbox": [
+            59,
+            0,
+            260,
+            189
+          ]
+        },
+        "b_115": {
+          "px": 64406,
+          "w_px": 304,
+          "h_px": 240,
+          "occ_pct": 83.86,
+          "vis_ratio": 0.887,
+          "top_clipped": true,
+          "bottom_clipped": true,
+          "bbox": [
+            8,
+            0,
+            311,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 352,
+        "front_wall_span_mm": 1381.6,
+        "near_posts_ok": false,
+        "far_posts_ok": false,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 0,
+          "post_270_R": 0,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 448,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": false,
+      "reasons_nom": [
+        "Z=60.0mm<M5Stack_top(65.5mm)",
+        "tjunc_front_or_posts_clipped"
+      ],
+      "pass_tol_minus2": false,
+      "reasons_tol_minus2": [
+        "Z=60.0mm<M5Stack_top(65.5mm)",
+        "tjunc_front_or_posts_clipped"
+      ],
+      "pass_tol_plus2": false,
+      "reasons_tol_plus2": [
+        "Z=60.0mm<M5Stack_top(65.5mm)"
+      ],
+      "pass_all_tol": false,
+      "fov_rays": {
+        "ang_top_deg": -3.29,
+        "ang_bot_deg": 39.29,
+        "x_floor_near_mm": 113.3,
+        "x_floor_center_mm": 224.7,
+        "x_floor_far_mm": "inf",
+        "keepout_at_x_mm": {
+          "50": {
+            "z_fov_bottom_mm": 51.8,
+            "z_fov_top_mm": 60.6
+          },
+          "75": {
+            "z_fov_bottom_mm": 31.4,
+            "z_fov_top_mm": 62.0
+          },
+          "100": {
+            "z_fov_bottom_mm": 10.9,
+            "z_fov_top_mm": 63.4
+          },
+          "120": {
+            "z_fov_bottom_mm": -5.5,
+            "z_fov_top_mm": 64.6
+          },
+          "150": {
+            "z_fov_bottom_mm": -30.0,
+            "z_fov_top_mm": 66.3
+          }
+        }
+      },
+      "score": 0.0
+    },
+    {
+      "x_cam_mm": 40.0,
+      "z_cam_mm": 60.0,
+      "pitch_deg": 20.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 916,
+        "w_px": 34,
+        "h_px": 35,
+        "occ_pct": 1.19,
+        "vis_ratio": 1.0,
+        "top_clipped": false,
+        "bottom_clipped": false,
+        "bbox": [
+          143,
+          3,
+          176,
+          37
+        ]
+      },
+      "d_min_wall_both_mm": 191.7,
+      "wall_edge_px_a": 480,
+      "wall_edge_len_mm_a": 6001.0,
+      "scene_b": {
+        "b_190": {
+          "px": 16580,
+          "w_px": 148,
+          "h_px": 135,
+          "occ_pct": 21.59,
+          "vis_ratio": 0.995,
+          "top_clipped": true,
+          "bottom_clipped": false,
+          "bbox": [
+            86,
+            0,
+            233,
+            134
+          ]
+        },
+        "b_150": {
+          "px": 30224,
+          "w_px": 202,
+          "h_px": 179,
+          "occ_pct": 39.35,
+          "vis_ratio": 0.952,
+          "top_clipped": true,
+          "bottom_clipped": false,
+          "bbox": [
+            59,
+            0,
+            260,
+            178
+          ]
+        },
+        "b_115": {
+          "px": 64184,
+          "w_px": 304,
+          "h_px": 240,
+          "occ_pct": 83.57,
+          "vis_ratio": 0.884,
+          "top_clipped": true,
+          "bottom_clipped": true,
+          "bbox": [
+            8,
+            0,
+            311,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 608,
+        "front_wall_span_mm": 1395.8,
+        "near_posts_ok": false,
+        "far_posts_ok": true,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 16,
+          "post_270_R": 16,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 459,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": false,
+      "reasons_nom": [
+        "Z=60.0mm<M5Stack_top(65.5mm)"
+      ],
+      "pass_tol_minus2": false,
+      "reasons_tol_minus2": [
+        "Z=60.0mm<M5Stack_top(65.5mm)",
+        "tjunc_front_or_posts_clipped"
+      ],
+      "pass_tol_plus2": false,
+      "reasons_tol_plus2": [
+        "Z=60.0mm<M5Stack_top(65.5mm)",
+        "far_720_top_clipped"
+      ],
+      "pass_all_tol": false,
+      "fov_rays": {
+        "ang_top_deg": -1.29,
+        "ang_bot_deg": 41.29,
+        "x_floor_near_mm": 108.3,
+        "x_floor_center_mm": 204.8,
+        "x_floor_far_mm": "inf",
+        "keepout_at_x_mm": {
+          "50": {
+            "z_fov_bottom_mm": 51.2,
+            "z_fov_top_mm": 60.2
+          },
+          "75": {
+            "z_fov_bottom_mm": 29.3,
+            "z_fov_top_mm": 60.8
+          },
+          "100": {
+            "z_fov_bottom_mm": 7.3,
+            "z_fov_top_mm": 61.3
+          },
+          "120": {
+            "z_fov_bottom_mm": -10.3,
+            "z_fov_top_mm": 61.8
+          },
+          "150": {
+            "z_fov_bottom_mm": -36.6,
+            "z_fov_top_mm": 62.5
+          }
+        }
+      },
+      "score": 0.0
+    },
+    {
+      "x_cam_mm": 40.0,
+      "z_cam_mm": 60.0,
+      "pitch_deg": 22.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 740,
+        "w_px": 34,
+        "h_px": 26,
+        "occ_pct": 0.96,
+        "vis_ratio": 0.936,
+        "top_clipped": true,
+        "bottom_clipped": false,
+        "bbox": [
+          143,
+          0,
+          176,
+          25
+        ]
+      },
+      "d_min_wall_both_mm": 192.0,
+      "wall_edge_px_a": 470,
+      "wall_edge_len_mm_a": 5851.6,
+      "scene_b": {
+        "b_190": {
+          "px": 15592,
+          "w_px": 150,
+          "h_px": 124,
+          "occ_pct": 20.3,
+          "vis_ratio": 0.935,
+          "top_clipped": true,
+          "bottom_clipped": false,
+          "bbox": [
+            85,
+            0,
+            234,
+            123
+          ]
+        },
+        "b_150": {
+          "px": 28819,
+          "w_px": 204,
+          "h_px": 168,
+          "occ_pct": 37.52,
+          "vis_ratio": 0.908,
+          "top_clipped": true,
+          "bottom_clipped": false,
+          "bbox": [
+            58,
+            0,
+            261,
+            167
+          ]
+        },
+        "b_115": {
+          "px": 63128,
+          "w_px": 304,
+          "h_px": 240,
+          "occ_pct": 82.2,
+          "vis_ratio": 0.869,
+          "top_clipped": true,
+          "bottom_clipped": true,
+          "bbox": [
+            8,
+            0,
+            311,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 606,
+        "front_wall_span_mm": 1382.7,
+        "near_posts_ok": false,
+        "far_posts_ok": true,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 17,
+          "post_270_R": 17,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 453,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": false,
+      "reasons_nom": [
+        "Z=60.0mm<M5Stack_top(65.5mm)",
+        "far_720_top_clipped"
+      ],
+      "pass_tol_minus2": false,
+      "reasons_tol_minus2": [
+        "Z=60.0mm<M5Stack_top(65.5mm)"
+      ],
+      "pass_tol_plus2": false,
+      "reasons_tol_plus2": [
+        "Z=60.0mm<M5Stack_top(65.5mm)",
+        "far_720_top_clipped"
+      ],
+      "pass_all_tol": false,
+      "fov_rays": {
+        "ang_top_deg": 0.71,
+        "ang_bot_deg": 43.29,
+        "x_floor_near_mm": 103.7,
+        "x_floor_center_mm": 188.5,
+        "x_floor_far_mm": 4868.8,
+        "keepout_at_x_mm": {
+          "50": {
+            "z_fov_bottom_mm": 50.6,
+            "z_fov_top_mm": 59.9
+          },
+          "75": {
+            "z_fov_bottom_mm": 27.0,
+            "z_fov_top_mm": 59.6
+          },
+          "100": {
+            "z_fov_bottom_mm": 3.5,
+            "z_fov_top_mm": 59.3
+          },
+          "120": {
+            "z_fov_bottom_mm": -15.4,
+            "z_fov_top_mm": 59.0
+          },
+          "150": {
+            "z_fov_bottom_mm": -43.6,
+            "z_fov_top_mm": 58.6
+          }
+        }
+      },
+      "score": 0.0
+    },
+    {
+      "x_cam_mm": 40.0,
+      "z_cam_mm": 60.0,
+      "pitch_deg": 25.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 162,
+        "w_px": 28,
+        "h_px": 8,
+        "occ_pct": 0.21,
+        "vis_ratio": 0.205,
+        "top_clipped": true,
+        "bottom_clipped": false,
+        "bbox": [
+          146,
+          0,
+          173,
+          7
+        ]
+      },
+      "d_min_wall_both_mm": 191.8,
+      "wall_edge_px_a": 240,
+      "wall_edge_len_mm_a": 1506.5,
+      "scene_b": {
+        "b_190": {
+          "px": 13696,
+          "w_px": 152,
+          "h_px": 108,
+          "occ_pct": 17.83,
+          "vis_ratio": 0.822,
+          "top_clipped": true,
+          "bottom_clipped": false,
+          "bbox": [
+            84,
+            0,
+            235,
+            107
+          ]
+        },
+        "b_150": {
+          "px": 26273,
+          "w_px": 206,
+          "h_px": 152,
+          "occ_pct": 34.21,
+          "vis_ratio": 0.828,
+          "top_clipped": true,
+          "bottom_clipped": false,
+          "bbox": [
+            57,
+            0,
+            262,
+            151
+          ]
+        },
+        "b_115": {
+          "px": 59424,
+          "w_px": 306,
+          "h_px": 230,
+          "occ_pct": 77.38,
+          "vis_ratio": 0.818,
+          "top_clipped": true,
+          "bottom_clipped": false,
+          "bbox": [
+            7,
+            0,
+            312,
+            229
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 34,
+        "front_wall_span_mm": 192.4,
+        "near_posts_ok": false,
+        "far_posts_ok": false,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 0,
+          "post_270_R": 0,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 236,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": false,
+      "reasons_nom": [
+        "Z=60.0mm<M5Stack_top(65.5mm)",
+        "far_720_top_clipped",
+        "far_small(28x8)",
+        "b150_vis=0.828",
+        "b190_vis=0.822",
+        "tjunc_front_or_posts_clipped"
+      ],
+      "pass_tol_minus2": false,
+      "reasons_tol_minus2": [
+        "Z=60.0mm<M5Stack_top(65.5mm)",
+        "far_720_top_clipped",
+        "tjunc_front_or_posts_clipped"
+      ],
+      "pass_tol_plus2": false,
+      "reasons_tol_plus2": [
+        "Z=60.0mm<M5Stack_top(65.5mm)",
+        "far_720_top_clipped",
+        "far_small(0x0)",
+        "b150_vis=0.768",
+        "b190_vis=0.733",
+        "tjunc_front_or_posts_clipped"
+      ],
+      "pass_all_tol": false,
+      "fov_rays": {
+        "ang_top_deg": 3.71,
+        "ang_bot_deg": 46.29,
+        "x_floor_near_mm": 97.4,
+        "x_floor_center_mm": 168.7,
+        "x_floor_far_mm": 964.8,
+        "keepout_at_x_mm": {
+          "50": {
+            "z_fov_bottom_mm": 49.5,
+            "z_fov_top_mm": 59.4
+          },
+          "75": {
+            "z_fov_bottom_mm": 23.4,
+            "z_fov_top_mm": 57.7
+          },
+          "100": {
+            "z_fov_bottom_mm": -2.8,
+            "z_fov_top_mm": 56.1
+          },
+          "120": {
+            "z_fov_bottom_mm": -23.7,
+            "z_fov_top_mm": 54.8
+          },
+          "150": {
+            "z_fov_bottom_mm": -55.1,
+            "z_fov_top_mm": 52.9
+          }
+        }
+      },
+      "score": 0.0
+    },
+    {
+      "x_cam_mm": 40.0,
+      "z_cam_mm": 60.0,
+      "pitch_deg": 28.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 0,
+        "w_px": 0,
+        "h_px": 0,
+        "occ_pct": 0.0,
+        "vis_ratio": 0.0,
+        "top_clipped": true,
+        "bottom_clipped": false,
+        "bbox": null
+      },
+      "d_min_wall_both_mm": 192.9,
+      "wall_edge_px_a": 196,
+      "wall_edge_len_mm_a": 701.6,
+      "scene_b": {
+        "b_190": {
+          "px": 11450,
+          "w_px": 154,
+          "h_px": 92,
+          "occ_pct": 14.91,
+          "vis_ratio": 0.687,
+          "top_clipped": true,
+          "bottom_clipped": false,
+          "bbox": [
+            83,
+            0,
+            236,
+            91
+          ]
+        },
+        "b_150": {
+          "px": 23366,
+          "w_px": 210,
+          "h_px": 135,
+          "occ_pct": 30.42,
+          "vis_ratio": 0.736,
+          "top_clipped": true,
+          "bottom_clipped": false,
+          "bbox": [
+            55,
+            0,
+            264,
+            134
+          ]
+        },
+        "b_115": {
+          "px": 54880,
+          "w_px": 310,
+          "h_px": 212,
+          "occ_pct": 71.46,
+          "vis_ratio": 0.756,
+          "top_clipped": true,
+          "bottom_clipped": false,
+          "bbox": [
+            5,
+            0,
+            314,
+            211
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 0,
+        "front_wall_span_mm": 0.0,
+        "near_posts_ok": false,
+        "far_posts_ok": true,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 17,
+          "post_270_R": 17,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 196,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": false,
+      "reasons_nom": [
+        "Z=60.0mm<M5Stack_top(65.5mm)",
+        "far_720_top_clipped",
+        "far_small(0x0)",
+        "b150_vis=0.736",
+        "b190_vis=0.687",
+        "tjunc_front_or_posts_clipped"
+      ],
+      "pass_tol_minus2": false,
+      "reasons_tol_minus2": [
+        "Z=60.0mm<M5Stack_top(65.5mm)",
+        "far_720_top_clipped",
+        "far_small(14x2)",
+        "b150_vis=0.798",
+        "b190_vis=0.778",
+        "perturb_wall_loss"
+      ],
+      "pass_tol_plus2": false,
+      "reasons_tol_plus2": [
+        "Z=60.0mm<M5Stack_top(65.5mm)",
+        "far_720_top_clipped",
+        "far_small(0x0)",
+        "b150_vis=0.671",
+        "b190_vis=0.589",
+        "perturb_wall_loss"
+      ],
+      "pass_all_tol": false,
+      "fov_rays": {
+        "ang_top_deg": 6.71,
+        "ang_bot_deg": 49.29,
+        "x_floor_near_mm": 91.6,
+        "x_floor_center_mm": 152.8,
+        "x_floor_far_mm": 549.8,
+        "keepout_at_x_mm": {
+          "50": {
+            "z_fov_bottom_mm": 48.4,
+            "z_fov_top_mm": 58.8
+          },
+          "75": {
+            "z_fov_bottom_mm": 19.3,
+            "z_fov_top_mm": 55.9
+          },
+          "100": {
+            "z_fov_bottom_mm": -9.7,
+            "z_fov_top_mm": 52.9
+          },
+          "120": {
+            "z_fov_bottom_mm": -33.0,
+            "z_fov_top_mm": 50.6
+          },
+          "150": {
+            "z_fov_bottom_mm": -67.8,
+            "z_fov_top_mm": 47.1
+          }
+        }
+      },
+      "score": 0.0
+    },
+    {
+      "x_cam_mm": 40.0,
+      "z_cam_mm": 70.0,
+      "pitch_deg": 15.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 840,
+        "w_px": 32,
+        "h_px": 33,
+        "occ_pct": 1.09,
+        "vis_ratio": 1.0,
+        "top_clipped": false,
+        "bottom_clipped": false,
+        "bbox": [
+          144,
+          37,
+          175,
+          69
+        ]
+      },
+      "d_min_wall_both_mm": 189.9,
+      "wall_edge_px_a": 503,
+      "wall_edge_len_mm_a": 6244.6,
+      "scene_b": {
+        "b_190": {
+          "px": 16240,
+          "w_px": 144,
+          "h_px": 144,
+          "occ_pct": 21.15,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            88,
+            37,
+            231,
+            180
+          ]
+        },
+        "b_150": {
+          "px": 30262,
+          "w_px": 196,
+          "h_px": 197,
+          "occ_pct": 39.4,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            62,
+            37,
+            257,
+            233
+          ]
+        },
+        "b_115": {
+          "px": 49546,
+          "w_px": 292,
+          "h_px": 203,
+          "occ_pct": 64.51,
+          "vis_ratio": 0.764,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            14,
+            37,
+            305,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 352,
+        "front_wall_span_mm": 825.0,
+        "near_posts_ok": false,
+        "far_posts_ok": false,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 0,
+          "post_270_R": 0,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 505,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": false,
+      "reasons_nom": [
+        "tjunc_front_or_posts_clipped"
+      ],
+      "pass_tol_minus2": true,
+      "reasons_tol_minus2": [],
+      "pass_tol_plus2": true,
+      "reasons_tol_plus2": [],
+      "pass_all_tol": false,
+      "fov_rays": {
+        "ang_top_deg": -6.29,
+        "ang_bot_deg": 36.29,
+        "x_floor_near_mm": 135.3,
+        "x_floor_center_mm": 301.2,
+        "x_floor_far_mm": "inf",
+        "keepout_at_x_mm": {
+          "50": {
+            "z_fov_bottom_mm": 62.7,
+            "z_fov_top_mm": 71.1
+          },
+          "75": {
+            "z_fov_bottom_mm": 44.3,
+            "z_fov_top_mm": 73.9
+          },
+          "100": {
+            "z_fov_bottom_mm": 25.9,
+            "z_fov_top_mm": 76.6
+          },
+          "120": {
+            "z_fov_bottom_mm": 11.3,
+            "z_fov_top_mm": 78.8
+          },
+          "150": {
+            "z_fov_bottom_mm": -10.8,
+            "z_fov_top_mm": 82.1
+          }
+        }
+      },
+      "score": 0.0
+    },
+    {
+      "x_cam_mm": 40.0,
+      "z_cam_mm": 70.0,
+      "pitch_deg": 18.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 876,
+        "w_px": 32,
+        "h_px": 34,
+        "occ_pct": 1.14,
+        "vis_ratio": 1.0,
+        "top_clipped": false,
+        "bottom_clipped": false,
+        "bbox": [
+          144,
+          20,
+          175,
+          53
+        ]
+      },
+      "d_min_wall_both_mm": 191.8,
+      "wall_edge_px_a": 523,
+      "wall_edge_len_mm_a": 5954.6,
+      "scene_b": {
+        "b_190": {
+          "px": 16405,
+          "w_px": 144,
+          "h_px": 145,
+          "occ_pct": 21.36,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            88,
+            20,
+            231,
+            164
+          ]
+        },
+        "b_150": {
+          "px": 30156,
+          "w_px": 196,
+          "h_px": 196,
+          "occ_pct": 39.27,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            62,
+            20,
+            257,
+            215
+          ]
+        },
+        "b_115": {
+          "px": 53752,
+          "w_px": 290,
+          "h_px": 220,
+          "occ_pct": 69.99,
+          "vis_ratio": 0.828,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            15,
+            20,
+            304,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 320,
+        "front_wall_span_mm": 821.9,
+        "near_posts_ok": false,
+        "far_posts_ok": false,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 0,
+          "post_270_R": 0,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 511,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": false,
+      "reasons_nom": [
+        "tjunc_front_or_posts_clipped"
+      ],
+      "pass_tol_minus2": true,
+      "reasons_tol_minus2": [],
+      "pass_tol_plus2": false,
+      "reasons_tol_plus2": [
+        "tjunc_front_or_posts_clipped"
+      ],
+      "pass_all_tol": false,
+      "fov_rays": {
+        "ang_top_deg": -3.29,
+        "ang_bot_deg": 39.29,
+        "x_floor_near_mm": 125.6,
+        "x_floor_center_mm": 255.4,
+        "x_floor_far_mm": "inf",
+        "keepout_at_x_mm": {
+          "50": {
+            "z_fov_bottom_mm": 61.8,
+            "z_fov_top_mm": 70.6
+          },
+          "75": {
+            "z_fov_bottom_mm": 41.4,
+            "z_fov_top_mm": 72.0
+          },
+          "100": {
+            "z_fov_bottom_mm": 20.9,
+            "z_fov_top_mm": 73.4
+          },
+          "120": {
+            "z_fov_bottom_mm": 4.5,
+            "z_fov_top_mm": 74.6
+          },
+          "150": {
+            "z_fov_bottom_mm": -20.0,
+            "z_fov_top_mm": 76.3
+          }
+        }
+      },
+      "score": 0.0
+    },
+    {
+      "x_cam_mm": 40.0,
+      "z_cam_mm": 70.0,
+      "pitch_deg": 20.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 900,
+        "w_px": 34,
+        "h_px": 34,
+        "occ_pct": 1.17,
+        "vis_ratio": 1.0,
+        "top_clipped": false,
+        "bottom_clipped": false,
+        "bbox": [
+          143,
+          8,
+          176,
+          41
+        ]
+      },
+      "d_min_wall_both_mm": 188.2,
+      "wall_edge_px_a": 498,
+      "wall_edge_len_mm_a": 6083.4,
+      "scene_b": {
+        "b_190": {
+          "px": 16576,
+          "w_px": 144,
+          "h_px": 146,
+          "occ_pct": 21.58,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            88,
+            8,
+            231,
+            153
+          ]
+        },
+        "b_150": {
+          "px": 30214,
+          "w_px": 196,
+          "h_px": 196,
+          "occ_pct": 39.34,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            62,
+            8,
+            257,
+            203
+          ]
+        },
+        "b_115": {
+          "px": 56390,
+          "w_px": 288,
+          "h_px": 232,
+          "occ_pct": 73.42,
+          "vis_ratio": 0.869,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            16,
+            8,
+            303,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 352,
+        "front_wall_span_mm": 803.0,
+        "near_posts_ok": false,
+        "far_posts_ok": false,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 0,
+          "post_270_R": 0,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 512,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": false,
+      "reasons_nom": [
+        "tjunc_front_or_posts_clipped"
+      ],
+      "pass_tol_minus2": false,
+      "reasons_tol_minus2": [
+        "tjunc_front_or_posts_clipped"
+      ],
+      "pass_tol_plus2": false,
+      "reasons_tol_plus2": [
+        "far_720_top_clipped"
+      ],
+      "pass_all_tol": false,
+      "fov_rays": {
+        "ang_top_deg": -1.29,
+        "ang_bot_deg": 41.29,
+        "x_floor_near_mm": 119.7,
+        "x_floor_center_mm": 232.3,
+        "x_floor_far_mm": "inf",
+        "keepout_at_x_mm": {
+          "50": {
+            "z_fov_bottom_mm": 61.2,
+            "z_fov_top_mm": 70.2
+          },
+          "75": {
+            "z_fov_bottom_mm": 39.3,
+            "z_fov_top_mm": 70.8
+          },
+          "100": {
+            "z_fov_bottom_mm": 17.3,
+            "z_fov_top_mm": 71.3
+          },
+          "120": {
+            "z_fov_bottom_mm": -0.3,
+            "z_fov_top_mm": 71.8
+          },
+          "150": {
+            "z_fov_bottom_mm": -26.6,
+            "z_fov_top_mm": 72.5
+          }
+        }
+      },
+      "score": 0.0
+    },
+    {
+      "x_cam_mm": 40.0,
+      "z_cam_mm": 70.0,
+      "pitch_deg": 22.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 868,
+        "w_px": 34,
+        "h_px": 31,
+        "occ_pct": 1.13,
+        "vis_ratio": 1.0,
+        "top_clipped": true,
+        "bottom_clipped": false,
+        "bbox": [
+          143,
+          0,
+          176,
+          30
+        ]
+      },
+      "d_min_wall_both_mm": 188.4,
+      "wall_edge_px_a": 500,
+      "wall_edge_len_mm_a": 5973.2,
+      "scene_b": {
+        "b_190": {
+          "px": 16697,
+          "w_px": 146,
+          "h_px": 143,
+          "occ_pct": 21.74,
+          "vis_ratio": 1.0,
+          "top_clipped": true,
+          "bottom_clipped": false,
+          "bbox": [
+            87,
+            0,
+            232,
+            142
+          ]
+        },
+        "b_150": {
+          "px": 30256,
+          "w_px": 196,
+          "h_px": 193,
+          "occ_pct": 39.4,
+          "vis_ratio": 1.0,
+          "top_clipped": true,
+          "bottom_clipped": false,
+          "bbox": [
+            62,
+            0,
+            257,
+            192
+          ]
+        },
+        "b_115": {
+          "px": 58686,
+          "w_px": 288,
+          "h_px": 240,
+          "occ_pct": 76.41,
+          "vis_ratio": 0.904,
+          "top_clipped": true,
+          "bottom_clipped": true,
+          "bbox": [
+            16,
+            0,
+            303,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 606,
+        "front_wall_span_mm": 804.7,
+        "near_posts_ok": false,
+        "far_posts_ok": true,
+        "post_edge_px": {
+          "post_090_L": 2,
+          "post_090_R": 0,
+          "post_270_L": 16,
+          "post_270_R": 16,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 503,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": false,
+      "reasons_nom": [
+        "far_720_top_clipped"
+      ],
+      "pass_tol_minus2": false,
+      "reasons_tol_minus2": [
+        "tjunc_front_or_posts_clipped"
+      ],
+      "pass_tol_plus2": false,
+      "reasons_tol_plus2": [
+        "far_720_top_clipped"
+      ],
+      "pass_all_tol": false,
+      "fov_rays": {
+        "ang_top_deg": 0.71,
+        "ang_bot_deg": 43.29,
+        "x_floor_near_mm": 114.3,
+        "x_floor_center_mm": 213.3,
+        "x_floor_far_mm": 5673.6,
+        "keepout_at_x_mm": {
+          "50": {
+            "z_fov_bottom_mm": 60.6,
+            "z_fov_top_mm": 69.9
+          },
+          "75": {
+            "z_fov_bottom_mm": 37.0,
+            "z_fov_top_mm": 69.6
+          },
+          "100": {
+            "z_fov_bottom_mm": 13.5,
+            "z_fov_top_mm": 69.3
+          },
+          "120": {
+            "z_fov_bottom_mm": -5.4,
+            "z_fov_top_mm": 69.0
+          },
+          "150": {
+            "z_fov_bottom_mm": -33.6,
+            "z_fov_top_mm": 68.6
+          }
+        }
+      },
+      "score": 0.0
+    },
+    {
+      "x_cam_mm": 40.0,
+      "z_cam_mm": 70.0,
+      "pitch_deg": 25.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 320,
+        "w_px": 32,
+        "h_px": 13,
+        "occ_pct": 0.42,
+        "vis_ratio": 0.405,
+        "top_clipped": true,
+        "bottom_clipped": false,
+        "bbox": [
+          144,
+          0,
+          175,
+          12
+        ]
+      },
+      "d_min_wall_both_mm": 187.0,
+      "wall_edge_px_a": 357,
+      "wall_edge_len_mm_a": 1817.9,
+      "scene_b": {
+        "b_190": {
+          "px": 15608,
+          "w_px": 146,
+          "h_px": 127,
+          "occ_pct": 20.32,
+          "vis_ratio": 0.962,
+          "top_clipped": true,
+          "bottom_clipped": false,
+          "bbox": [
+            87,
+            0,
+            232,
+            126
+          ]
+        },
+        "b_150": {
+          "px": 28922,
+          "w_px": 198,
+          "h_px": 176,
+          "occ_pct": 37.66,
+          "vis_ratio": 0.959,
+          "top_clipped": true,
+          "bottom_clipped": false,
+          "bbox": [
+            61,
+            0,
+            258,
+            175
+          ]
+        },
+        "b_115": {
+          "px": 59752,
+          "w_px": 288,
+          "h_px": 240,
+          "occ_pct": 77.8,
+          "vis_ratio": 0.921,
+          "top_clipped": true,
+          "bottom_clipped": true,
+          "bbox": [
+            16,
+            0,
+            303,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 352,
+        "front_wall_span_mm": 792.0,
+        "near_posts_ok": false,
+        "far_posts_ok": false,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 0,
+          "post_270_R": 0,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 367,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": false,
+      "reasons_nom": [
+        "far_720_top_clipped",
+        "far_small(32x13)",
+        "tjunc_front_or_posts_clipped"
+      ],
+      "pass_tol_minus2": false,
+      "reasons_tol_minus2": [
+        "far_720_top_clipped",
+        "tjunc_front_or_posts_clipped"
+      ],
+      "pass_tol_plus2": false,
+      "reasons_tol_plus2": [
+        "far_720_top_clipped",
+        "far_small(8x1)",
+        "tjunc_front_or_posts_clipped"
+      ],
+      "pass_all_tol": false,
+      "fov_rays": {
+        "ang_top_deg": 3.71,
+        "ang_bot_deg": 46.29,
+        "x_floor_near_mm": 106.9,
+        "x_floor_center_mm": 190.1,
+        "x_floor_far_mm": 1119.0,
+        "keepout_at_x_mm": {
+          "50": {
+            "z_fov_bottom_mm": 59.5,
+            "z_fov_top_mm": 69.4
+          },
+          "75": {
+            "z_fov_bottom_mm": 33.4,
+            "z_fov_top_mm": 67.7
+          },
+          "100": {
+            "z_fov_bottom_mm": 7.2,
+            "z_fov_top_mm": 66.1
+          },
+          "120": {
+            "z_fov_bottom_mm": -13.7,
+            "z_fov_top_mm": 64.8
+          },
+          "150": {
+            "z_fov_bottom_mm": -45.1,
+            "z_fov_top_mm": 62.9
+          }
+        }
+      },
+      "score": 0.0
+    },
+    {
+      "x_cam_mm": 40.0,
+      "z_cam_mm": 70.0,
+      "pitch_deg": 28.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 0,
+        "w_px": 0,
+        "h_px": 0,
+        "occ_pct": 0.0,
+        "vis_ratio": 0.0,
+        "top_clipped": true,
+        "bottom_clipped": false,
+        "bbox": null
+      },
+      "d_min_wall_both_mm": 191.9,
+      "wall_edge_px_a": 212,
+      "wall_edge_len_mm_a": 862.9,
+      "scene_b": {
+        "b_190": {
+          "px": 13842,
+          "w_px": 148,
+          "h_px": 111,
+          "occ_pct": 18.02,
+          "vis_ratio": 0.853,
+          "top_clipped": true,
+          "bottom_clipped": false,
+          "bbox": [
+            86,
+            0,
+            233,
+            110
+          ]
+        },
+        "b_150": {
+          "px": 26794,
+          "w_px": 200,
+          "h_px": 159,
+          "occ_pct": 34.89,
+          "vis_ratio": 0.888,
+          "top_clipped": true,
+          "bottom_clipped": false,
+          "bbox": [
+            60,
+            0,
+            259,
+            158
+          ]
+        },
+        "b_115": {
+          "px": 58706,
+          "w_px": 288,
+          "h_px": 240,
+          "occ_pct": 76.44,
+          "vis_ratio": 0.905,
+          "top_clipped": true,
+          "bottom_clipped": true,
+          "bbox": [
+            16,
+            0,
+            303,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 286,
+        "front_wall_span_mm": 240.3,
+        "near_posts_ok": false,
+        "far_posts_ok": true,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 17,
+          "post_270_R": 17,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 224,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": false,
+      "reasons_nom": [
+        "far_720_top_clipped",
+        "far_small(0x0)"
+      ],
+      "pass_tol_minus2": false,
+      "reasons_tol_minus2": [
+        "far_720_top_clipped",
+        "far_small(26x7)"
+      ],
+      "pass_tol_plus2": false,
+      "reasons_tol_plus2": [
+        "far_720_top_clipped",
+        "far_small(0x0)",
+        "b150_vis=0.831",
+        "b190_vis=0.767"
+      ],
+      "pass_all_tol": false,
+      "fov_rays": {
+        "ang_top_deg": 6.71,
+        "ang_bot_deg": 49.29,
+        "x_floor_near_mm": 100.2,
+        "x_floor_center_mm": 171.7,
+        "x_floor_far_mm": 634.8,
+        "keepout_at_x_mm": {
+          "50": {
+            "z_fov_bottom_mm": 58.4,
+            "z_fov_top_mm": 68.8
+          },
+          "75": {
+            "z_fov_bottom_mm": 29.3,
+            "z_fov_top_mm": 65.9
+          },
+          "100": {
+            "z_fov_bottom_mm": 0.3,
+            "z_fov_top_mm": 62.9
+          },
+          "120": {
+            "z_fov_bottom_mm": -23.0,
+            "z_fov_top_mm": 60.6
+          },
+          "150": {
+            "z_fov_bottom_mm": -57.8,
+            "z_fov_top_mm": 57.1
+          }
+        }
+      },
+      "score": 0.0
+    },
+    {
+      "x_cam_mm": 40.0,
+      "z_cam_mm": 80.0,
+      "pitch_deg": 15.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 834,
+        "w_px": 32,
+        "h_px": 33,
+        "occ_pct": 1.09,
+        "vis_ratio": 1.0,
+        "top_clipped": false,
+        "bottom_clipped": false,
+        "bbox": [
+          144,
+          42,
+          175,
+          74
+        ]
+      },
+      "d_min_wall_both_mm": 209.9,
+      "wall_edge_px_a": 541,
+      "wall_edge_len_mm_a": 4432.5,
+      "scene_b": {
+        "b_190": {
+          "px": 15676,
+          "w_px": 142,
+          "h_px": 141,
+          "occ_pct": 20.41,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            89,
+            59,
+            230,
+            199
+          ]
+        },
+        "b_150": {
+          "px": 27480,
+          "w_px": 192,
+          "h_px": 174,
+          "occ_pct": 35.78,
+          "vis_ratio": 0.971,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            64,
+            66,
+            255,
+            239
+          ]
+        },
+        "b_115": {
+          "px": 36480,
+          "w_px": 282,
+          "h_px": 161,
+          "occ_pct": 47.5,
+          "vis_ratio": 0.642,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            19,
+            79,
+            300,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 608,
+        "front_wall_span_mm": 644.1,
+        "near_posts_ok": false,
+        "far_posts_ok": true,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 16,
+          "post_270_R": 16,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 495,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": true,
+      "reasons_nom": [],
+      "pass_tol_minus2": true,
+      "reasons_tol_minus2": [],
+      "pass_tol_plus2": false,
+      "reasons_tol_plus2": [
+        "d_min_both=341.5mm>220.0"
+      ],
+      "pass_all_tol": false,
+      "fov_rays": {
+        "ang_top_deg": -6.29,
+        "ang_bot_deg": 36.29,
+        "x_floor_near_mm": 149.0,
+        "x_floor_center_mm": 338.6,
+        "x_floor_far_mm": "inf",
+        "keepout_at_x_mm": {
+          "50": {
+            "z_fov_bottom_mm": 72.7,
+            "z_fov_top_mm": 81.1
+          },
+          "75": {
+            "z_fov_bottom_mm": 54.3,
+            "z_fov_top_mm": 83.9
+          },
+          "100": {
+            "z_fov_bottom_mm": 35.9,
+            "z_fov_top_mm": 86.6
+          },
+          "120": {
+            "z_fov_bottom_mm": 21.3,
+            "z_fov_top_mm": 88.8
+          },
+          "150": {
+            "z_fov_bottom_mm": -0.8,
+            "z_fov_top_mm": 92.1
+          }
+        }
+      },
+      "score": 72.05
+    },
+    {
+      "x_cam_mm": 40.0,
+      "z_cam_mm": 80.0,
+      "pitch_deg": 18.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 862,
+        "w_px": 32,
+        "h_px": 33,
+        "occ_pct": 1.12,
+        "vis_ratio": 1.0,
+        "top_clipped": false,
+        "bottom_clipped": false,
+        "bbox": [
+          144,
+          25,
+          175,
+          57
+        ]
+      },
+      "d_min_wall_both_mm": 264.9,
+      "wall_edge_px_a": 516,
+      "wall_edge_len_mm_a": 4288.4,
+      "scene_b": {
+        "b_190": {
+          "px": 15664,
+          "w_px": 142,
+          "h_px": 141,
+          "occ_pct": 20.4,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            89,
+            42,
+            230,
+            182
+          ]
+        },
+        "b_150": {
+          "px": 28506,
+          "w_px": 190,
+          "h_px": 190,
+          "occ_pct": 37.12,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            65,
+            50,
+            254,
+            239
+          ]
+        },
+        "b_115": {
+          "px": 40664,
+          "w_px": 278,
+          "h_px": 178,
+          "occ_pct": 52.95,
+          "vis_ratio": 0.716,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            21,
+            62,
+            298,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 608,
+        "front_wall_span_mm": 630.4,
+        "near_posts_ok": false,
+        "far_posts_ok": true,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 16,
+          "post_270_R": 16,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 502,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": false,
+      "reasons_nom": [
+        "d_min_both=264.9mm>220.0"
+      ],
+      "pass_tol_minus2": false,
+      "reasons_tol_minus2": [
+        "d_min_both=227.3mm>220.0",
+        "tjunc_front_or_posts_clipped"
+      ],
+      "pass_tol_plus2": true,
+      "reasons_tol_plus2": [],
+      "pass_all_tol": false,
+      "fov_rays": {
+        "ang_top_deg": -3.29,
+        "ang_bot_deg": 39.29,
+        "x_floor_near_mm": 137.8,
+        "x_floor_center_mm": 286.2,
+        "x_floor_far_mm": "inf",
+        "keepout_at_x_mm": {
+          "50": {
+            "z_fov_bottom_mm": 71.8,
+            "z_fov_top_mm": 80.6
+          },
+          "75": {
+            "z_fov_bottom_mm": 51.4,
+            "z_fov_top_mm": 82.0
+          },
+          "100": {
+            "z_fov_bottom_mm": 30.9,
+            "z_fov_top_mm": 83.4
+          },
+          "120": {
+            "z_fov_bottom_mm": 14.5,
+            "z_fov_top_mm": 84.6
+          },
+          "150": {
+            "z_fov_bottom_mm": -10.0,
+            "z_fov_top_mm": 86.3
+          }
+        }
+      },
+      "score": 0.0
+    },
+    {
+      "x_cam_mm": 40.0,
+      "z_cam_mm": 80.0,
+      "pitch_deg": 20.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 884,
+        "w_px": 32,
+        "h_px": 34,
+        "occ_pct": 1.15,
+        "vis_ratio": 1.0,
+        "top_clipped": false,
+        "bottom_clipped": false,
+        "bbox": [
+          144,
+          13,
+          175,
+          46
+        ]
+      },
+      "d_min_wall_both_mm": 189.1,
+      "wall_edge_px_a": 537,
+      "wall_edge_len_mm_a": 4462.7,
+      "scene_b": {
+        "b_190": {
+          "px": 15742,
+          "w_px": 142,
+          "h_px": 142,
+          "occ_pct": 20.5,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            89,
+            30,
+            230,
+            171
+          ]
+        },
+        "b_150": {
+          "px": 28354,
+          "w_px": 190,
+          "h_px": 190,
+          "occ_pct": 36.92,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            65,
+            38,
+            254,
+            227
+          ]
+        },
+        "b_115": {
+          "px": 43342,
+          "w_px": 274,
+          "h_px": 189,
+          "occ_pct": 56.43,
+          "vis_ratio": 0.763,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            23,
+            51,
+            296,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 608,
+        "front_wall_span_mm": 637.6,
+        "near_posts_ok": false,
+        "far_posts_ok": true,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 16,
+          "post_270_R": 16,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 525,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": true,
+      "reasons_nom": [],
+      "pass_tol_minus2": false,
+      "reasons_tol_minus2": [
+        "d_min_both=264.9mm>220.0"
+      ],
+      "pass_tol_plus2": true,
+      "reasons_tol_plus2": [],
+      "pass_all_tol": false,
+      "fov_rays": {
+        "ang_top_deg": -1.29,
+        "ang_bot_deg": 41.29,
+        "x_floor_near_mm": 131.1,
+        "x_floor_center_mm": 259.8,
+        "x_floor_far_mm": "inf",
+        "keepout_at_x_mm": {
+          "50": {
+            "z_fov_bottom_mm": 71.2,
+            "z_fov_top_mm": 80.2
+          },
+          "75": {
+            "z_fov_bottom_mm": 49.3,
+            "z_fov_top_mm": 80.8
+          },
+          "100": {
+            "z_fov_bottom_mm": 27.3,
+            "z_fov_top_mm": 81.3
+          },
+          "120": {
+            "z_fov_bottom_mm": 9.7,
+            "z_fov_top_mm": 81.8
+          },
+          "150": {
+            "z_fov_bottom_mm": -16.6,
+            "z_fov_top_mm": 82.5
+          }
+        }
+      },
+      "score": 77.97
+    },
+    {
+      "x_cam_mm": 40.0,
+      "z_cam_mm": 80.0,
+      "pitch_deg": 22.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 920,
+        "w_px": 34,
+        "h_px": 35,
+        "occ_pct": 1.2,
+        "vis_ratio": 1.0,
+        "top_clipped": false,
+        "bottom_clipped": false,
+        "bbox": [
+          143,
+          1,
+          176,
+          35
+        ]
+      },
+      "d_min_wall_both_mm": 183.6,
+      "wall_edge_px_a": 512,
+      "wall_edge_len_mm_a": 4453.2,
+      "scene_b": {
+        "b_190": {
+          "px": 15878,
+          "w_px": 142,
+          "h_px": 142,
+          "occ_pct": 20.67,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            89,
+            19,
+            230,
+            160
+          ]
+        },
+        "b_150": {
+          "px": 28272,
+          "w_px": 190,
+          "h_px": 189,
+          "occ_pct": 36.81,
+          "vis_ratio": 0.999,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            65,
+            27,
+            254,
+            215
+          ]
+        },
+        "b_115": {
+          "px": 45940,
+          "w_px": 272,
+          "h_px": 200,
+          "occ_pct": 59.82,
+          "vis_ratio": 0.809,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            24,
+            40,
+            295,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 608,
+        "front_wall_span_mm": 626.6,
+        "near_posts_ok": false,
+        "far_posts_ok": true,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 16,
+          "post_270_R": 16,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 524,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": true,
+      "reasons_nom": [],
+      "pass_tol_minus2": true,
+      "reasons_tol_minus2": [],
+      "pass_tol_plus2": false,
+      "reasons_tol_plus2": [
+        "far_720_top_clipped",
+        "tjunc_front_or_posts_clipped"
+      ],
+      "pass_all_tol": false,
+      "fov_rays": {
+        "ang_top_deg": 0.71,
+        "ang_bot_deg": 43.29,
+        "x_floor_near_mm": 124.9,
+        "x_floor_center_mm": 238.0,
+        "x_floor_far_mm": 6478.3,
+        "keepout_at_x_mm": {
+          "50": {
+            "z_fov_bottom_mm": 70.6,
+            "z_fov_top_mm": 79.9
+          },
+          "75": {
+            "z_fov_bottom_mm": 47.0,
+            "z_fov_top_mm": 79.6
+          },
+          "100": {
+            "z_fov_bottom_mm": 23.5,
+            "z_fov_top_mm": 79.3
+          },
+          "120": {
+            "z_fov_bottom_mm": 4.6,
+            "z_fov_top_mm": 79.0
+          },
+          "150": {
+            "z_fov_bottom_mm": -23.6,
+            "z_fov_top_mm": 78.6
+          }
+        }
+      },
+      "score": 79.33
+    },
+    {
+      "x_cam_mm": 40.0,
+      "z_cam_mm": 80.0,
+      "pitch_deg": 25.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 486,
+        "w_px": 34,
+        "h_px": 18,
+        "occ_pct": 0.63,
+        "vis_ratio": 0.617,
+        "top_clipped": true,
+        "bottom_clipped": false,
+        "bbox": [
+          143,
+          0,
+          176,
+          17
+        ]
+      },
+      "d_min_wall_both_mm": 193.6,
+      "wall_edge_px_a": 438,
+      "wall_edge_len_mm_a": 2117.8,
+      "scene_b": {
+        "b_190": {
+          "px": 16176,
+          "w_px": 142,
+          "h_px": 145,
+          "occ_pct": 21.06,
+          "vis_ratio": 1.0,
+          "top_clipped": true,
+          "bottom_clipped": false,
+          "bbox": [
+            89,
+            0,
+            230,
+            144
+          ]
+        },
+        "b_150": {
+          "px": 28382,
+          "w_px": 190,
+          "h_px": 190,
+          "occ_pct": 36.96,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            65,
+            9,
+            254,
+            198
+          ]
+        },
+        "b_115": {
+          "px": 49604,
+          "w_px": 270,
+          "h_px": 218,
+          "occ_pct": 64.59,
+          "vis_ratio": 0.873,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            25,
+            22,
+            294,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 608,
+        "front_wall_span_mm": 624.2,
+        "near_posts_ok": false,
+        "far_posts_ok": true,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 16,
+          "post_270_R": 16,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 448,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": false,
+      "reasons_nom": [
+        "far_720_top_clipped"
+      ],
+      "pass_tol_minus2": false,
+      "reasons_tol_minus2": [
+        "far_720_top_clipped"
+      ],
+      "pass_tol_plus2": false,
+      "reasons_tol_plus2": [
+        "far_720_top_clipped",
+        "far_small(24x6)"
+      ],
+      "pass_all_tol": false,
+      "fov_rays": {
+        "ang_top_deg": 3.71,
+        "ang_bot_deg": 46.29,
+        "x_floor_near_mm": 116.5,
+        "x_floor_center_mm": 211.6,
+        "x_floor_far_mm": 1273.1,
+        "keepout_at_x_mm": {
+          "50": {
+            "z_fov_bottom_mm": 69.5,
+            "z_fov_top_mm": 79.4
+          },
+          "75": {
+            "z_fov_bottom_mm": 43.4,
+            "z_fov_top_mm": 77.7
+          },
+          "100": {
+            "z_fov_bottom_mm": 17.2,
+            "z_fov_top_mm": 76.1
+          },
+          "120": {
+            "z_fov_bottom_mm": -3.7,
+            "z_fov_top_mm": 74.8
+          },
+          "150": {
+            "z_fov_bottom_mm": -35.1,
+            "z_fov_top_mm": 72.9
+          }
+        }
+      },
+      "score": 0.0
+    },
+    {
+      "x_cam_mm": 40.0,
+      "z_cam_mm": 80.0,
+      "pitch_deg": 28.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 0,
+        "w_px": 0,
+        "h_px": 0,
+        "occ_pct": 0.0,
+        "vis_ratio": 0.0,
+        "top_clipped": true,
+        "bottom_clipped": false,
+        "bbox": null
+      },
+      "d_min_wall_both_mm": 182.0,
+      "wall_edge_px_a": 312,
+      "wall_edge_len_mm_a": 1059.2,
+      "scene_b": {
+        "b_190": {
+          "px": 15443,
+          "w_px": 144,
+          "h_px": 129,
+          "occ_pct": 20.11,
+          "vis_ratio": 0.986,
+          "top_clipped": true,
+          "bottom_clipped": false,
+          "bbox": [
+            88,
+            0,
+            231,
+            128
+          ]
+        },
+        "b_150": {
+          "px": 28170,
+          "w_px": 190,
+          "h_px": 182,
+          "occ_pct": 36.68,
+          "vis_ratio": 0.996,
+          "top_clipped": true,
+          "bottom_clipped": false,
+          "bbox": [
+            65,
+            0,
+            254,
+            181
+          ]
+        },
+        "b_115": {
+          "px": 52892,
+          "w_px": 270,
+          "h_px": 236,
+          "occ_pct": 68.87,
+          "vis_ratio": 0.931,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            25,
+            4,
+            294,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 352,
+        "front_wall_span_mm": 611.7,
+        "near_posts_ok": false,
+        "far_posts_ok": false,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 0,
+          "post_270_R": 0,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 322,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": false,
+      "reasons_nom": [
+        "far_720_top_clipped",
+        "far_small(0x0)",
+        "tjunc_front_or_posts_clipped"
+      ],
+      "pass_tol_minus2": false,
+      "reasons_tol_minus2": [
+        "far_720_top_clipped",
+        "far_small(32x12)",
+        "tjunc_front_or_posts_clipped"
+      ],
+      "pass_tol_plus2": false,
+      "reasons_tol_plus2": [
+        "far_720_top_clipped",
+        "far_small(0x0)",
+        "tjunc_front_or_posts_clipped"
+      ],
+      "pass_all_tol": false,
+      "fov_rays": {
+        "ang_top_deg": 6.71,
+        "ang_bot_deg": 49.29,
+        "x_floor_near_mm": 108.8,
+        "x_floor_center_mm": 190.5,
+        "x_floor_far_mm": 719.8,
+        "keepout_at_x_mm": {
+          "50": {
+            "z_fov_bottom_mm": 68.4,
+            "z_fov_top_mm": 78.8
+          },
+          "75": {
+            "z_fov_bottom_mm": 39.3,
+            "z_fov_top_mm": 75.9
+          },
+          "100": {
+            "z_fov_bottom_mm": 10.3,
+            "z_fov_top_mm": 72.9
+          },
+          "120": {
+            "z_fov_bottom_mm": -13.0,
+            "z_fov_top_mm": 70.6
+          },
+          "150": {
+            "z_fov_bottom_mm": -47.8,
+            "z_fov_top_mm": 67.1
+          }
+        }
+      },
+      "score": 0.0
+    },
+    {
+      "x_cam_mm": 40.0,
+      "z_cam_mm": 90.0,
+      "pitch_deg": 15.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 826,
+        "w_px": 32,
+        "h_px": 33,
+        "occ_pct": 1.08,
+        "vis_ratio": 1.0,
+        "top_clipped": false,
+        "bottom_clipped": false,
+        "bbox": [
+          144,
+          47,
+          175,
+          79
+        ]
+      },
+      "d_min_wall_both_mm": 184.7,
+      "wall_edge_px_a": 535,
+      "wall_edge_len_mm_a": 3900.0,
+      "scene_b": {
+        "b_190": {
+          "px": 15194,
+          "w_px": 138,
+          "h_px": 140,
+          "occ_pct": 19.78,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            91,
+            79,
+            228,
+            218
+          ]
+        },
+        "b_150": {
+          "px": 23106,
+          "w_px": 186,
+          "h_px": 147,
+          "occ_pct": 30.09,
+          "vis_ratio": 0.88,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            67,
+            93,
+            252,
+            239
+          ]
+        },
+        "b_115": {
+          "px": 25260,
+          "w_px": 268,
+          "h_px": 125,
+          "occ_pct": 32.89,
+          "vis_ratio": 0.514,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            26,
+            115,
+            293,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 608,
+        "front_wall_span_mm": 550.2,
+        "near_posts_ok": false,
+        "far_posts_ok": true,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 16,
+          "post_270_R": 16,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 490,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": true,
+      "reasons_nom": [],
+      "pass_tol_minus2": false,
+      "reasons_tol_minus2": [
+        "b150_vis=0.818"
+      ],
+      "pass_tol_plus2": true,
+      "reasons_tol_plus2": [],
+      "pass_all_tol": false,
+      "fov_rays": {
+        "ang_top_deg": -6.29,
+        "ang_bot_deg": 36.29,
+        "x_floor_near_mm": 162.6,
+        "x_floor_center_mm": 375.9,
+        "x_floor_far_mm": "inf",
+        "keepout_at_x_mm": {
+          "50": {
+            "z_fov_bottom_mm": 82.7,
+            "z_fov_top_mm": 91.1
+          },
+          "75": {
+            "z_fov_bottom_mm": 64.3,
+            "z_fov_top_mm": 93.9
+          },
+          "100": {
+            "z_fov_bottom_mm": 45.9,
+            "z_fov_top_mm": 96.6
+          },
+          "120": {
+            "z_fov_bottom_mm": 31.3,
+            "z_fov_top_mm": 98.8
+          },
+          "150": {
+            "z_fov_bottom_mm": 9.2,
+            "z_fov_top_mm": 102.1
+          }
+        }
+      },
+      "score": 72.58
+    },
+    {
+      "x_cam_mm": 40.0,
+      "z_cam_mm": 90.0,
+      "pitch_deg": 18.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 848,
+        "w_px": 32,
+        "h_px": 33,
+        "occ_pct": 1.1,
+        "vis_ratio": 1.0,
+        "top_clipped": false,
+        "bottom_clipped": false,
+        "bbox": [
+          144,
+          30,
+          175,
+          62
+        ]
+      },
+      "d_min_wall_both_mm": 182.4,
+      "wall_edge_px_a": 539,
+      "wall_edge_len_mm_a": 3865.2,
+      "scene_b": {
+        "b_190": {
+          "px": 15034,
+          "w_px": 138,
+          "h_px": 138,
+          "occ_pct": 19.58,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            91,
+            63,
+            228,
+            200
+          ]
+        },
+        "b_150": {
+          "px": 25154,
+          "w_px": 184,
+          "h_px": 163,
+          "occ_pct": 32.75,
+          "vis_ratio": 0.958,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            68,
+            77,
+            251,
+            239
+          ]
+        },
+        "b_115": {
+          "px": 29338,
+          "w_px": 266,
+          "h_px": 141,
+          "occ_pct": 38.2,
+          "vis_ratio": 0.597,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            27,
+            99,
+            292,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 608,
+        "front_wall_span_mm": 543.3,
+        "near_posts_ok": false,
+        "far_posts_ok": true,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 16,
+          "post_270_R": 16,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 514,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": true,
+      "reasons_nom": [],
+      "pass_tol_minus2": false,
+      "reasons_tol_minus2": [
+        "tjunc_front_or_posts_clipped"
+      ],
+      "pass_tol_plus2": true,
+      "reasons_tol_plus2": [],
+      "pass_all_tol": false,
+      "fov_rays": {
+        "ang_top_deg": -3.29,
+        "ang_bot_deg": 39.29,
+        "x_floor_near_mm": 150.0,
+        "x_floor_center_mm": 317.0,
+        "x_floor_far_mm": "inf",
+        "keepout_at_x_mm": {
+          "50": {
+            "z_fov_bottom_mm": 81.8,
+            "z_fov_top_mm": 90.6
+          },
+          "75": {
+            "z_fov_bottom_mm": 61.4,
+            "z_fov_top_mm": 92.0
+          },
+          "100": {
+            "z_fov_bottom_mm": 40.9,
+            "z_fov_top_mm": 93.4
+          },
+          "120": {
+            "z_fov_bottom_mm": 24.5,
+            "z_fov_top_mm": 94.6
+          },
+          "150": {
+            "z_fov_bottom_mm": 0.0,
+            "z_fov_top_mm": 96.3
+          }
+        }
+      },
+      "score": 75.1
+    },
+    {
+      "x_cam_mm": 40.0,
+      "z_cam_mm": 90.0,
+      "pitch_deg": 20.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 876,
+        "w_px": 32,
+        "h_px": 34,
+        "occ_pct": 1.14,
+        "vis_ratio": 1.0,
+        "top_clipped": false,
+        "bottom_clipped": false,
+        "bbox": [
+          144,
+          18,
+          175,
+          51
+        ]
+      },
+      "d_min_wall_both_mm": 182.0,
+      "wall_edge_px_a": 538,
+      "wall_edge_len_mm_a": 3816.4,
+      "scene_b": {
+        "b_190": {
+          "px": 15008,
+          "w_px": 138,
+          "h_px": 138,
+          "occ_pct": 19.54,
+          "vis_ratio": 0.999,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            91,
+            52,
+            228,
+            189
+          ]
+        },
+        "b_150": {
+          "px": 26138,
+          "w_px": 184,
+          "h_px": 174,
+          "occ_pct": 34.03,
+          "vis_ratio": 0.995,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            68,
+            66,
+            251,
+            239
+          ]
+        },
+        "b_115": {
+          "px": 31996,
+          "w_px": 262,
+          "h_px": 152,
+          "occ_pct": 41.66,
+          "vis_ratio": 0.651,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            29,
+            88,
+            290,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 608,
+        "front_wall_span_mm": 539.9,
+        "near_posts_ok": false,
+        "far_posts_ok": true,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 16,
+          "post_270_R": 16,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 503,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": true,
+      "reasons_nom": [],
+      "pass_tol_minus2": true,
+      "reasons_tol_minus2": [],
+      "pass_tol_plus2": true,
+      "reasons_tol_plus2": [],
+      "pass_all_tol": true,
+      "fov_rays": {
+        "ang_top_deg": -1.29,
+        "ang_bot_deg": 41.29,
+        "x_floor_near_mm": 142.5,
+        "x_floor_center_mm": 287.3,
+        "x_floor_far_mm": "inf",
+        "keepout_at_x_mm": {
+          "50": {
+            "z_fov_bottom_mm": 81.2,
+            "z_fov_top_mm": 90.2
+          },
+          "75": {
+            "z_fov_bottom_mm": 59.3,
+            "z_fov_top_mm": 90.8
+          },
+          "100": {
+            "z_fov_bottom_mm": 37.3,
+            "z_fov_top_mm": 91.3
+          },
+          "120": {
+            "z_fov_bottom_mm": 19.7,
+            "z_fov_top_mm": 91.8
+          },
+          "150": {
+            "z_fov_bottom_mm": -6.6,
+            "z_fov_top_mm": 92.5
+          }
+        }
+      },
+      "score": 106.12
+    },
+    {
+      "x_cam_mm": 40.0,
+      "z_cam_mm": 90.0,
+      "pitch_deg": 22.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 904,
+        "w_px": 34,
+        "h_px": 35,
+        "occ_pct": 1.18,
+        "vis_ratio": 1.0,
+        "top_clipped": false,
+        "bottom_clipped": false,
+        "bbox": [
+          143,
+          6,
+          176,
+          40
+        ]
+      },
+      "d_min_wall_both_mm": 181.8,
+      "wall_edge_px_a": 544,
+      "wall_edge_len_mm_a": 3830.3,
+      "scene_b": {
+        "b_190": {
+          "px": 15046,
+          "w_px": 138,
+          "h_px": 139,
+          "occ_pct": 19.59,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            91,
+            40,
+            228,
+            178
+          ]
+        },
+        "b_150": {
+          "px": 26510,
+          "w_px": 184,
+          "h_px": 184,
+          "occ_pct": 34.52,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            68,
+            55,
+            251,
+            238
+          ]
+        },
+        "b_115": {
+          "px": 34584,
+          "w_px": 260,
+          "h_px": 162,
+          "occ_pct": 45.03,
+          "vis_ratio": 0.703,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            30,
+            78,
+            289,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 608,
+        "front_wall_span_mm": 543.9,
+        "near_posts_ok": false,
+        "far_posts_ok": true,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 16,
+          "post_270_R": 16,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 536,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": true,
+      "reasons_nom": [],
+      "pass_tol_minus2": true,
+      "reasons_tol_minus2": [],
+      "pass_tol_plus2": false,
+      "reasons_tol_plus2": [
+        "far_720_top_clipped",
+        "tjunc_front_or_posts_clipped"
+      ],
+      "pass_all_tol": false,
+      "fov_rays": {
+        "ang_top_deg": 0.71,
+        "ang_bot_deg": 43.29,
+        "x_floor_near_mm": 135.5,
+        "x_floor_center_mm": 262.8,
+        "x_floor_far_mm": 7283.1,
+        "keepout_at_x_mm": {
+          "50": {
+            "z_fov_bottom_mm": 80.6,
+            "z_fov_top_mm": 89.9
+          },
+          "75": {
+            "z_fov_bottom_mm": 57.0,
+            "z_fov_top_mm": 89.6
+          },
+          "100": {
+            "z_fov_bottom_mm": 33.5,
+            "z_fov_top_mm": 89.3
+          },
+          "120": {
+            "z_fov_bottom_mm": 14.6,
+            "z_fov_top_mm": 89.0
+          },
+          "150": {
+            "z_fov_bottom_mm": -13.6,
+            "z_fov_top_mm": 88.6
+          }
+        }
+      },
+      "score": 76.3
+    },
+    {
+      "x_cam_mm": 40.0,
+      "z_cam_mm": 90.0,
+      "pitch_deg": 25.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 648,
+        "w_px": 34,
+        "h_px": 23,
+        "occ_pct": 0.84,
+        "vis_ratio": 0.824,
+        "top_clipped": true,
+        "bottom_clipped": false,
+        "bbox": [
+          143,
+          0,
+          176,
+          22
+        ]
+      },
+      "d_min_wall_both_mm": 180.3,
+      "wall_edge_px_a": 534,
+      "wall_edge_len_mm_a": 2437.5,
+      "scene_b": {
+        "b_190": {
+          "px": 15168,
+          "w_px": 138,
+          "h_px": 139,
+          "occ_pct": 19.75,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            91,
+            23,
+            228,
+            161
+          ]
+        },
+        "b_150": {
+          "px": 26258,
+          "w_px": 182,
+          "h_px": 183,
+          "occ_pct": 34.19,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            69,
+            38,
+            250,
+            220
+          ]
+        },
+        "b_115": {
+          "px": 38326,
+          "w_px": 256,
+          "h_px": 179,
+          "occ_pct": 49.9,
+          "vis_ratio": 0.78,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            32,
+            61,
+            287,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 608,
+        "front_wall_span_mm": 535.9,
+        "near_posts_ok": false,
+        "far_posts_ok": true,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 16,
+          "post_270_R": 16,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 509,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": false,
+      "reasons_nom": [
+        "far_720_top_clipped"
+      ],
+      "pass_tol_minus2": false,
+      "reasons_tol_minus2": [
+        "far_720_top_clipped"
+      ],
+      "pass_tol_plus2": false,
+      "reasons_tol_plus2": [
+        "far_720_top_clipped",
+        "far_small(32x11)",
+        "tjunc_front_or_posts_clipped"
+      ],
+      "pass_all_tol": false,
+      "fov_rays": {
+        "ang_top_deg": 3.71,
+        "ang_bot_deg": 46.29,
+        "x_floor_near_mm": 126.0,
+        "x_floor_center_mm": 233.0,
+        "x_floor_far_mm": 1427.3,
+        "keepout_at_x_mm": {
+          "50": {
+            "z_fov_bottom_mm": 79.5,
+            "z_fov_top_mm": 89.4
+          },
+          "75": {
+            "z_fov_bottom_mm": 53.4,
+            "z_fov_top_mm": 87.7
+          },
+          "100": {
+            "z_fov_bottom_mm": 27.2,
+            "z_fov_top_mm": 86.1
+          },
+          "120": {
+            "z_fov_bottom_mm": 6.3,
+            "z_fov_top_mm": 84.8
+          },
+          "150": {
+            "z_fov_bottom_mm": -25.1,
+            "z_fov_top_mm": 82.9
+          }
+        }
+      },
+      "score": 0.0
+    },
+    {
+      "x_cam_mm": 40.0,
+      "z_cam_mm": 90.0,
+      "pitch_deg": 28.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 84,
+        "w_px": 22,
+        "h_px": 5,
+        "occ_pct": 0.11,
+        "vis_ratio": 0.107,
+        "top_clipped": true,
+        "bottom_clipped": false,
+        "bbox": [
+          149,
+          0,
+          170,
+          4
+        ]
+      },
+      "d_min_wall_both_mm": 178.0,
+      "wall_edge_px_a": 413,
+      "wall_edge_len_mm_a": 1237.0,
+      "scene_b": {
+        "b_190": {
+          "px": 15468,
+          "w_px": 140,
+          "h_px": 141,
+          "occ_pct": 20.14,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            90,
+            5,
+            229,
+            145
+          ]
+        },
+        "b_150": {
+          "px": 26260,
+          "w_px": 182,
+          "h_px": 183,
+          "occ_pct": 34.19,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            69,
+            20,
+            250,
+            202
+          ]
+        },
+        "b_115": {
+          "px": 41780,
+          "w_px": 254,
+          "h_px": 196,
+          "occ_pct": 54.4,
+          "vis_ratio": 0.85,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            33,
+            44,
+            286,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 610,
+        "front_wall_span_mm": 522.3,
+        "near_posts_ok": false,
+        "far_posts_ok": true,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 15,
+          "post_270_R": 15,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 399,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": false,
+      "reasons_nom": [
+        "far_720_top_clipped",
+        "far_small(22x5)"
+      ],
+      "pass_tol_minus2": false,
+      "reasons_tol_minus2": [
+        "far_720_top_clipped"
+      ],
+      "pass_tol_plus2": false,
+      "reasons_tol_plus2": [
+        "far_720_top_clipped",
+        "far_small(0x0)"
+      ],
+      "pass_all_tol": false,
+      "fov_rays": {
+        "ang_top_deg": 6.71,
+        "ang_bot_deg": 49.29,
+        "x_floor_near_mm": 117.4,
+        "x_floor_center_mm": 209.3,
+        "x_floor_far_mm": 804.8,
+        "keepout_at_x_mm": {
+          "50": {
+            "z_fov_bottom_mm": 78.4,
+            "z_fov_top_mm": 88.8
+          },
+          "75": {
+            "z_fov_bottom_mm": 49.3,
+            "z_fov_top_mm": 85.9
+          },
+          "100": {
+            "z_fov_bottom_mm": 20.3,
+            "z_fov_top_mm": 82.9
+          },
+          "120": {
+            "z_fov_bottom_mm": -3.0,
+            "z_fov_top_mm": 80.6
+          },
+          "150": {
+            "z_fov_bottom_mm": -37.8,
+            "z_fov_top_mm": 77.1
+          }
+        }
+      },
+      "score": 0.0
+    }
+  ],
+  "recessed_x32_sensitivity": [
+    {
+      "x_cam_mm": 32.0,
+      "z_cam_mm": 70.0,
+      "pitch_deg": 18.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 856,
+        "w_px": 32,
+        "h_px": 33,
+        "occ_pct": 1.11,
+        "vis_ratio": 1.0,
+        "top_clipped": false,
+        "bottom_clipped": false,
+        "bbox": [
+          144,
+          20,
+          175,
+          52
+        ]
+      },
+      "d_min_wall_both_mm": 183.8,
+      "wall_edge_px_a": 500,
+      "wall_edge_len_mm_a": 5954.6,
+      "scene_b": {
+        "b_190": {
+          "px": 14812,
+          "w_px": 138,
+          "h_px": 138,
+          "occ_pct": 19.29,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            91,
+            20,
+            228,
+            157
+          ]
+        },
+        "b_150": {
+          "px": 26216,
+          "w_px": 182,
+          "h_px": 183,
+          "occ_pct": 34.14,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            69,
+            20,
+            250,
+            202
+          ]
+        },
+        "b_115": {
+          "px": 48078,
+          "w_px": 260,
+          "h_px": 220,
+          "occ_pct": 62.6,
+          "vis_ratio": 0.907,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            30,
+            20,
+            289,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 610,
+        "front_wall_span_mm": 851.7,
+        "near_posts_ok": false,
+        "far_posts_ok": false,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 0,
+          "post_270_R": 0,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 508,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": false,
+      "reasons_nom": [
+        "tjunc_front_or_posts_clipped"
+      ]
+    },
+    {
+      "x_cam_mm": 32.0,
+      "z_cam_mm": 70.0,
+      "pitch_deg": 20.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 880,
+        "w_px": 32,
+        "h_px": 34,
+        "occ_pct": 1.15,
+        "vis_ratio": 1.0,
+        "top_clipped": false,
+        "bottom_clipped": false,
+        "bbox": [
+          144,
+          8,
+          175,
+          41
+        ]
+      },
+      "d_min_wall_both_mm": 180.2,
+      "wall_edge_px_a": 503,
+      "wall_edge_len_mm_a": 6083.4,
+      "scene_b": {
+        "b_190": {
+          "px": 15028,
+          "w_px": 138,
+          "h_px": 139,
+          "occ_pct": 19.57,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            91,
+            8,
+            228,
+            146
+          ]
+        },
+        "b_150": {
+          "px": 26328,
+          "w_px": 182,
+          "h_px": 183,
+          "occ_pct": 34.28,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            69,
+            8,
+            250,
+            190
+          ]
+        },
+        "b_115": {
+          "px": 50044,
+          "w_px": 260,
+          "h_px": 232,
+          "occ_pct": 65.16,
+          "vis_ratio": 0.944,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            30,
+            8,
+            289,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 350,
+        "front_wall_span_mm": 831.1,
+        "near_posts_ok": false,
+        "far_posts_ok": false,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 0,
+          "post_270_R": 0,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 513,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": false,
+      "reasons_nom": [
+        "tjunc_front_or_posts_clipped"
+      ]
+    },
+    {
+      "x_cam_mm": 32.0,
+      "z_cam_mm": 70.0,
+      "pitch_deg": 22.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 844,
+        "w_px": 34,
+        "h_px": 30,
+        "occ_pct": 1.1,
+        "vis_ratio": 1.0,
+        "top_clipped": true,
+        "bottom_clipped": false,
+        "bbox": [
+          143,
+          0,
+          176,
+          29
+        ]
+      },
+      "d_min_wall_both_mm": 180.4,
+      "wall_edge_px_a": 502,
+      "wall_edge_len_mm_a": 5973.2,
+      "scene_b": {
+        "b_190": {
+          "px": 15116,
+          "w_px": 138,
+          "h_px": 136,
+          "occ_pct": 19.68,
+          "vis_ratio": 1.0,
+          "top_clipped": true,
+          "bottom_clipped": false,
+          "bbox": [
+            91,
+            0,
+            228,
+            135
+          ]
+        },
+        "b_150": {
+          "px": 26412,
+          "w_px": 184,
+          "h_px": 180,
+          "occ_pct": 34.39,
+          "vis_ratio": 1.0,
+          "top_clipped": true,
+          "bottom_clipped": false,
+          "bbox": [
+            68,
+            0,
+            251,
+            179
+          ]
+        },
+        "b_115": {
+          "px": 51502,
+          "w_px": 260,
+          "h_px": 240,
+          "occ_pct": 67.06,
+          "vis_ratio": 0.972,
+          "top_clipped": true,
+          "bottom_clipped": true,
+          "bbox": [
+            30,
+            0,
+            289,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 608,
+        "front_wall_span_mm": 832.5,
+        "near_posts_ok": false,
+        "far_posts_ok": true,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 16,
+          "post_270_R": 16,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 505,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": false,
+      "reasons_nom": [
+        "far_720_top_clipped"
+      ]
+    },
+    {
+      "x_cam_mm": 32.0,
+      "z_cam_mm": 80.0,
+      "pitch_deg": 18.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 844,
+        "w_px": 32,
+        "h_px": 33,
+        "occ_pct": 1.1,
+        "vis_ratio": 1.0,
+        "top_clipped": false,
+        "bottom_clipped": false,
+        "bbox": [
+          144,
+          25,
+          175,
+          57
+        ]
+      },
+      "d_min_wall_both_mm": 264.0,
+      "wall_edge_px_a": 541,
+      "wall_edge_len_mm_a": 4504.1,
+      "scene_b": {
+        "b_190": {
+          "px": 14183,
+          "w_px": 134,
+          "h_px": 134,
+          "occ_pct": 18.47,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            93,
+            41,
+            226,
+            174
+          ]
+        },
+        "b_150": {
+          "px": 24878,
+          "w_px": 178,
+          "h_px": 178,
+          "occ_pct": 32.39,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            71,
+            48,
+            248,
+            225
+          ]
+        },
+        "b_115": {
+          "px": 38182,
+          "w_px": 250,
+          "h_px": 181,
+          "occ_pct": 49.72,
+          "vis_ratio": 0.804,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            35,
+            59,
+            284,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 320,
+        "front_wall_span_mm": 661.5,
+        "near_posts_ok": false,
+        "far_posts_ok": false,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 0,
+          "post_270_R": 0,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 512,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": false,
+      "reasons_nom": [
+        "d_min_both=264.0mm>220.0",
+        "tjunc_front_or_posts_clipped"
+      ]
+    },
+    {
+      "x_cam_mm": 32.0,
+      "z_cam_mm": 80.0,
+      "pitch_deg": 20.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 869,
+        "w_px": 32,
+        "h_px": 34,
+        "occ_pct": 1.13,
+        "vis_ratio": 1.0,
+        "top_clipped": false,
+        "bottom_clipped": false,
+        "bbox": [
+          144,
+          13,
+          175,
+          46
+        ]
+      },
+      "d_min_wall_both_mm": 181.1,
+      "wall_edge_px_a": 512,
+      "wall_edge_len_mm_a": 4462.7,
+      "scene_b": {
+        "b_190": {
+          "px": 14261,
+          "w_px": 134,
+          "h_px": 135,
+          "occ_pct": 18.57,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            93,
+            29,
+            226,
+            163
+          ]
+        },
+        "b_150": {
+          "px": 24784,
+          "w_px": 178,
+          "h_px": 178,
+          "occ_pct": 32.27,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            71,
+            36,
+            248,
+            213
+          ]
+        },
+        "b_115": {
+          "px": 40408,
+          "w_px": 248,
+          "h_px": 193,
+          "occ_pct": 52.61,
+          "vis_ratio": 0.851,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            36,
+            47,
+            283,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 352,
+        "front_wall_span_mm": 652.9,
+        "near_posts_ok": false,
+        "far_posts_ok": false,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 0,
+          "post_270_R": 0,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 518,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": false,
+      "reasons_nom": [
+        "tjunc_front_or_posts_clipped"
+      ]
+    },
+    {
+      "x_cam_mm": 32.0,
+      "z_cam_mm": 80.0,
+      "pitch_deg": 22.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 888,
+        "w_px": 32,
+        "h_px": 34,
+        "occ_pct": 1.16,
+        "vis_ratio": 1.0,
+        "top_clipped": false,
+        "bottom_clipped": false,
+        "bbox": [
+          144,
+          1,
+          175,
+          34
+        ]
+      },
+      "d_min_wall_both_mm": 175.6,
+      "wall_edge_px_a": 539,
+      "wall_edge_len_mm_a": 4453.2,
+      "scene_b": {
+        "b_190": {
+          "px": 14412,
+          "w_px": 136,
+          "h_px": 135,
+          "occ_pct": 18.77,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            92,
+            18,
+            227,
+            152
+          ]
+        },
+        "b_150": {
+          "px": 24788,
+          "w_px": 178,
+          "h_px": 177,
+          "occ_pct": 32.28,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            71,
+            25,
+            248,
+            201
+          ]
+        },
+        "b_115": {
+          "px": 42500,
+          "w_px": 248,
+          "h_px": 204,
+          "occ_pct": 55.34,
+          "vis_ratio": 0.895,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            36,
+            36,
+            283,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 608,
+        "front_wall_span_mm": 641.2,
+        "near_posts_ok": false,
+        "far_posts_ok": true,
+        "post_edge_px": {
+          "post_090_L": 2,
+          "post_090_R": 0,
+          "post_270_L": 15,
+          "post_270_R": 15,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 526,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": true,
+      "reasons_nom": []
+    },
+    {
+      "x_cam_mm": 32.0,
+      "z_cam_mm": 90.0,
+      "pitch_deg": 18.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 834,
+        "w_px": 32,
+        "h_px": 33,
+        "occ_pct": 1.09,
+        "vis_ratio": 1.0,
+        "top_clipped": false,
+        "bottom_clipped": false,
+        "bbox": [
+          144,
+          30,
+          175,
+          62
+        ]
+      },
+      "d_min_wall_both_mm": 174.4,
+      "wall_edge_px_a": 543,
+      "wall_edge_len_mm_a": 3865.2,
+      "scene_b": {
+        "b_190": {
+          "px": 13644,
+          "w_px": 132,
+          "h_px": 132,
+          "occ_pct": 17.77,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            94,
+            61,
+            225,
+            192
+          ]
+        },
+        "b_150": {
+          "px": 23362,
+          "w_px": 174,
+          "h_px": 167,
+          "occ_pct": 30.42,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            73,
+            73,
+            246,
+            239
+          ]
+        },
+        "b_115": {
+          "px": 28966,
+          "w_px": 242,
+          "h_px": 147,
+          "occ_pct": 37.72,
+          "vis_ratio": 0.69,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            39,
+            93,
+            280,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 610,
+        "front_wall_span_mm": 563.6,
+        "near_posts_ok": false,
+        "far_posts_ok": true,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 15,
+          "post_270_R": 15,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 504,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": true,
+      "reasons_nom": []
+    },
+    {
+      "x_cam_mm": 32.0,
+      "z_cam_mm": 90.0,
+      "pitch_deg": 20.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 856,
+        "w_px": 32,
+        "h_px": 33,
+        "occ_pct": 1.11,
+        "vis_ratio": 1.0,
+        "top_clipped": false,
+        "bottom_clipped": false,
+        "bbox": [
+          144,
+          18,
+          175,
+          50
+        ]
+      },
+      "d_min_wall_both_mm": 174.0,
+      "wall_edge_px_a": 570,
+      "wall_edge_len_mm_a": 3816.4,
+      "scene_b": {
+        "b_190": {
+          "px": 13624,
+          "w_px": 132,
+          "h_px": 131,
+          "occ_pct": 17.74,
+          "vis_ratio": 0.999,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            94,
+            50,
+            225,
+            180
+          ]
+        },
+        "b_150": {
+          "px": 23484,
+          "w_px": 172,
+          "h_px": 174,
+          "occ_pct": 30.58,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            74,
+            62,
+            245,
+            235
+          ]
+        },
+        "b_115": {
+          "px": 31290,
+          "w_px": 238,
+          "h_px": 158,
+          "occ_pct": 40.74,
+          "vis_ratio": 0.745,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            41,
+            82,
+            278,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 610,
+        "front_wall_span_mm": 559.6,
+        "near_posts_ok": false,
+        "far_posts_ok": false,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 0,
+          "post_270_R": 0,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 516,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": false,
+      "reasons_nom": [
+        "tjunc_front_or_posts_clipped"
+      ]
+    },
+    {
+      "x_cam_mm": 32.0,
+      "z_cam_mm": 90.0,
+      "pitch_deg": 22.0,
+      "chassis_occl_pct": 0.0,
+      "scene_a_far": {
+        "px": 881,
+        "w_px": 32,
+        "h_px": 34,
+        "occ_pct": 1.15,
+        "vis_ratio": 1.0,
+        "top_clipped": false,
+        "bottom_clipped": false,
+        "bbox": [
+          144,
+          6,
+          175,
+          39
+        ]
+      },
+      "d_min_wall_both_mm": 173.8,
+      "wall_edge_px_a": 548,
+      "wall_edge_len_mm_a": 3830.3,
+      "scene_b": {
+        "b_190": {
+          "px": 13682,
+          "w_px": 132,
+          "h_px": 132,
+          "occ_pct": 17.82,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            94,
+            38,
+            225,
+            169
+          ]
+        },
+        "b_150": {
+          "px": 23304,
+          "w_px": 172,
+          "h_px": 173,
+          "occ_pct": 30.34,
+          "vis_ratio": 1.0,
+          "top_clipped": false,
+          "bottom_clipped": false,
+          "bbox": [
+            74,
+            51,
+            245,
+            223
+          ]
+        },
+        "b_115": {
+          "px": 33526,
+          "w_px": 236,
+          "h_px": 169,
+          "occ_pct": 43.65,
+          "vis_ratio": 0.798,
+          "top_clipped": false,
+          "bottom_clipped": true,
+          "bbox": [
+            42,
+            71,
+            277,
+            239
+          ]
+        }
+      },
+      "scene_c_t": {
+        "front_wall_edge_px": 350,
+        "front_wall_span_mm": 553.6,
+        "near_posts_ok": false,
+        "far_posts_ok": false,
+        "post_edge_px": {
+          "post_090_L": 0,
+          "post_090_R": 0,
+          "post_270_L": 0,
+          "post_270_R": 0,
+          "post_270_LL": 0,
+          "post_270_RR": 0
+        }
+      },
+      "scene_d_perturb": {
+        "worst_wall_edge_px": 522,
+        "both_walls_all_ok": true
+      },
+      "pass_nom": false,
+      "reasons_nom": [
+        "tjunc_front_or_posts_clipped"
+      ]
+    }
+  ]
+}

@@ -4406,79 +4406,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 96.52 149.86 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "59d88b02-c57b-4970-b5f7-f76015525a34")
-		(property "Reference" "H4"
-			(at 96.52 155.50 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "M2.5"
-			(at 96.52 157.70 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_2.5mm"
-			(at 96.52 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole without connection"
-			(at 96.52 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "camera-board"
-				(path "/a8b7f614-f8cd-4ded-abe7-f37b01ead461"
-					(reference "H4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Power_Protection:USBLC6-2SC6")
 		(at 78.74 106.68 0)
 		(unit 1)
@@ -5141,7 +5068,7 @@
 				)
 			)
 		)
-		(property "Notes" "Hand-solder 2.54mm 1x7P socket for XIAO ESP32S3 Sense (5V/GND/3V3/D10..D7)"
+		(property "Notes" "Hand-solder 2.54mm 1x7P short/low-profile pin socket (H=3.5-5.0mm) for XIAO ESP32S3 Sense (5V/GND/3V3/D10..D7)"
 			(at 182.88 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5152,7 +5079,7 @@
 				)
 			)
 		)
-		(property "MPN" "PinSocket_1x07_P2.54mm"
+		(property "MPN" "PinSocket_1x07_P2.54mm_Short"
 			(at 186.00 72.70 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5256,7 +5183,7 @@
 				)
 			)
 		)
-		(property "Notes" "Hand-solder 2.54mm 1x7P socket for XIAO ESP32S3 Sense (D0..D6)"
+		(property "Notes" "Hand-solder 2.54mm 1x7P short/low-profile pin socket (H=3.5-5.0mm) for XIAO ESP32S3 Sense (D0..D6)"
 			(at 157.48 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5267,7 +5194,7 @@
 				)
 			)
 		)
-		(property "MPN" "PinSocket_1x07_P2.54mm"
+		(property "MPN" "PinSocket_1x07_P2.54mm_Short"
 			(at 154.00 72.70 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5760,79 +5687,6 @@
 			(project "camera-board"
 				(path "/a8b7f614-f8cd-4ded-abe7-f37b01ead461"
 					(reference "D1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 81.28 149.86 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c3610b86-a979-4141-b3be-3bec853297f5")
-		(property "Reference" "H3"
-			(at 81.28 155.50 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "M2.5"
-			(at 81.28 157.70 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_2.5mm"
-			(at 81.28 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 81.28 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole without connection"
-			(at 81.28 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "camera-board"
-				(path "/a8b7f614-f8cd-4ded-abe7-f37b01ead461"
-					(reference "H3")
 					(unit 1)
 				)
 			)
