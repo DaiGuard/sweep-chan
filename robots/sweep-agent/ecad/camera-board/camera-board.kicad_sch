@@ -3631,9 +3631,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "16ebafa7-5fd0-4b0d-9f63-4be8828e00f9")
 		(property "Reference" "TP2"
@@ -3876,7 +3876,7 @@
 				)
 			)
 		)
-		(property "Value" "33R"
+		(property "Value" "33R 1%"
 			(at 101.60 112.00 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3909,6 +3909,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 101.6 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23140"
+			(at 101.6 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF330JT5E"
+			(at 101.6 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 101.6 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -4017,9 +4050,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "2e613398-fc9e-4e6d-ad5f-c891dd5a4ccd")
 		(property "Reference" "TP4"
@@ -4108,7 +4141,7 @@
 				)
 			)
 		)
-		(property "Value" "33R"
+		(property "Value" "33R 1%"
 			(at 101.60 122.40 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4141,6 +4174,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 101.6 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23140"
+			(at 101.6 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF330JT5E"
+			(at 101.6 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 101.6 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -4265,7 +4331,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1k 1%"
 			(at 250.00 99.70 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4299,6 +4365,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 246.38 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 246.38 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1001T5E"
+			(at 246.38 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 246.38 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -4346,7 +4445,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Yellow_STAT"
+		(property "Value" "NCD0603Y2"
 			(at 250.00 115.20 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4380,6 +4479,50 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
+			(at 246.38 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C89811"
+			(at 246.38 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "NCD0603Y2"
+			(at 246.38 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
+			(at 246.38 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Notes" "Yellow_STAT indicator"
 			(at 246.38 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -4556,7 +4699,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Green_PWR"
+		(property "Value" "KT-0603G"
 			(at 232.20 115.20 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4590,6 +4733,50 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
+			(at 228.6 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C12624"
+			(at 228.6 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "KT-0603G"
+			(at 228.6 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Hubei KENTO Elec"
+			(at 228.6 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Notes" "Green_PWR indicator"
 			(at 228.6 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -4698,9 +4885,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "761c6048-9df8-44b4-b347-004a99b8c376")
 		(property "Reference" "TP5"
@@ -4869,7 +5056,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10uF 16V"
+		(property "Value" "10uF 25V"
 			(at 92.50 91.70 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4913,6 +5100,39 @@
 				)
 			)
 		)
+		(property "LCSC" "C96446"
+			(at 96.52 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A106MA8NRNC"
+			(at 96.52 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 96.52 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8818db65-c195-4117-bb54-2979d04d4ee7")
 		)
@@ -4934,9 +5154,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "7c21e22b-af6f-45fd-bc5f-84196f8d3fd6")
 		(property "Reference" "TP3"
@@ -5012,8 +5232,8 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "82980b2f-ffd0-4537-958c-71f96c41c5bf")
 		(property "Reference" "J3"
 			(at 186.00 68.50 0)
@@ -5089,6 +5309,17 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Generic / Akizuki / Samtec"
+			(at 182.88 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d4561ac2-d61c-4ed1-9c32-c7f2fdb02374")
 		)
@@ -5127,8 +5358,8 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "8a3a94c7-9b83-4be3-9b46-9daf7cbeb1c4")
 		(property "Reference" "J2"
 			(at 154.00 68.50 0)
@@ -5204,6 +5435,17 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Generic / Akizuki / Samtec"
+			(at 157.48 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b264518e-b375-4b9a-a379-384723430a57")
 		)
@@ -5240,9 +5482,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "8ac106d1-00b2-44cd-b164-48aa47fec9e8")
 		(property "Reference" "H1"
@@ -5329,7 +5571,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1k 1%"
 			(at 232.20 99.70 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5373,6 +5615,39 @@
 				)
 			)
 		)
+		(property "LCSC" "C21190"
+			(at 228.6 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1001T5E"
+			(at 228.6 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 228.6 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2b2c7215-511a-49d4-99ef-392baf68e9be")
 		)
@@ -5394,9 +5669,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "960f871a-c5f0-4148-8199-e0900a6c90d0")
 		(property "Reference" "H2"
@@ -5469,8 +5744,8 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "96684b3e-840e-499d-914e-28378b044731")
 		(property "Reference" "J1"
 			(at 43.00 81.50 0)
@@ -5527,17 +5802,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C157924"
-			(at 50.8 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "S4B-ZR(LF)(SN)"
 			(at 43.00 85.70 0)
 			(show_name no)
@@ -5550,6 +5814,17 @@
 			)
 		)
 		(property "Manufacturer" "JST"
+			(at 50.8 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Notes" "Hand-solder horizontal THT; DigiKey / Marutsu"
 			(at 50.8 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -5714,7 +5989,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF 25V"
+		(property "Value" "100nF 50V"
 			(at 110.50 84.20 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5748,6 +6023,39 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 106.68 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 106.68 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 106.68 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
 			(at 106.68 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -5949,7 +6257,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF 25V"
+		(property "Value" "100nF 50V"
 			(at 214.50 107.20 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5983,6 +6291,39 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 210.82 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 210.82 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 210.82 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
 			(at 210.82 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -6245,9 +6586,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "ec5087fa-00f2-451f-ad8f-b2fab5c776a4")
 		(property "Reference" "TP1"

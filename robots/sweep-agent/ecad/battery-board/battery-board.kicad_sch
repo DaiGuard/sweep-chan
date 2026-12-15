@@ -3600,9 +3600,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "0657b5d9-b3d8-4015-8e19-7d4f5a397155")
 		(property "Reference" "H1"
@@ -3843,7 +3843,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "2.2k"
+		(property "Value" "2.2k 1%"
 			(at 217.20 84.70 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3887,6 +3887,39 @@
 				)
 			)
 		)
+		(property "LCSC" "C4190"
+			(at 220.98 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF2201T5E"
+			(at 220.98 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 220.98 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9b765cc4-7196-469f-97ca-65ffb2fd9fec")
 		)
@@ -3908,9 +3941,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "2e1104ab-3a94-4130-bd35-8a876893b2c2")
 		(property "Reference" "TP3"
@@ -4191,7 +4224,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Green"
+		(property "Value" "KT-0603G"
 			(at 217.20 102.50 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4235,6 +4268,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C12624"
+			(at 220.98 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "KT-0603G"
+			(at 220.98 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Hubei KENTO Elec"
+			(at 220.98 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Notes" "Green power indicator"
+			(at 220.98 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7fb2cced-d4e7-43d7-b08c-d3e6fe6c3626")
 		)
@@ -4258,8 +4335,8 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "4e763a5d-8fd3-4c31-906e-07e3ebaafc85")
 		(property "Reference" "J1"
 			(at 252.50 80.40 0)
@@ -4338,16 +4415,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C9900258301"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Notes" "Pin1=GND(-), Pin2=+BATT(+), Male 15A vertical output (XT30UPB-M)"
+		(property "Notes" "Hand-solder THT; Pin1=GND(-), Pin2=+BATT(+), Male 15A vertical output"
 			(at 246.38 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -4356,15 +4424,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "LCSC" "C2913282"
-			(at 246.38 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -4389,9 +4448,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "568b5332-2ab6-426e-bd8b-0acd65b0ebdd")
 		(property "Reference" "H4"
@@ -4462,9 +4521,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "5881b4d9-5747-43ae-b83f-b4b0aa0f4d62")
 		(property "Reference" "TP2"
@@ -4631,7 +4690,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "100k 1%"
 			(at 118.00 49.20 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4665,6 +4724,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 121.92 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
+			(at 121.92 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1003T5E"
+			(at 121.92 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 121.92 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4764,7 +4856,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Nidec Copal"
+		(property "Manufacturer" "SHOU HAN"
 			(at 172.72 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4775,7 +4867,7 @@
 				)
 			)
 		)
-		(property "Notes" "Hand-solder or SMD per CAD"
+		(property "Notes" "SMD right-angle SPDT power switch"
 			(at 172.72 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4822,9 +4914,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "8cb1dad2-f603-434c-8ad9-b12e23036cbc")
 		(property "Reference" "H3"
@@ -4895,9 +4987,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "999b7af8-9e52-475e-a221-6d6ce13dfc7b")
 		(property "Reference" "H2"
@@ -4969,7 +5061,8 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "c2e544c1-2541-430f-b5d2-b0e2c5d90af1")
 		(property "Reference" "BT1"
@@ -5026,6 +5119,28 @@
 				(hide yes)
 			)
 		)
+		(property "Manufacturer" "Keystone Electronics"
+			(at 50.8 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Notes" "Hand-solder B.Cu THT (tabs bent 90 deg); DigiKey 36-1098-ND / Mouser / Marutsu M1025-6195"
+			(at 50.8 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5f26afdf-0972-4300-aea0-148e7de1a29e")
 		)
@@ -5068,7 +5183,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 1%"
 			(at 152.40 42.70 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5101,6 +5216,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 152.4 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2906982"
+			(at 152.4 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "FRC0603F1002TS"
+			(at 152.4 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "FOJAN"
 			(at 152.4 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -5148,7 +5296,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "100k 1%"
 			(at 110.50 97.50 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5182,6 +5330,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 106.68 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
+			(at 106.68 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1003T5E"
+			(at 106.68 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 106.68 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -5290,9 +5471,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "cc4c9f35-63e5-4609-8abe-520864804626")
 		(property "Reference" "TP1"
@@ -5461,7 +5642,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100nF 25V"
+		(property "Value" "100nF 50V"
 			(at 204.00 107.20 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5516,7 +5697,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 205.74 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5527,7 +5708,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung"
+		(property "Manufacturer" "YAGEO"
 			(at 205.74 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -5574,7 +5755,7 @@
 				)
 			)
 		)
-		(property "Value" "5A"
+		(property "Value" "5A 32V"
 			(at 76.20 59.20 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6016,7 +6197,7 @@
 				(justify right)
 			)
 		)
-		(property "Manufacturer" "Jingdao"
+		(property "Manufacturer" "Shandong Jingdao Microelectronics"
 			(at 172.72 93.98 0)
 			(hide yes)
 			(show_name no)

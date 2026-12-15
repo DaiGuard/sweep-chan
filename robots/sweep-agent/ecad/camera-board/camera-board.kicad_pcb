@@ -78,7 +78,6 @@
 			(dielectric_constraints no)
 		)
 		(pad_to_mask_clearance 0)
-		(solder_mask_min_width 0.1)
 		(allow_soldermask_bridges_in_footprints no)
 		(tenting
 			(front yes)
@@ -173,7 +172,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Schottky diode"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -183,6 +182,39 @@
 				(font
 					(size 1.27 1.27)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C8678"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "24bf65cc-5f98-46a2-8c76-82e9b7955c5c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SS34"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f9c8d3a7-4a1a-43ec-9119-f9416ef1dfbc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "MDD"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ea1101e8-da7c-4315-ac85-5a2846d9a015")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -415,7 +447,7 @@
 				)
 			)
 		)
-		(property "Value" "Green_PWR"
+		(property "Value" "KT-0603G"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -438,7 +470,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Light emitting diode"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -458,6 +490,50 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C12624"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "89d34862-4d33-41f2-a063-1fdd96ea0dc4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "KT-0603G"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "42bfd67e-2867-4cc7-9e11-f5157fc08370")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Hubei KENTO Elec"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "b4125532-15db-4e23-bfc9-399ba74553c5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Notes" "Green_PWR indicator"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "5e00ae55-6712-427c-9161-51dafbb845d4")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -612,7 +688,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1k 1%"
 			(at 0 1.43 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -635,7 +711,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -655,6 +731,39 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "bd46732a-847d-4147-93d4-b34f882a89a5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1001T5E"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "375cd712-d8f9-4321-9c8a-eb336deaf557")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "bd22c825-88b3-4fd8-a5cd-6a4ac39d6cf6")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -759,7 +868,7 @@
 				)
 			)
 		)
-		(property "Value" "33R"
+		(property "Value" "33R 1%"
 			(at 0 1.43 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -782,7 +891,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -802,6 +911,39 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C23140"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "b3fbb2bb-4f0e-4651-ae91-b3bd86ce9923")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF330JT5E"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "633a439a-45c9-43a5-a3fe-726272fa5736")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2e9cebfd-86a1-42e5-864f-da4902b371ab")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -930,7 +1072,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Mounting Hole without connection"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1015,7 +1157,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF 25V"
+		(property "Value" "100nF 50V"
 			(at 0 1.43 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -1038,7 +1180,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -1058,6 +1200,39 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "8ef4719d-ef97-42ed-81d3-c483959ea7cc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d1d20056-602a-4042-8d11-27e07b6ed4c2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "fe68a75c-454e-4825-aa1b-e9a5bd4f15b6")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -1185,7 +1360,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1208,7 +1383,40 @@
 				)
 			)
 		)
-		(attr through_hole)
+		(property "MPN" "PinSocket_1x07_P2.54mm_Short"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "075b45f8-f04d-4a90-9e3c-bc2362497964")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Generic / Akizuki / Samtec"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2a36fc54-426f-4281-bb87-9dee755aae6d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Notes" "Hand-solder 2.54mm 1x7P short/low-profile pin socket (H=3.5-5.0mm) for XIAO ESP32S3 Sense (5V/GND/3V3/D10..D7)"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "5e1d0ba4-a7f9-4ef1-9c51-20ed3f84d2c8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr through_hole exclude_from_pos_files dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.33 1.27)
@@ -1461,7 +1669,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF 16V"
+		(property "Value" "10uF 25V"
 			(at 0 1.43 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -1484,7 +1692,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -1504,6 +1712,39 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C96446"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "a1075eff-1274-4a74-aec8-29a0a2487758")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A106MA8NRNC"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "13dca9f7-f9d7-4d72-9b57-18f87c2994f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f17f1336-401b-478b-a841-4584ae0fcdcc")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -1609,7 +1850,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1k 1%"
 			(at 0 1.43 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -1632,7 +1873,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -1652,6 +1893,39 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "035abbbb-601c-4102-9a18-d526bd461b5c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1001T5E"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "b8b532ec-c357-4beb-a2e2-933f48e8dd6b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "63742422-5bbd-4827-aadb-bdffdfe58480")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -1756,7 +2030,7 @@
 				)
 			)
 		)
-		(property "Value" "33R"
+		(property "Value" "33R 1%"
 			(at 0 1.43 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -1779,7 +2053,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -1799,6 +2073,39 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C23140"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "064df9c8-1b7b-403d-9ce9-070d0838b25f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF330JT5E"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "55a49240-f0ff-41fd-8e9f-bfd0eb3250e8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "84938cab-861b-41a8-b6ef-366cada80f7e")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -1927,7 +2234,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Mounting Hole without connection"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2023,7 +2330,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2034,7 +2341,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2054,6 +2361,39 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2687116"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "6b3a4629-1f87-480a-93e8-5aa8ad173273")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "USBLC6-2SC6"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "18d41792-a582-4f19-9a21-bb334e34faba")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UMW"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f36cf9b8-c476-4c80-bc0c-dcabd99577aa")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -2352,7 +2692,7 @@
 				)
 			)
 		)
-		(property "Value" "Yellow_STAT"
+		(property "Value" "NCD0603Y2"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2375,7 +2715,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Light emitting diode"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2395,6 +2735,50 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C89811"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "02661376-5494-43f9-9f5a-a9160c2e03d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "NCD0603Y2"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "34641f9c-da84-4526-82a5-4301fa49e207")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f749d54d-9477-4acf-b848-f10329d30a6f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Notes" "Yellow_STAT indicator"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "689bf626-3a23-45ff-9d61-b6a13e13b58e")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -2560,7 +2944,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eZH.pdf"
+		(property "Datasheet" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2573,7 +2957,7 @@
 				)
 			)
 		)
-		(property "Description" "JST ZH S4B-ZR(LF)(SN) 4-pin 1.50mm pitch side-entry THT header"
+		(property "Description" "Generic connectable mounting pin connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2586,7 +2970,40 @@
 				)
 			)
 		)
-		(attr through_hole)
+		(property "MPN" "S4B-ZR(LF)(SN)"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "dcb3b0df-28af-4111-ae58-28702892252f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "5a907738-71ff-4217-a2d2-ba10cb9fd1da")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Notes" "Hand-solder horizontal THT; DigiKey / Marutsu"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "99adc62c-5412-4a0b-b429-a173da327709")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr through_hole exclude_from_pos_files dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.9 -1.6)
@@ -2819,7 +3236,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF 25V"
+		(property "Value" "100nF 50V"
 			(at 0 1.43 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -2842,7 +3259,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -2862,6 +3279,39 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "bfbfb80b-e52a-461e-b9e6-3ff373c17998")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "54dfb39f-517d-4933-960f-4ce9e1565930")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2a255527-93fc-4141-888e-fef5a9e5774f")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -2989,7 +3439,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3012,7 +3462,40 @@
 				)
 			)
 		)
-		(attr through_hole)
+		(property "MPN" "PinSocket_1x07_P2.54mm_Short"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "388f5b52-6047-43d3-852b-28d62a5a4c81")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Generic / Akizuki / Samtec"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d2839f3e-b827-4f69-9809-7cc385069f7c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Notes" "Hand-solder 2.54mm 1x7P short/low-profile pin socket (H=3.5-5.0mm) for XIAO ESP32S3 Sense (D0..D6)"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c75ca369-580d-4228-a348-fcefa64f02d7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr through_hole exclude_from_pos_files dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.33 1.27)
@@ -3292,7 +3775,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -3396,7 +3879,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -3500,7 +3983,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -3604,7 +4087,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -3708,7 +4191,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -3876,86 +4359,6 @@
 		)
 	)
 	(segment
-		(start 107.62 94.78)
-		(end 105.2 94.78)
-		(width 0.4)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "102546f4-c381-40bb-8255-4794291aff0b")
-	)
-	(segment
-		(start 105.2 94.75)
-		(end 105.2 103.6625)
-		(width 0.35)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "2bc0fb0d-cde5-4370-af8d-2d93b8696421")
-	)
-	(segment
-		(start 105.2 94.78)
-		(end 105.2 94.75)
-		(width 0.4)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "5636116c-98ea-422c-bd45-2d18235c88d1")
-	)
-	(segment
-		(start 105.2 94.75)
-		(end 103.6 94.75)
-		(width 0.4)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "6044ec6b-47c4-4e0b-8ca2-90abd8282c74")
-	)
-	(segment
-		(start 101.5 103.6625)
-		(end 101.5 105.2625)
-		(width 0.35)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "67e16387-3624-4cad-b260-44ba1248b0e5")
-	)
-	(segment
-		(start 105.2 103.6625)
-		(end 101.5 103.6625)
-		(width 0.35)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "94789b4f-fe90-4e06-b9a1-472ecf186d12")
-	)
-	(segment
-		(start 103.6 94.75)
-		(end 101 94.75)
-		(width 0.35)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "e41a4976-0bfc-4252-bba5-33882e3c7ff0")
-	)
-	(segment
-		(start 103.6 94.75)
-		(end 103.6 95.225)
-		(width 0.4)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "e7fff59e-ee03-480c-8dc7-617992898d54")
-	)
-	(segment
-		(start 101 94.75)
-		(end 101 95.175)
-		(width 0.35)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "f0f306e2-3c06-4b56-bfdd-5a28b28a6435")
-	)
-	(segment
-		(start 107.62 94.78)
-		(end 103.5 94.8)
-		(width 0.4)
-		(layer "B.Cu")
-		(net "+3V3")
-		(uuid "072a49e8-7f7e-4773-814d-53ec5eeaa8d0")
-	)
-	(segment
 		(start 103.2 92.025)
 		(end 103.2 91.325)
 		(width 0.5)
@@ -4012,124 +4415,52 @@
 		(uuid "99fcf89e-60a6-414b-aaff-b6aaf77cae8d")
 	)
 	(segment
-		(start 92.38 97.32)
-		(end 95.8 97.32)
-		(width 0.25)
+		(start 95.9 89.2)
+		(end 98.2 89.2)
+		(width 0.6)
 		(layer "F.Cu")
-		(net "/CAM_STAT_LED")
-		(uuid "cb648aaf-e4a0-4516-a460-4be63da74f24")
-	)
-	(segment
-		(start 95.8 97.32)
-		(end 95.8 95.175)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "/CAM_STAT_LED")
-		(uuid "e6c93121-d740-4073-b498-7e4df6ecfe5c")
-	)
-	(segment
-		(start 95.8 95.175)
-		(end 97.4 95.175)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "/CAM_STAT_LED")
-		(uuid "f066fd8c-54ce-486e-8fb8-226374a75c2e")
-	)
-	(segment
-		(start 94.5 103.6)
-		(end 94.5 102.4)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "/XIAO_RX")
-		(uuid "21169c09-b896-4364-a902-004f2126ab8c")
-	)
-	(segment
-		(start 95.975 103.6)
-		(end 94.5 103.6)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "/XIAO_RX")
-		(uuid "82b65ee8-9dc5-46e1-b9f3-71977cb55308")
-	)
-	(segment
-		(start 94.5 102.4)
-		(end 92.38 102.4)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "/XIAO_RX")
-		(uuid "9e7592cb-1581-4b9e-9172-27c25c8909ce")
-	)
-	(segment
-		(start 95.5 102.4)
-		(end 95.5 104.4)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "/XIAO_RX")
-		(uuid "7e0ffe98-2216-477c-ad2f-7084967a9390")
-	)
-	(segment
-		(start 92.38 102.4)
-		(end 95.5 102.4)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "/XIAO_RX")
-		(uuid "a28ebdd5-5d5d-4eab-9ceb-09248f74bcb1")
-	)
-	(segment
-		(start 95.975 106.4)
-		(end 95.175 106.4)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "/XIAO_TX")
-		(uuid "cd3c815a-e35d-46bc-83eb-b81f75e3f079")
+		(net "Net-(D1-A)")
+		(uuid "3c0ce5ca-77d5-4485-867f-fd50fec2c53f")
 	)
 	(via
-		(at 95.175 106.4)
+		(at 95.9 89.2)
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "/XIAO_TX")
-		(uuid "24f5e2d1-9446-4224-b57a-cbfb98e173de")
+		(net "Net-(D1-A)")
+		(uuid "6818605c-7d3a-482b-ae1d-856df66e4d5c")
 	)
 	(segment
-		(start 95.175 106.4)
-		(end 89.8 106.4)
-		(width 0.25)
+		(start 97.75 108.8)
+		(end 99.2 108.8)
+		(width 0.6)
 		(layer "B.Cu")
-		(net "/XIAO_TX")
-		(uuid "0d886c4e-e40e-4981-9f05-692528948759")
+		(net "Net-(D1-A)")
+		(uuid "396e7bc7-0700-428d-b7eb-d01db66eb84e")
 	)
 	(segment
-		(start 89.8 106.4)
-		(end 89.8 99.86)
-		(width 0.25)
+		(start 99.2 108.8)
+		(end 99.2 89.2)
+		(width 0.6)
 		(layer "B.Cu")
-		(net "/XIAO_TX")
-		(uuid "401e9ac2-a5db-472c-b7f9-e8de0d936429")
+		(net "Net-(D1-A)")
+		(uuid "b9def949-30db-4017-a04e-25f23c5f0a1c")
 	)
 	(segment
-		(start 95.5 99.86)
-		(end 95.5 96.8)
-		(width 0.25)
+		(start 97.75 111.4)
+		(end 97.75 108.8)
+		(width 0.6)
 		(layer "B.Cu")
-		(net "/XIAO_TX")
-		(uuid "a36e2025-fa50-442f-8d1c-000a40825e43")
+		(net "Net-(D1-A)")
+		(uuid "c1c6ec07-3a33-41f3-bef6-cf02b3c4c9fc")
 	)
 	(segment
-		(start 92.38 99.86)
-		(end 95.5 99.86)
-		(width 0.25)
+		(start 99.2 89.2)
+		(end 95.9 89.2)
+		(width 0.6)
 		(layer "B.Cu")
-		(net "/XIAO_TX")
-		(uuid "cc8f8629-2fd9-4043-8a63-74bfb64d3fad")
-	)
-	(segment
-		(start 89.8 99.86)
-		(end 92.38 99.86)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "/XIAO_TX")
-		(uuid "e38b3431-3adc-4b63-8a1d-8be333c6c062")
+		(net "Net-(D1-A)")
+		(uuid "d3262a57-1c60-4b59-ae03-46f77c5d32e1")
 	)
 	(segment
 		(start 97.4 100.5875)
@@ -4212,54 +4543,6 @@
 		(uuid "e5df7ecb-76ad-4622-a432-d45bed5aedf6")
 	)
 	(segment
-		(start 95.9 89.2)
-		(end 98.2 89.2)
-		(width 0.6)
-		(layer "F.Cu")
-		(net "Net-(D1-A)")
-		(uuid "3c0ce5ca-77d5-4485-867f-fd50fec2c53f")
-	)
-	(via
-		(at 95.9 89.2)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "Net-(D1-A)")
-		(uuid "6818605c-7d3a-482b-ae1d-856df66e4d5c")
-	)
-	(segment
-		(start 97.75 108.8)
-		(end 99.2 108.8)
-		(width 0.6)
-		(layer "B.Cu")
-		(net "Net-(D1-A)")
-		(uuid "396e7bc7-0700-428d-b7eb-d01db66eb84e")
-	)
-	(segment
-		(start 99.2 108.8)
-		(end 99.2 89.2)
-		(width 0.6)
-		(layer "B.Cu")
-		(net "Net-(D1-A)")
-		(uuid "b9def949-30db-4017-a04e-25f23c5f0a1c")
-	)
-	(segment
-		(start 97.75 111.4)
-		(end 97.75 108.8)
-		(width 0.6)
-		(layer "B.Cu")
-		(net "Net-(D1-A)")
-		(uuid "c1c6ec07-3a33-41f3-bef6-cf02b3c4c9fc")
-	)
-	(segment
-		(start 99.2 89.2)
-		(end 95.9 89.2)
-		(width 0.6)
-		(layer "B.Cu")
-		(net "Net-(D1-A)")
-		(uuid "d3262a57-1c60-4b59-ae03-46f77c5d32e1")
-	)
-	(segment
 		(start 101 96.825)
 		(end 101 99.0125)
 		(width 0.25)
@@ -4268,76 +4551,36 @@
 		(uuid "3f29b586-0170-442d-b8ab-d87be33c990a")
 	)
 	(segment
+		(start 92.38 97.32)
+		(end 95.8 97.32)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/CAM_STAT_LED")
+		(uuid "cb648aaf-e4a0-4516-a460-4be63da74f24")
+	)
+	(segment
+		(start 95.8 97.32)
+		(end 95.8 95.175)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/CAM_STAT_LED")
+		(uuid "e6c93121-d740-4073-b498-7e4df6ecfe5c")
+	)
+	(segment
+		(start 95.8 95.175)
+		(end 97.4 95.175)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/CAM_STAT_LED")
+		(uuid "f066fd8c-54ce-486e-8fb8-226374a75c2e")
+	)
+	(segment
 		(start 97.4 96.825)
 		(end 97.4 99.0125)
 		(width 0.25)
 		(layer "F.Cu")
 		(net "Net-(D3-A)")
 		(uuid "bb9fa8c6-e8b1-43e5-940f-26eb8825eb1b")
-	)
-	(segment
-		(start 100.75 109.337499)
-		(end 100.55 109.337499)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Net-(J1-Pin_3)")
-		(uuid "35b75011-0428-4968-bfa9-75aca9b9e81e")
-	)
-	(segment
-		(start 100.75 111.4)
-		(end 100.75 109.337499)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Net-(J1-Pin_3)")
-		(uuid "60fa8c29-6cc0-4669-9d70-31294f91bc53")
-	)
-	(segment
-		(start 100.55 109.337499)
-		(end 100.55 107.5375)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Net-(J1-Pin_3)")
-		(uuid "732ffd70-7f05-4cf9-9699-a9f9384e4ca9")
-	)
-	(segment
-		(start 102.45 108.7375)
-		(end 102.45 107.5375)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Net-(J1-Pin_4)")
-		(uuid "0f1b324b-dd00-4b25-914c-4c1e7ef8ed51")
-	)
-	(segment
-		(start 102.25 111.4)
-		(end 102.25 108.7375)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Net-(J1-Pin_4)")
-		(uuid "54bd5864-294e-42ae-9d4b-4e19d24c1397")
-	)
-	(segment
-		(start 102.25 108.7375)
-		(end 102.45 108.7375)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Net-(J1-Pin_4)")
-		(uuid "91343493-adc8-4e49-a688-6b1a8811f066")
-	)
-	(segment
-		(start 100.55 103.6)
-		(end 97.625 103.6)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Net-(R1-Pad1)")
-		(uuid "36b8df8e-1103-42c5-b1b1-bdd2b6b3af79")
-	)
-	(segment
-		(start 100.55 105.2625)
-		(end 100.55 103.6)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Net-(R1-Pad1)")
-		(uuid "770699d9-8887-4899-a059-d9ca98ca5f89")
 	)
 	(segment
 		(start 100.2 106.4)
@@ -4395,6 +4638,246 @@
 		(net "Net-(R2-Pad1)")
 		(uuid "d89da6a9-8cfc-43ca-a6bc-09b589643b52")
 	)
+	(segment
+		(start 95.975 106.4)
+		(end 95.175 106.4)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/XIAO_TX")
+		(uuid "cd3c815a-e35d-46bc-83eb-b81f75e3f079")
+	)
+	(via
+		(at 95.175 106.4)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "/XIAO_TX")
+		(uuid "24f5e2d1-9446-4224-b57a-cbfb98e173de")
+	)
+	(segment
+		(start 95.175 106.4)
+		(end 89.8 106.4)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "/XIAO_TX")
+		(uuid "0d886c4e-e40e-4981-9f05-692528948759")
+	)
+	(segment
+		(start 89.8 106.4)
+		(end 89.8 99.86)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "/XIAO_TX")
+		(uuid "401e9ac2-a5db-472c-b7f9-e8de0d936429")
+	)
+	(segment
+		(start 95.5 99.86)
+		(end 95.5 96.8)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "/XIAO_TX")
+		(uuid "a36e2025-fa50-442f-8d1c-000a40825e43")
+	)
+	(segment
+		(start 92.38 99.86)
+		(end 95.5 99.86)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "/XIAO_TX")
+		(uuid "cc8f8629-2fd9-4043-8a63-74bfb64d3fad")
+	)
+	(segment
+		(start 89.8 99.86)
+		(end 92.38 99.86)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "/XIAO_TX")
+		(uuid "e38b3431-3adc-4b63-8a1d-8be333c6c062")
+	)
+	(segment
+		(start 107.62 94.78)
+		(end 105.2 94.78)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "+3V3")
+		(uuid "102546f4-c381-40bb-8255-4794291aff0b")
+	)
+	(segment
+		(start 105.2 94.75)
+		(end 105.2 103.6625)
+		(width 0.35)
+		(layer "F.Cu")
+		(net "+3V3")
+		(uuid "2bc0fb0d-cde5-4370-af8d-2d93b8696421")
+	)
+	(segment
+		(start 105.2 94.78)
+		(end 105.2 94.75)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "+3V3")
+		(uuid "5636116c-98ea-422c-bd45-2d18235c88d1")
+	)
+	(segment
+		(start 105.2 94.75)
+		(end 103.6 94.75)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "+3V3")
+		(uuid "6044ec6b-47c4-4e0b-8ca2-90abd8282c74")
+	)
+	(segment
+		(start 101.5 103.6625)
+		(end 101.5 105.2625)
+		(width 0.35)
+		(layer "F.Cu")
+		(net "+3V3")
+		(uuid "67e16387-3624-4cad-b260-44ba1248b0e5")
+	)
+	(segment
+		(start 105.2 103.6625)
+		(end 101.5 103.6625)
+		(width 0.35)
+		(layer "F.Cu")
+		(net "+3V3")
+		(uuid "94789b4f-fe90-4e06-b9a1-472ecf186d12")
+	)
+	(segment
+		(start 103.6 94.75)
+		(end 101 94.75)
+		(width 0.35)
+		(layer "F.Cu")
+		(net "+3V3")
+		(uuid "e41a4976-0bfc-4252-bba5-33882e3c7ff0")
+	)
+	(segment
+		(start 103.6 94.75)
+		(end 103.6 95.225)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "+3V3")
+		(uuid "e7fff59e-ee03-480c-8dc7-617992898d54")
+	)
+	(segment
+		(start 101 94.75)
+		(end 101 95.175)
+		(width 0.35)
+		(layer "F.Cu")
+		(net "+3V3")
+		(uuid "f0f306e2-3c06-4b56-bfdd-5a28b28a6435")
+	)
+	(segment
+		(start 107.62 94.78)
+		(end 103.5 94.8)
+		(width 0.4)
+		(layer "B.Cu")
+		(net "+3V3")
+		(uuid "072a49e8-7f7e-4773-814d-53ec5eeaa8d0")
+	)
+	(segment
+		(start 100.55 103.6)
+		(end 97.625 103.6)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(R1-Pad1)")
+		(uuid "36b8df8e-1103-42c5-b1b1-bdd2b6b3af79")
+	)
+	(segment
+		(start 100.55 105.2625)
+		(end 100.55 103.6)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(R1-Pad1)")
+		(uuid "770699d9-8887-4899-a059-d9ca98ca5f89")
+	)
+	(segment
+		(start 94.5 103.6)
+		(end 94.5 102.4)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/XIAO_RX")
+		(uuid "21169c09-b896-4364-a902-004f2126ab8c")
+	)
+	(segment
+		(start 95.975 103.6)
+		(end 94.5 103.6)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/XIAO_RX")
+		(uuid "82b65ee8-9dc5-46e1-b9f3-71977cb55308")
+	)
+	(segment
+		(start 94.5 102.4)
+		(end 92.38 102.4)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/XIAO_RX")
+		(uuid "9e7592cb-1581-4b9e-9172-27c25c8909ce")
+	)
+	(segment
+		(start 95.5 102.4)
+		(end 95.5 104.4)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "/XIAO_RX")
+		(uuid "7e0ffe98-2216-477c-ad2f-7084967a9390")
+	)
+	(segment
+		(start 92.38 102.4)
+		(end 95.5 102.4)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "/XIAO_RX")
+		(uuid "a28ebdd5-5d5d-4eab-9ceb-09248f74bcb1")
+	)
+	(segment
+		(start 100.75 109.337499)
+		(end 100.55 109.337499)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(J1-Pin_3)")
+		(uuid "35b75011-0428-4968-bfa9-75aca9b9e81e")
+	)
+	(segment
+		(start 100.75 111.4)
+		(end 100.75 109.337499)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(J1-Pin_3)")
+		(uuid "60fa8c29-6cc0-4669-9d70-31294f91bc53")
+	)
+	(segment
+		(start 100.55 109.337499)
+		(end 100.55 107.5375)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(J1-Pin_3)")
+		(uuid "732ffd70-7f05-4cf9-9699-a9f9384e4ca9")
+	)
+	(segment
+		(start 102.45 108.7375)
+		(end 102.45 107.5375)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(J1-Pin_4)")
+		(uuid "0f1b324b-dd00-4b25-914c-4c1e7ef8ed51")
+	)
+	(segment
+		(start 102.25 111.4)
+		(end 102.25 108.7375)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(J1-Pin_4)")
+		(uuid "54bd5864-294e-42ae-9d4b-4e19d24c1397")
+	)
+	(segment
+		(start 102.25 108.7375)
+		(end 102.45 108.7375)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(J1-Pin_4)")
+		(uuid "91343493-adc8-4e49-a688-6b1a8811f066")
+	)
 	(zone
 		(net "GND")
 		(layer "B.Cu")
@@ -4449,10 +4932,10 @@
 				(xy 88.355482 113.822491) (xy 88.216655 114.013569) (xy 88.109432 114.224007) (xy 88.036445 114.448636)
 				(xy 87.9995 114.681904) (xy 87.9995 114.810443) (xy 87.980593 114.868634) (xy 87.931093 114.904598)
 				(xy 87.869907 114.904598) (xy 87.820407 114.868634) (xy 87.801752 114.817505) (xy 87.800752 114.803523)
-				(xy 87.8005 114.796461) (xy 87.8005 99.810565) (xy 89.4245 99.810565) (xy 89.4245 106.350565) (xy 89.4245 106.449435)
-				(xy 89.430674 106.472475) (xy 89.450091 106.544942) (xy 89.499523 106.630559) (xy 89.499525 106.630562)
-				(xy 89.569438 106.700475) (xy 89.56944 106.700476) (xy 89.655058 106.749908) (xy 89.655056 106.749908)
-				(xy 89.65506 106.749909) (xy 89.655062 106.74991) (xy 89.750565 106.7755) (xy 94.730968 106.7755)
+				(xy 87.8005 114.796461) (xy 87.8005 99.810565) (xy 89.4245 99.810565) (xy 89.4245 106.449435) (xy 89.430674 106.472475)
+				(xy 89.450091 106.544942) (xy 89.499523 106.630559) (xy 89.499525 106.630562) (xy 89.569438 106.700475)
+				(xy 89.56944 106.700476) (xy 89.655058 106.749908) (xy 89.655056 106.749908) (xy 89.65506 106.749909)
+				(xy 89.655062 106.74991) (xy 89.750565 106.7755) (xy 89.849435 106.7755) (xy 94.730968 106.7755)
 				(xy 94.789159 106.794407) (xy 94.800971 106.804496) (xy 94.836983 106.840507) (xy 94.836989 106.840512)
 				(xy 94.962511 106.912982) (xy 94.962512 106.912982) (xy 94.962515 106.912984) (xy 95.102525 106.9505)
 				(xy 95.102526 106.9505) (xy 95.247474 106.9505) (xy 95.247475 106.9505) (xy 95.387485 106.912984)

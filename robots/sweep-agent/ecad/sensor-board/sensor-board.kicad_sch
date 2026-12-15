@@ -4739,7 +4739,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "100k 1%"
 			(at 83.80 125.20 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4773,6 +4773,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 86.36 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
+			(at 86.36 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1003T5E"
+			(at 86.36 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 86.36 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -4924,9 +4957,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "0380d0cd-5458-49bd-a17f-20042dc71f3a")
 		(property "Reference" "TP4"
@@ -5018,7 +5051,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "100k 1%"
 			(at 238.46 161.70 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5062,6 +5095,39 @@
 				)
 			)
 		)
+		(property "LCSC" "C25803"
+			(at 241.3 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1003T5E"
+			(at 241.3 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 241.3 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e2992055-9e90-4146-b9f1-94caac97b8f3")
 		)
@@ -5085,8 +5151,8 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "09f7e679-d3a2-4bb2-a750-470f0c46a898")
 		(property "Reference" "Q6"
 			(at 195.70 55.00 0)
@@ -5152,6 +5218,28 @@
 					(size 1.00 1.00)
 				)
 				(justify left)
+			)
+		)
+		(property "Manufacturer" "Para Light"
+			(at 187.96 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Notes" "Hand-solder horizontal THT (Z=2.0mm); Akizuki 104213 (not on JLCPCB)"
+			(at 187.96 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -5311,7 +5399,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF 25V"
+		(property "Value" "100nF 50V"
 			(at 98.00 51.70 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5345,6 +5433,39 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 93.98 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 93.98 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 93.98 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
 			(at 93.98 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -5469,7 +5590,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 1%"
 			(at 163.82 76.70 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5503,6 +5624,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 160.02 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2906982"
+			(at 160.02 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "FRC0603F1002TS"
+			(at 160.02 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "FOJAN"
 			(at 160.02 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -5550,7 +5704,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10uF 16V"
+		(property "Value" "10uF 25V"
 			(at 51.80 51.70 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5584,6 +5738,39 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 55.88 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C96446"
+			(at 55.88 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A106MA8NRNC"
+			(at 55.88 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 55.88 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -5631,7 +5818,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 1%"
 			(at 255.26 76.70 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5665,6 +5852,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 251.46 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2906982"
+			(at 251.46 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "FRC0603F1002TS"
+			(at 251.46 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "FOJAN"
 			(at 251.46 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -5773,9 +5993,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "27121e31-fb4e-4898-9207-4fdbb3b9214a")
 		(property "Reference" "TP1"
@@ -6080,9 +6300,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "38bc392f-ebe7-430b-873f-452c8585084f")
 		(property "Reference" "H1"
@@ -6155,8 +6375,8 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "40858920-735b-449a-af78-a42af7ad0b96")
 		(property "Reference" "D1"
 			(at 165.02 126.50 90)
@@ -6222,6 +6442,28 @@
 					(size 1.00 1.00)
 				)
 				(justify right)
+			)
+		)
+		(property "Manufacturer" "OptoSupply"
+			(at 160.02 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Notes" "Hand-solder horizontal THT (Z=2.0mm); Akizuki 104313 (not on JLCPCB)"
+			(at 160.02 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -6415,7 +6657,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "68R"
+		(property "Value" "68R 1%"
 			(at 163.82 117.20 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6459,6 +6701,39 @@
 				)
 			)
 		)
+		(property "LCSC" "C17802"
+			(at 160.02 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F680JT5E"
+			(at 160.02 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 160.02 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a4722275-b7e7-4c68-8528-447b6460c435")
 		)
@@ -6482,8 +6757,8 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "50929450-97d2-46da-a8a6-d5cee9275ad5")
 		(property "Reference" "Q5"
 			(at 165.22 55.00 0)
@@ -6551,6 +6826,28 @@
 				(justify left)
 			)
 		)
+		(property "Manufacturer" "Para Light"
+			(at 157.48 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Notes" "Hand-solder horizontal THT (Z=2.0mm); Akizuki 104213 (not on JLCPCB)"
+			(at 157.48 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "52825fe7-e7a9-4f91-b2c0-042593d46611")
 		)
@@ -6574,8 +6871,8 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "53b86f6c-c93c-4de2-a842-51c2f5009d6a")
 		(property "Reference" "J1"
 			(at 40.50 89.00 0)
@@ -6643,15 +6940,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C5306723"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Manufacturer" "JST"
 			(at 45.72 93.98 0)
 			(effects
@@ -6659,6 +6947,17 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Notes" "Hand-solder horizontal THT; DigiKey / Marutsu"
+			(at 45.72 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -6910,7 +7209,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 1%"
 			(at 224.78 76.70 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6954,6 +7253,39 @@
 				)
 			)
 		)
+		(property "LCSC" "C2906982"
+			(at 220.98 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "FRC0603F1002TS"
+			(at 220.98 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "FOJAN"
+			(at 220.98 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ce74601a-6a2b-4472-b278-53321adeddb7")
 		)
@@ -6975,9 +7307,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "5f5a4cbc-185e-4103-83fa-644292bfe864")
 		(property "Reference" "H2"
@@ -7048,9 +7380,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "60b1e35c-245b-4798-9eb4-73b7f5471945")
 		(property "Reference" "TP3"
@@ -7203,8 +7535,8 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "65f8c2a8-48f4-4bdd-a840-a3d37b4da4c4")
 		(property "Reference" "Q8"
 			(at 256.66 55.00 0)
@@ -7272,6 +7604,28 @@
 				(justify left)
 			)
 		)
+		(property "Manufacturer" "Para Light"
+			(at 248.92 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Notes" "Hand-solder horizontal THT (Z=2.0mm); Akizuki 104213 (not on JLCPCB)"
+			(at 248.92 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f71fc412-9107-40f7-826e-2bac53a6e3b8")
 		)
@@ -7309,7 +7663,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "100k 1%"
 			(at 177.50 161.70 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7343,6 +7697,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 180.34 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
+			(at 180.34 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1003T5E"
+			(at 180.34 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 180.34 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -7621,7 +8008,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 1%"
 			(at 194.30 76.70 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7655,6 +8042,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 190.5 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2906982"
+			(at 190.5 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "FRC0603F1002TS"
+			(at 190.5 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "FOJAN"
 			(at 190.5 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -7702,7 +8122,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "100k 1%"
 			(at 147.02 161.70 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7736,6 +8156,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 149.86 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
+			(at 149.86 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1003T5E"
+			(at 149.86 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 149.86 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -7844,9 +8297,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "a582cc16-4d6b-43ad-b50b-6f49284798cb")
 		(property "Reference" "TP2"
@@ -7936,7 +8389,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10uF 16V"
+		(property "Value" "10uF 25V"
 			(at 79.80 51.70 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7970,6 +8423,39 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 83.82 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C96446"
+			(at 83.82 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A106MA8NRNC"
+			(at 83.82 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 83.82 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -8061,6 +8547,39 @@
 				)
 			)
 		)
+		(property "LCSC" "C1588"
+			(at 76.2 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B102KB8NNNC"
+			(at 76.2 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 76.2 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6b79a87f-235c-4e83-82c8-891d56307f9c")
 		)
@@ -8098,7 +8617,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "100k 1%"
 			(at 207.98 161.70 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8142,6 +8661,39 @@
 				)
 			)
 		)
+		(property "LCSC" "C25803"
+			(at 210.82 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1003T5E"
+			(at 210.82 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 210.82 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cf4cef24-d5db-4fe6-bd67-4fe74fd2c20f")
 		)
@@ -8165,8 +8717,8 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "b96bf872-05fe-4782-9384-8b68b4bf566d")
 		(property "Reference" "D2"
 			(at 195.50 126.50 90)
@@ -8232,6 +8784,28 @@
 					(size 1.00 1.00)
 				)
 				(justify right)
+			)
+		)
+		(property "Manufacturer" "OptoSupply"
+			(at 190.5 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Notes" "Hand-solder horizontal THT (Z=2.0mm); Akizuki 104313 (not on JLCPCB)"
+			(at 190.5 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -8454,8 +9028,8 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "be48a3b3-f4ec-4c5f-a90e-0d2b40df73cd")
 		(property "Reference" "D3"
 			(at 225.98 126.50 90)
@@ -8523,6 +9097,28 @@
 				(justify right)
 			)
 		)
+		(property "Manufacturer" "OptoSupply"
+			(at 220.98 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Notes" "Hand-solder horizontal THT (Z=2.0mm); Akizuki 104313 (not on JLCPCB)"
+			(at 220.98 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0448400b-4780-4100-8ecb-0bbcee573c3a")
 		)
@@ -8560,7 +9156,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "68R"
+		(property "Value" "68R 1%"
 			(at 224.78 117.20 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8594,6 +9190,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 220.98 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17802"
+			(at 220.98 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F680JT5E"
+			(at 220.98 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 220.98 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -8641,7 +9270,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "68R"
+		(property "Value" "68R 1%"
 			(at 255.26 117.20 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8675,6 +9304,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 251.46 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17802"
+			(at 251.46 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F680JT5E"
+			(at 251.46 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 251.46 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -8785,8 +9447,8 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "cefe4ce6-4340-4a92-80a9-d33e3dedbf68")
 		(property "Reference" "D4"
 			(at 256.46 126.50 90)
@@ -8854,6 +9516,28 @@
 				(justify right)
 			)
 		)
+		(property "Manufacturer" "OptoSupply"
+			(at 251.46 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Notes" "Hand-solder horizontal THT (Z=2.0mm); Akizuki 104313 (not on JLCPCB)"
+			(at 251.46 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7075536c-668d-4295-b450-9717d47ba172")
 		)
@@ -8891,7 +9575,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "68R"
+		(property "Value" "68R 1%"
 			(at 194.30 117.20 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8925,6 +9609,39 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 190.5 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17802"
+			(at 190.5 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F680JT5E"
+			(at 190.5 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 190.5 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -9129,7 +9846,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF 25V"
+		(property "Value" "100nF 50V"
 			(at 69.50 58.70 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9173,6 +9890,39 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 66.04 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 66.04 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 66.04 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a298032f-e7e8-4775-b029-6f7e15cd1cea")
 		)
@@ -9196,8 +9946,8 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "fe783318-b938-4f7a-9cb8-ab9b1df3ff34")
 		(property "Reference" "Q7"
 			(at 226.18 55.00 0)
@@ -9263,6 +10013,28 @@
 					(size 1.00 1.00)
 				)
 				(justify left)
+			)
+		)
+		(property "Manufacturer" "Para Light"
+			(at 218.44 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Notes" "Hand-solder horizontal THT (Z=2.0mm); Akizuki 104213 (not on JLCPCB)"
+			(at 218.44 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -9360,9 +10132,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "720751d7-468e-44d7-95fd-8e612225cd99")
 		(property "Reference" "H3"

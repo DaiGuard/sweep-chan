@@ -1,0 +1,14 @@
+Category,Manufacturer,MPN,Qty_Per_Robot,Boards_And_References,Mounting_Type,JLCPCB_Stock_Status,Recommended_Distributors,Shop_Part_Code,Reference_LCSC,Assembly_Notes
+Power Connector,Changzhou Amass Elec,XT30UPB-M,2,"main-board (J1); battery-board (J1)",F.Cu THT,Available (excluded for hand-solder),"DigiKey / マルツオンライン / Amazon",,C428721,"Vertical Male PCB XT30 (P=5.0mm, Pin1=GND, Pin2=+BATT)"
+Wire-to-Board Connector (2.5mm),JST,B2B-XH-A(LF)(SN),2,"main-board (J3, J4)",F.Cu THT,Available (excluded for hand-solder),"秋月電子 / DigiKey / マルツオンライン",秋月: 112247,C158012,JST XH 2P Vertical THT (Roller485 Power)
+Wire-to-Board Connector (2.5mm),JST,B3B-XH-A(LF)(SN),2,"main-board (J8, J9)",F.Cu THT,Available (excluded for hand-solder),"秋月電子 / DigiKey / マルツオンライン",秋月: 112248,C144394,JST XH 3P Vertical THT (FEETECH STS3032 Servo)
+Wire-to-Board Connector (1.5mm),JST,B3B-ZR(LF)(SN),2,"main-board (J6, J7)",F.Cu THT,Available (excluded for hand-solder),"DigiKey / マルツオンライン",,C158001,JST ZH 3P Vertical THT (Roller485 I2C)
+Wire-to-Board Connector (1.5mm),JST,B4B-ZR(LF)(SN),1,"main-board (J10)",F.Cu THT,Available (excluded for hand-solder),"DigiKey / マルツオンライン",,C157997,JST ZH 4P Vertical THT (Camera UART)
+Wire-to-Board Connector (1.5mm),JST,S4B-ZR(LF)(SN),1,"camera-board (J1)",F.Cu THT,Available (excluded for hand-solder),"DigiKey / マルツオンライン",,C157924,JST ZH 4P Horizontal Right-Angle THT (Mainboard UART)
+Wire-to-Board Connector (1.5mm),JST,B7B-ZR(LF)(SN),1,"main-board (J11)",F.Cu THT,Available (excluded for hand-solder),"DigiKey / マルツオンライン",,C157978,JST ZH 7P Vertical THT (Wall Sensor I/F)
+Wire-to-Board Connector (1.5mm),JST,S7B-ZR(LF)(SN),1,"sensor-board (J1)",F.Cu THT,Available (excluded for hand-solder),"DigiKey / マルツオンライン",,C5306723,JST ZH 7P Horizontal Right-Angle THT (Mainboard Sensor I/F)
+M-Bus SMD Pin Header,M5Stack / Samtec,M5STACK-A001 (alt: TSM-115-02-L-DV),1,"main-board (J5)",B.Cu SMD,Not Available (short post required),"スイッチサイエンス / マルツオンライン / DigiKey",,,Rear B.Cu 2x15 P2.54mm short-post vertical SMD male header for CoreS3 Lite
+Battery Holder,Keystone Electronics,1098,1,"battery-board (BT1)",B.Cu THT,Not Available,"DigiKey / Mouser / マルツオンライン","DigiKey: 36-1098-ND / マルツ: M1025-6195",,Rear B.Cu 2x18350 holder (bend SMT tabs 90 deg through oval PTH slots)
+IR Emitter LED (940nm),OptoSupply,OSI5FU3A11C,4,"sensor-board (D1, D2, D3, D4)",F.Cu THT,Not Available,"秋月電子通商",秋月: 104313,,3mm 940nm IR LED; bend leads 90 deg horizontal at Z=2.0mm height
+Phototransistor (940nm),Para Light,L-31ROPT1C,4,"sensor-board (Q5, Q6, Q7, Q8)",F.Cu THT,Not Available,"秋月電子通商",秋月: 104213,,3mm 940nm Phototransistor; bend leads 90 deg horizontal at Z=2.0mm height
+Low-Profile Pin Socket,Generic / Akizuki / Samtec,PinSocket_1x07_P2.54mm_Short,2,"camera-board (J2, J3)",F.Cu THT,Not Available (low-profile 1x7P),"秋月電子 / DigiKey / スイッチサイエンス",,,2.54mm 1x7P low-profile female pin socket (H=3.5-5.0mm) for XIAO ESP32S3 Sense

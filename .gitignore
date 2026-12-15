@@ -28,6 +28,7 @@ fp-info-cache
 *.dsn
 *.ses
 *.rpt
+robots/*/ecad/*/production/
 
 # OS / Editor
 .DS_Store
